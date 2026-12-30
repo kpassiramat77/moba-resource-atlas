@@ -21,3 +21,12 @@ for(const s of scenarios)console.log(s.name,s.totals,s.coverage);
 
 const half=project(records,{...presets.full,followup:.5},benchmark,speakerPlan);
 assert.equal(half.totals.speakers,370);assert.equal(half.totals.pairs,5277);assert.equal(full.speakerRows.length,25);assert(Math.abs(half.totals.hours-full.totals.hours*.5)<1e-6);console.log('50% follow-up:',half.totals);
+
+const {sensitivityCases}=require('../src/simulation-model.js');
+const cases=Object.entries(sensitivityCases).map(([name,a])=>({name,...project(records,a,benchmark,speakerPlan)}));
+assert.equal(cases[0].rows.find(r=>r.id===16).pairs,0);
+assert.equal(cases[2].totals.pairs,full.totals.pairs);
+assert(cases[0].totals.hours<cases[1].totals.hours&&cases[1].totals.hours<cases[2].totals.hours);
+assert.equal(project(records,{...presets.full,verseYield:0},benchmark,speakerPlan).totals.pairs,2597);
+assert.throws(()=>project(records,{...presets.full,verseYield:1.1},benchmark,speakerPlan));
+for(const c of cases)console.log('Sensitivity:',c.name,c.totals);

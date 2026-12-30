@@ -1,6 +1,8 @@
 # Moba Resource Atlas / Atlas des ressources moba
 A bilingual, static research dashboard indexing discoverable Moba (mfq) language resources. It is an exploratory directory, **not a training corpus**, and is independent of the organizations referenced.
 
+**[Live dashboard / Tableau de bord](https://moba-resources.shapedrhino2.chatgpt.site)**
+
 ## Reproduce
 Requires Node.js 18+; no third-party packages, account, or API key.
 ```sh

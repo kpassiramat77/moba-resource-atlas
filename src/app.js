@@ -19,7 +19,7 @@ function render(){
  let currentCat=byId('category').value,currentPri=byId('priority').value;
  byId('category').replaceChildren(); option(byId('category'),'all',t('all'));for(let k of ['video','radio','text','audio','research'])option(byId('category'),k,t(k));byId('category').value=currentCat||'all';
  byId('priority').replaceChildren();option(byId('priority'),'all',t('allp'));for(let k of ['P1','P2','P3'])option(byId('priority'),k,t(k));byId('priority').value=currentPri||'all';
- const ks=[['k1',String(records.length),'k1n'],['k2',lang==='fr'?'13 h 05':'13h 05m','k2n'],['k3',lang==='fr'?'5 803':'5,803','k3n'],['k4','111','k4n']];
+ const ks=[['k1',String(records.length),'k1n'],['k2',lang==='fr'?'13 h 05':'13h 05m','k2n'],['k3',lang==='fr'?'5 803':'5,803','k3n'],['k4',lang==='fr'?'111 pages':'111 pages','k4n']];
  byId('kpis').replaceChildren(...ks.map(([label,metric,sub])=>{let box=elem('div','kpi');box.append(elem('span','k-label',t(label)),elem('strong',null,metric),elem('p',null,t(sub)));return box}));
  let max=Math.max(...Object.values(counts));byId('bars').replaceChildren(...['video','radio','text','audio','research'].map(k=>{let bar=elem('div','bar-row');let track=elem('div','bar-track'),fill=elem('div','bar-fill');fill.style.width=100*(counts[k]||0)/max+'%';track.append(fill);bar.append(elem('span',null,t(k)),track,elem('span','bar-n',counts[k]||0));return bar}));
  byId('exampleCount').textContent=examples.length+' '+t('sample');

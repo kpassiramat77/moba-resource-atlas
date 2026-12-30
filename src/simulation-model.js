@@ -39,5 +39,10 @@
    const coverage={hours:100*totals.hours/targets.target_speech_hours,pairs:100*totals.pairs/targets.target_translated_pairs,speakers:100*totals.speakers/targets.target_speakers};
    return {rows,totals,coverage,partnerIds:activePartnerIds,speakerRows};
  }
- return {presets,sensitivityCases,partnerIds,VERSE_SLOTS,project};
+ function dependencyComparison(records,targets,speakerPlan){
+   const withReligion=project(records,{...presets.full,followup:1},targets,speakerPlan);
+   const withoutReligion=project(records,{...presets.full,catalogue:0,verseYield:0,followup:1},targets,speakerPlan);
+   return {withReligion,withoutReligion,dependence:Object.fromEntries(['hours','pairs'].map(k=>[k,100*(withReligion.totals[k]-withoutReligion.totals[k])/withReligion.totals[k]]))};
+ }
+ return {presets,sensitivityCases,partnerIds,VERSE_SLOTS,project,dependencyComparison};
 });

@@ -30,3 +30,11 @@ assert(cases[0].totals.hours<cases[1].totals.hours&&cases[1].totals.hours<cases[
 assert.equal(project(records,{...presets.full,verseYield:0},benchmark,speakerPlan).totals.pairs,2597);
 assert.throws(()=>project(records,{...presets.full,verseYield:1.1},benchmark,speakerPlan));
 for(const c of cases)console.log('Sensitivity:',c.name,c.totals);
+
+const {dependencyComparison}=require('../src/simulation-model.js');
+const dependency=dependencyComparison(records,benchmark,speakerPlan);
+assert.equal(dependency.withoutReligion.totals.pairs,2597);
+assert(Math.abs(dependency.withoutReligion.totals.hours-51940/3600)<1e-8);
+assert.equal(dependency.withoutReligion.totals.speakers,740);
+assert(Math.abs(dependency.dependence.hours-71.67)<0.1);
+console.log('Excluding religious media:',dependency.withoutReligion.totals,dependency.dependence);

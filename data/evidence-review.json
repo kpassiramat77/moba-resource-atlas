@@ -1,0 +1,149 @@
+{
+  "classes": {
+    "screened": {
+      "label": {
+        "fr": "Métadonnées présélectionnées",
+        "en": "Screened metadata"
+      },
+      "note": {
+        "fr": "Durées et titres relevés ; langue, parole nette et droits non validés.",
+        "en": "Recorded durations and titles; language, net speech and rights unvalidated."
+      }
+    },
+    "mixed": {
+      "label": {
+        "fr": "Contenu à confirmer",
+        "en": "Content to verify"
+      },
+      "note": {
+        "fr": "Durée du média repérée ; le thème moba ne confirme pas la langue de la parole.",
+        "en": "Media duration identified; a Moba-related topic does not confirm speech language."
+      }
+    },
+    "catalogue": {
+      "label": {
+        "fr": "Durée catalogue",
+        "en": "Catalogue runtime"
+      },
+      "note": {
+        "fr": "Durée publiée ; vérifier droits, musique, domaine, doublons et recoupements.",
+        "en": "Published duration; verify rights, music, domain, duplicates and overlap."
+      }
+    },
+    "text": {
+      "label": {
+        "fr": "Texte documenté",
+        "en": "Documented text"
+      },
+      "note": {
+        "fr": "Lexique, prompts ou manuel recensés ; nombre de paires admissibles non établi.",
+        "en": "Dictionary, prompts or manual identified; eligible pair count unknown."
+      }
+    },
+    "lead": {
+      "label": {
+        "fr": "Piste à explorer",
+        "en": "Discovery lead"
+      },
+      "note": {
+        "fr": "Contact, archive ou contenu repéré ; aucun volume moba supplémentaire vérifié.",
+        "en": "Contact, archive or content identified; no additional Moba volume verified."
+      }
+    },
+    "reference": {
+      "label": {
+        "fr": "Référence existante",
+        "en": "Existing reference"
+      },
+      "note": {
+        "fr": "Corpus, programme, modèle ou lexique de référence ; non comptabilisé comme apport nouveau.",
+        "en": "Existing corpus, program, model or wordlist; not counted as a new contribution."
+      }
+    }
+  },
+  "source_classes": {
+    "1": "screened",
+    "2": "screened",
+    "3": "screened",
+    "4": "mixed",
+    "6": "mixed",
+    "16": "catalogue",
+    "17": "catalogue",
+    "18": "catalogue",
+    "15": "text",
+    "22": "text",
+    "26": "text",
+    "5": "lead",
+    "7": "lead",
+    "8": "lead",
+    "9": "lead",
+    "10": "lead",
+    "11": "lead",
+    "12": "lead",
+    "13": "lead",
+    "14": "lead",
+    "23": "lead",
+    "19": "reference",
+    "20": "reference",
+    "21": "reference",
+    "24": "reference",
+    "25": "reference"
+  },
+  "shortlist": [
+    {
+      "id": 1,
+      "why": {
+        "fr": "Plus grand lot de médias hors religieux recensé : 35 vidéos candidates, 13 h 05 brutes.",
+        "en": "Largest identified non-religious media set: 35 candidate videos, 13h 05m gross."
+      },
+      "ask": {
+        "fr": "Inventaire complet de la playlist, droits, langue réelle et admissibilité des locuteurs basés au Ghana.",
+        "en": "Full playlist inventory, rights, actual language, and eligibility of Ghana-based speakers."
+      }
+    },
+    {
+      "id": 5,
+      "why": {
+        "fr": "Réseau de radios et de médias : accès potentiel aux archives et à de nouveaux locuteurs.",
+        "en": "Radio and media network: potential access to archives and additional speakers."
+      },
+      "ask": {
+        "fr": "Identifier les stations et émissions en moba, demander les durées et organiser une collecte locale.",
+        "en": "Identify Moba-language stations and programmes, request durations and coordinate local collection."
+      }
+    },
+    {
+      "id": 3,
+      "why": {
+        "fr": "9 vidéos candidates, dont 4 explicitement intitulées moba ; 1 h 05 brutes.",
+        "en": "9 candidate videos, including 4 explicitly Moba-titled; 1h 05m gross."
+      },
+      "ask": {
+        "fr": "Fichiers originaux d’entretiens et reportages, droits des participants et langue des extraits.",
+        "en": "Original interviews and reports, participant rights and clip language."
+      }
+    },
+    {
+      "id": 2,
+      "why": {
+        "fr": "32 des 33 clips TikTok affichés portent une étiquette moba/bimoba ; accès potentiel à une communauté active.",
+        "en": "32 of 33 displayed TikTok clips were Moba/Bimoba-tagged; a promising community lead."
+      },
+      "ask": {
+        "fr": "Liste de vidéos parlées avec durées, autorisations et déduplication YouTube/TikTok.",
+        "en": "Inventory of spoken videos with durations, permissions and YouTube/TikTok deduplication."
+      }
+    },
+    {
+      "id": 16,
+      "why": {
+        "fr": "22 h 57 de narration cataloguée et alignement par verset ; potentiel important mais domaine religieux.",
+        "en": "22h 57m catalogued narration and verse alignment; high potential but religious domain."
+      },
+      "ask": {
+        "fr": "Confirmer d’abord l’admissibilité du contenu religieux puis les droits de réutilisation et le recoupement avec les autres corpus.",
+        "en": "First confirm religious-domain eligibility, then reuse rights and overlap with other corpora."
+      }
+    }
+  ]
+}

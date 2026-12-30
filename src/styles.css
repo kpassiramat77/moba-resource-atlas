@@ -198,3 +198,6 @@ body:not([data-page="overview"]) #action-panel,body:not([data-page="contribution
  .dashboard-card .metric-goal,.dashboard-card p{grid-row:6;align-self:start;margin:0;padding-top:3px}
  .dashboard-card a{grid-row:7;margin:0;align-self:end;justify-self:start}
 }
+.disclaimer-label{display:block;font-size:.88rem;letter-spacing:0;font-weight:680;color:#465a63;margin:1px 0 4px}
+.method-disclaimer{background:#f5f8fa;border:1px solid #d9e2e7;border-radius:10px;padding:15px 17px;margin:16px 0 21px;color:#425765}.method-disclaimer strong{font-size:.95rem}.method-disclaimer p{margin:6px 0 0;line-height:1.5}
+@media(max-width:700px){.disclaimer-label{font-size:.83rem}.method-disclaimer{padding:13px}}

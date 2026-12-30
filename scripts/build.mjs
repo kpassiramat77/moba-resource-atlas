@@ -15,9 +15,10 @@ const counts={};for(const r of data.records)counts[r.cat]=(counts[r.cat]||0)+1;d
 await mkdir(path.join(root,'dist'),{recursive:true});
 await Promise.all(['styles.css','app.js','simulation-model.js'].map(f=>copyFile(path.join(root,'src',f),path.join(root,'dist',f))));
 const markup=await readFile(path.join(root,'src/index.html'),'utf8');
-const pages=[['index.html','overview','title','sub','Moba | Potentiel de collecte'],['sources.html','sources','sourcePageTitle','sourcePageSubtitle','Moba | Répertoire des sources'],['contributions.html','contributions','contribPageTitle','contribPageSubtitle','Moba | Analyse des contributions'],['methodology.html','methods','methodPageTitle','methodPageSubtitle','Moba | Méthodologie']];
+const pages=[['index.html','overview','title','sub','Moba | Potentiel de collecte'],['directory/index.html','sources','sourcePageTitle','sourcePageSubtitle','Moba | Répertoire des sources'],['analysis/index.html','contributions','contribPageTitle','contribPageSubtitle','Moba | Analyse des contributions'],['methodology/index.html','methods','methodPageTitle','methodPageSubtitle','Moba | Méthodologie']];
 for(const [file,page,title,subtitle,docTitle] of pages){
  let html=markup.replace('<body>','<body data-page="'+page+'">').replace(/<title>[^<]*<\/title>/,'<title>'+docTitle+'</title>').replace('data-i="title"','data-i="'+title+'"').replace('data-i="sub"','data-i="'+subtitle+'"');
+ await mkdir(path.dirname(path.join(root,'dist',file)),{recursive:true});
  await writeFile(path.join(root,'dist',file),html);
 }
 await writeFile(path.join(root,'dist/data.js'),'window.MOBA_DATA = '+JSON.stringify(data)+';\n');

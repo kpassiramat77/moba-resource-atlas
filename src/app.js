@@ -311,11 +311,14 @@ byId('followupRate').addEventListener('input',renderImpact);
 byId('halfFollowup').addEventListener('click',()=>{byId('followupRate').value=50;renderImpact()});
 byId('impactScenario').addEventListener('change',()=>applyImpactPreset(byId('impactScenario').value));
 for(const id of ['yieldScreened','yieldCatalogue','translationRate','recruitRate'])byId(id).addEventListener('input',()=>{impactPreset='custom';renderImpact()});
-const page=document.body.dataset.page||'overview';
-const routeFor={impact:'index.html',evidence:'index.html',inventory:'sources.html','examples-section':'sources.html','impact-detail':'contributions.html','speaker-leads':'contributions.html',stats:'contributions.html','next-steps':'methodology.html',method:'methodology.html'};
-const pageFile={overview:'index.html',sources:'sources.html',contributions:'contributions.html',methods:'methodology.html'}[page];
+const pathPage=({'directory':'sources','sources':'sources','analysis':'contributions','contributions':'contributions','methodology':'methods'})[location.pathname.split('/').filter(Boolean)[0]?.replace(/\.html$/,'')];
+const page=pathPage||document.body.dataset.page||'overview';document.body.dataset.page=page;
+const titles={overview:['title','sub'],sources:['sourcePageTitle','sourcePageSubtitle'],contributions:['contribPageTitle','contribPageSubtitle'],methods:['methodPageTitle','methodPageSubtitle']};
+document.querySelector('h1').dataset.i=titles[page][0];document.querySelector('.editorial-title p').dataset.i=titles[page][1];
+const routeFor={impact:'/',evidence:'/',inventory:'/directory/','examples-section':'/directory/','impact-detail':'/analysis/','speaker-leads':'/analysis/',stats:'/analysis/','next-steps':'/methodology/',method:'/methodology/'};
+const pageFile={overview:'/',sources:'/directory/',contributions:'/analysis/',methods:'/methodology/'}[page];
 document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===page)a.setAttribute('aria-current','page')});
-document.querySelectorAll('a[href^="#"]').forEach(a=>{const id=a.getAttribute('href').slice(1),route=routeFor[id];if(route&&route!==pageFile)a.href='./'+route+'#'+id});
+document.querySelectorAll('a[href^="#"]').forEach(a=>{const id=a.getAttribute('href').slice(1),route=routeFor[id];if(route&&route!==pageFile)a.href=route+'#'+id});
 byId('filterToggle').addEventListener('click',()=>{let expanded=byId('filterToggle').getAttribute('aria-expanded')==='true';byId('filterToggle').setAttribute('aria-expanded',String(!expanded));byId('sourceFilters').classList.toggle('filters-open',!expanded)});
 if(page==='contributions'){
  const controls=document.querySelector('.dashboard-controls'),advanced=document.querySelector('.advanced-assumptions');

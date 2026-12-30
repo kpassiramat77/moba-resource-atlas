@@ -38,3 +38,30 @@ This sum measures **gross candidate media runtime**, not deduplicated or authori
 
 ## Contribute
 Fork the repository, add or correct records with public source links, an observed date, a clear metric definition and uncertainty, and open a PR. Keep unknown values null. Do not infer speaker identity, collect private data, download media without permission, or combine raw runtimes into validated-hours totals. Obtain rights-holder permission and informed speaker consent before collecting speech for training. Distinguish Moba mfq from related varieties; deduplicate against existing collections. Code and metadata include no third-party recording or full-text dataset. Source materials retain their own rights.
+
+## Incremental impact against Voix du Togo's three targets
+The [CEGA status report](https://cega.berkeley.edu/feature/togo-launches-national-effort-to-build-ai-data-in-local-languages/) describes three per-language targets: **50 validated speech hours**, **6,000 translated sentence pairs**, and **500 distinct speakers**. The 12% reported Moba progress is not decomposed by indicator. The analysis below estimates incremental target coverage, **not** actual progress or probability of acceptance.
+
+| Scenario | Screened net yield | Catalogue net yield | Accepted pairs/net hour | New eligible speakers per partner | Net hours (% target) | Pairs (% target) | Speakers (% target) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Full follow-up (stretch) | 100% | 100% | 180 | 50 | 50.93 (101.9%) | 10,554 (175.9%) | 700 (140%) |
+| Conservative | 25% | 0% | 60 | 5 | 3.61 (7.2%) | 216 (3.6%) | 25 (5%) |
+| Middle | 50% | 25% | 120 | 10 | 16.34 (32.7%) | 1,960 (32.7%) | 50 (10%) |
+| Optimistic | 75% | 50% | 180 | 20 | 29.07 (58.1%) | 5,233 (87.2%) | 100 (20%) |
+
+These are deliberately adjustable sensitivity assumptions, not estimates fitted to prior outcomes. Net yield combines permission, project eligibility, Moba speech fraction, quality, and source/corpus overlap; zero is possible. For a duration-bearing row, additional net hours = gross seconds / 3600 × assumed yield; accepted pairs = net hours × assumed pairs/hour (aggregate rounded down). Newly recruited speakers are a **separate prospective collection pathway**, not inferred from recordings: in the three lower scenarios, five candidate partners (ONE HD, Alex Boukale, Dapaong TV, Radio Savanes and GEME-SA) × assumed previously uncounted consenting speakers per partner. No partner has committed. Deduplicate between partners and the baseline; do not infer speaker count from audience size. Models, dictionaries, written resources, and unquantified media remain qualitative leads unless actual accepted units can be established; known lexical entries or translated verses aren't automatically eligible new parallel sentences. Religious content in particular requires permission and target-domain acceptance.
+
+The dashboard displays per-resource estimates and percentage of each target, with nulls for unquantified/unmodeled contributions. Post-merge coverage would be (actual accepted metric baseline + actual new accepted units) / target; do not add modeled percentages to the published aggregate 12%.
+
+Run the pure deterministic model and tests:
+```sh
+node scripts/test-simulation.cjs
+```
+`src/simulation-model.js` contains the formulas and presets; the report permits adjustment of the four model parameters without server dependencies.
+
+### Full-follow-up opportunity
+This is an illustrative maximum scenario across the enumerated leads, not a mathematical upper bound on all Moba data. With full access, eligibility and zero overlap:
+- Speech: the 183,364 gross seconds across eight measured sources match 50.93 hours (101.9% of target). Unmeasured archives could add more.
+- Translation: the [Moba New Testament app](https://play.google.com/store/apps/details?id=org.wycliffe.moba.togo.nt) supports verse-level Moba/French or English alignment; a [published Bible corpus study](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1A24F5D79A85ACDE4989B61A7AB9D5D0/S135132492300058Xa.pdf/div-class-title-automated-annotation-of-parallel-bible-corpora-with-cross-lingual-semantic-concordance-div.pdf) uses 7,957 standard NT verse positions. The Moba edition-specific count is unverified, and verses are not necessarily sentences. For the stretch case, assume one accepted pair per reference verse, plus 51,940 screened nonreligious seconds / 3600 × 180 pairs per hour = 2,597 further pairs. Combined: 10,554 (175.9% of target), assuming both paths accepted and disjoint. Other religious text-derived pairs are excluded to avoid counting editions or adaptations again. In the customizable full mode, catalogue yield also discounts the reference verse count.
+- Speakers: the 14 media/radio directory entries are potential recruitment leads, not confirmed participating organizations. Assuming 50 distinct accepted new speakers per lead gives 700 (140% of target); a target-oriented threshold is 36 per lead. This is a proposed recruitment workload, not a count of voices or followers. Some entries may overlap or yield no speakers.
+- Additional text and dictionary resources, unmeasured media, and future community recordings remain unquantified.

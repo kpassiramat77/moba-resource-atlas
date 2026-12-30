@@ -2,15 +2,40 @@
 <html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Inventaire des ressources moba | Moba resource inventory</title>
 <meta name="description" content="Inventaire bilingue des ressources moba : médias, durées, données, sources et contacts.">
-<meta name="theme-color" content="#0e503a"><link rel="stylesheet" href="./styles.css"><script src="./data.js" defer></script><script src="./app.js" defer></script></head>
+<meta name="theme-color" content="#0e503a"><link rel="stylesheet" href="./styles.css"><script src="./data.js" defer></script><script src="./simulation-model.js" defer></script><script src="./app.js" defer></script></head>
 <body>
 <a class="skip" href="#inventory" data-i="skip">Aller à l’inventaire</a>
-<header><div class="top"><a class="brand" href="./"><div class="flag-icon" aria-hidden="true"><div>★</div></div><div><strong>MOBA / MFQ</strong><small data-i="brand">Inventaire de données linguistiques</small></div></a><nav class="nav"><a href="#inventory" data-i="navInventory">Inventaire</a><a href="#stats" data-i="navStats">Statistiques</a><a href="#method" data-i="navMethod">Méthode</a></nav><div class="controls"><div class="languages" aria-label="Language / Langue"><button id="fr" type="button" aria-pressed="true" lang="fr">FR</button><button id="en" type="button" aria-pressed="false" lang="en">EN</button></div><button id="share" class="share" data-i="share">Partager</button></div></div></header>
+<header><div class="top"><a class="brand" href="./"><div class="flag-icon" aria-hidden="true"><div>★</div></div><div><strong>MOBA / MFQ</strong><small data-i="brand">Inventaire de données linguistiques</small></div></a><nav class="nav"><a href="#inventory" data-i="navInventory">Inventaire</a><a href="#impact" data-i="navImpact">Impact</a><a href="#stats" data-i="navStats">Statistiques</a><a href="#method" data-i="navMethod">Méthode</a></nav><div class="controls"><div class="languages" aria-label="Language / Langue"><button id="fr" type="button" aria-pressed="true" lang="fr">FR</button><button id="en" type="button" aria-pressed="false" lang="en">EN</button></div><button id="share" class="share" data-i="share">Partager</button></div></div></header>
 <main>
 <section class="page-title"><div><div class="overline" data-i="eyebrow">TOGO · SAVANES · MFQ</div><h1 data-i="title">Inventaire des ressources moba</h1><p data-i="sub">Identifier les sources de données existantes, estimer leur volume et faciliter la prise de contact avec leurs détenteurs.</p></div><div class="snapshot"><span data-i="dateLabel">Date du relevé</span><b>30/12/2026</b><span data-i="version">Inventaire v1 · relevé manuel</span></div></section>
 <section class="summary-strip" aria-label="Summary metrics" id="kpis"></section>
 <section class="summary-note"><strong data-i="interpret">À retenir</strong><span data-i="interpretText">Le volume est une durée brute de médias, pas une mesure de parole moba unique et validée. Des archives non quantifiées restent à examiner.</span><a href="#method" data-i="navMethod">Méthode</a></section>
-<div class="analysis-nav"><span data-i="viewLabel">Vue</span><a href="#inventory" class="tab active" data-i="navInventory">Inventaire</a><a href="#stats" class="tab" data-i="navStats">Statistiques</a><a href="#examples-section" class="tab" data-i="navSamples">Enregistrements</a></div>
+<div class="analysis-nav"><span data-i="viewLabel">Vue</span><a href="#inventory" class="tab active" data-i="navInventory">Inventaire</a><a href="#impact" class="tab" data-i="navImpact">Impact</a><a href="#stats" class="tab" data-i="navStats">Statistiques</a><a href="#examples-section" class="tab" data-i="navSamples">Enregistrements</a></div>
+<section id="impact" class="table-section impact-report">
+<div class="section-title"><div><div class="overline" data-i="impactEyebrow">ANALYSE DE SENSIBILITÉ</div><h2 data-i="impactTitle">Contribution potentielle aux trois objectifs nationaux</h2><p data-i="impactSubtitle">Quel volume de données supplémentaires pourrait être apporté par les ressources recensées ?</p></div><a class="button-link" href="https://cega.berkeley.edu/feature/togo-launches-national-effort-to-build-ai-data-in-local-languages/" target="_blank" rel="noopener" data-i="source">Source</a></div>
+<div class="impact-opportunity">
+<h3 data-i="opportunityTitle">Potentiel maximal modélisé · toutes les pistes</h3><p data-i="opportunityIntro"></p>
+<div class="impact-totals" id="fullHeadline"></div>
+<p class="impact-note" data-i="opportunityLimits"></p>
+<p class="impact-note"><span data-i="verseEvidence"></span> <a href="https://play.google.com/store/apps/details?id=org.wycliffe.moba.togo.nt" target="_blank" rel="noopener" data-i="mobaApp">Application moba</a> · <a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1A24F5D79A85ACDE4989B61A7AB9D5D0/S135132492300058Xa.pdf/div-class-title-automated-annotation-of-parallel-bible-corpora-with-cross-lingual-semantic-concordance-div.pdf" target="_blank" rel="noopener" data-i="verseCount">Référence de versets</a></p></div>
+<div class="impact-baseline"><strong data-i="baselineTitle">12 % publiés · base non ventilée</strong><p data-i="baselineNote"></p></div>
+<div class="table-scroll" tabindex="0"><table class="impact-table scenario-summary"><thead><tr><th data-i="scenarioLabel">Scénario</th><th data-i="speechTarget">Parole validée</th><th data-i="pairsTarget">Paires traduites</th><th data-i="speakersTarget">Locuteurs</th></tr></thead><tbody id="scenarioSummary"></tbody></table></div>
+<p class="impact-note" data-i="impactPercentNote"></p><p class="impact-note" data-i="fullFoot"></p>
+<h3 data-i="assumptionsTitle">Hypothèses configurables</h3>
+<div class="impact-controls">
+<label><span data-i="scenarioLabel">Scénario</span><select id="impactScenario"></select></label>
+<label><span data-i="screenedYield">Rendement net médias / radio (%)</span><input id="yieldScreened" type="number" min="0" max="100" step="5" value="100"></label>
+<label><span data-i="catalogueYield">Rendement net religieux (%)</span><input id="yieldCatalogue" type="number" min="0" max="100" step="5" value="100"></label>
+<label><span data-i="translationRate">Paires acceptées / heure nette</span><input id="translationRate" type="number" min="0" max="600" step="10" value="180"></label>
+<label><span data-i="recruitRate">Nouveaux locuteurs / partenaire (5)</span><input id="recruitRate" type="number" min="0" max="500" step="1" value="50"></label>
+</div>
+<div id="impactTotals" class="impact-totals" aria-live="polite"></div>
+<p class="impact-note" data-i="netYieldNote"></p>
+<h3 data-i="contributionsTitle">Contribution par source</h3>
+<div class="table-scroll" tabindex="0"><table class="impact-table impact-sources"><thead><tr><th data-i="colSource">Source</th><th data-i="colRuntime">Durée potentielle</th><th data-i="impactSpeech">Heures nettes</th><th data-i="impactPairs">Paires</th><th data-i="impactSpeakers">Nouveaux locuteurs</th><th data-i="impactBasis">Méthode / limites</th></tr></thead><tbody id="impactSources"></tbody></table></div>
+<p class="impact-note" data-i="unknownImpactNote"></p>
+<details class="impact-method"><summary data-i="impactMethod">Méthode de projection et conditions d’acceptation</summary><p data-i="impactMethodText"></p><p data-i="translationCaveat"></p><p data-i="speakerCaveat"></p><p data-i="baselineCaveat"></p><a href="https://github.com/kpassiramat77/moba-resource-atlas/blob/main/src/simulation-model.js" target="_blank" rel="noopener" data-i="simulationCode">Code de simulation</a></details>
+</section>
 <section id="inventory" class="table-section">
 <div class="section-title"><div><h2 data-i="inventory">Sources recensées</h2><p data-i="inventoryNote">Classées par priorité de prise de contact. La quantité observée dépend du type de ressource.</p></div><div class="export-actions"><a href="./resources.csv" download data-i="downloadCsv">CSV</a><a href="./resources.json" download>JSON</a><a href="https://github.com/kpassiramat77/moba-resource-atlas" target="_blank" rel="noopener">GitHub</a></div></div>
 <div class="filters"><label class="search"><span data-i="searchLabel">Rechercher</span><input id="query" type="search" placeholder="Nom, plateforme, mot-clé…" autocomplete="off"></label><label><span data-i="category">Type</span><select id="category"></select></label><label><span data-i="priority">Priorité</span><select id="priority"></select></label><label><span data-i="sortLabel">Tri</span><select id="sort"></select></label><button id="reset" class="reset" type="button" data-i="reset">Effacer</button></div>

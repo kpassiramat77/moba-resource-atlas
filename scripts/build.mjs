@@ -12,7 +12,7 @@ for(const r of data.records){
 }
 const counts={};for(const r of data.records)counts[r.cat]=(counts[r.cat]||0)+1;data.counts=counts;
 await mkdir(path.join(root,'dist'),{recursive:true});
-await Promise.all(['index.html','styles.css','app.js'].map(f=>copyFile(path.join(root,'src',f),path.join(root,'dist',f))));
+await Promise.all(['index.html','styles.css','app.js','simulation-model.js'].map(f=>copyFile(path.join(root,'src',f),path.join(root,'dist',f))));
 await writeFile(path.join(root,'dist/data.js'),'window.MOBA_DATA = '+JSON.stringify(data)+';\n');
 await writeFile(path.join(root,'dist/resources.json'),JSON.stringify(data,null,2)+'\n');
 console.log(`Built ${data.records.length} bilingual records and ${data.examples.length} examples; category counts: ${JSON.stringify(counts)}`);

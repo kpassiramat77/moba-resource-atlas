@@ -75,6 +75,7 @@ function render(){
  const mx=Math.max(...runtime.map(r=>r.raw_runtime_seconds));byId('runtimeBars').replaceChildren(...[...runtime].sort((a,b)=>b.raw_runtime_seconds-a.raw_runtime_seconds).map(r=>{let b=elem('div','runtime-bar'),track=elem('div','track'),fill=elem('i',r.runtime_basis);fill.style.width=r.raw_runtime_seconds/mx*100+'%';track.append(fill);b.append(elem('span',null,shortNames[r.id]),track,elem('b',null,duration(r.raw_runtime_seconds)));return b}));
  byId('exampleCount').textContent=examples.length+' '+t('sample');byId('examples').replaceChildren(...examples.map(e=>{const tr=elem('tr');let c=elem('td');c.append(link({url:e.url,label:l(e.title)},null,l(e.title)));tr.append(elem('td',null,e.source),c,elem('td','metric',lang==='fr'?e.durationFr:e.duration),elem('td',null,l(e.qualification)));return tr}));
  renderRows();
+ renderImpact();
 }
 function renderRows(){
  let q=normalize(byId('query').value.trim()),cat=byId('category').value,pri=byId('priority').value;
@@ -106,4 +107,98 @@ byId('sort').addEventListener('change',()=>{currentSort=byId('sort').value;rende
 byId('reset').addEventListener('click',()=>{byId('query').value='';byId('category').value='all';byId('priority').value='all';currentSort='priority';byId('sort').value=currentSort;renderRows()});
 document.querySelectorAll('.tab').forEach(tab=>tab.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(a=>a.classList.toggle('active',a===tab))}));
 byId('share').addEventListener('click',async()=>{let url=location.href;try{if(navigator.share){await navigator.share({title:document.title,url});return}await navigator.clipboard.writeText(url);byId('share').textContent=t('copied');setTimeout(()=>byId('share').textContent=t('share'),1800)}catch(e){if(e.name!=='AbortError')window.prompt(t('share'),url)}});
+Object.assign(i18n.en,{
+ navImpact:"Impact model",impactEyebrow:"SENSITIVITY ANALYSIS",impactTitle:"Potential contribution to the three national targets",impactSubtitle:"How much additional data might be obtained from the identified sources?",baselineTitle:"12% reported · metric-level baseline unknown",
+ baselineNote:"CEGA reported 12% of Moba target data collected on 15 December 2026, but did not publish a separate baseline for hours, sentence pairs, or speakers. The model calculates incremental target coverage, not official progress.",
+ scenarioLabel:"Scenario",conservative:"Conservative",middle:"Middle",optimistic:"Optimistic",custom:"Custom",
+ impactPercentNote:"Each percent is additional coverage of the full target: 50 hours, 6,000 translated pairs and 500 distinct speakers. Scenarios are illustrative assumptions, not forecasts or confidence intervals.",
+ assumptionsTitle:"Adjust conversion assumptions",screenedYield:"Net media / radio yield (%)",catalogueYield:"Net religious catalogue yield (%)",translationRate:"Accepted pairs per net speech hour",recruitRate:"New speakers per partner (5 leads)",
+ netYieldNote:"Yield jointly reflects access, reuse permission, eligible Moba speech, quality review, overlap with other sources and existing project data. With no permission or acceptance, set yield to zero. In each scenario, unquantified archives contribute no modeled hours.",
+ contributionsTitle:"Contribution by resource",impactSpeech:"Net hours",impactPairs:"Translated pairs",impactSpeakers:"New speakers",impactBasis:"Basis / limitation",impactMethod:"Projection methodology and eligibility conditions",simulationCode:"Simulation source code",
+ unknownImpactNote:"— = not quantified or not modeled, not zero available. Individual pairs are rounded for display; totals use unrounded expected counts. Recruitment assumes five separate partners contribute distinct, newly accepted speakers; no current commitment is implied.",
+ impactMethodText:"For each duration-bearing source: incremental net hours = gross seconds ÷ 3,600 × category yield; audio-derived pairs = net hours × assumed pairs per hour. Full-follow-up mode instead uses verse-alignment candidates for the New Testament and audio-derived pairs from screened media only. Sum across sources after applying the net yield assumption. In a real pilot, track language, consent, prior corpus overlap, duplicate media, accepted hours and actual translated segments by source.",
+ translationCaveat:"The pairs-per-hour assumption is a planning parameter, not a measured rate. It assumes the project can transcribe, translate and validate speech as eligible pairs. Written lexicons, existing sentence translations and religious parallel texts could add further value, but counts are excluded until eligibility, rights, alignment and duplication are verified. No double counting of audio-derived and text-derived pairs is assumed.",
+ speakerCaveat:"Recorded voices are not automatically unique or eligible speakers. The speaker scenario models new, explicitly consented recordings recruited through five potential community partners, after deduplication against each other and the national corpus. No speaker count is inferred from followers, views or clip counts.",
+ baselineCaveat:"This is not a prediction of the project's reported 12%. To calculate post-merge progress for a specific target, add the actual accepted baseline and incremental accepted output for that metric, then divide by its target. Pre-existing speech and recruitment overlap must be removed first. All modeled yields can be zero.",
+ pathwayScreen:"Screened metadata → eligible media → validation / translation",pathwayCatalogue:"Catalogue media → license & eligibility check → validation / translation",pathwayRecruit:"Potential new-speaker recruitment partner",pathwayArchive:"Unquantified archive; screen and measure eligible media first",pathwayText:"Potential bilingual text / vocabulary; audit, align and count accepted sentences",pathwayCorpus:"Existing corpus / benchmark; deduplicate and establish baseline, not additional data",pathwayModel:"Model / tooling; supports processing, not new human data",impactTotal:"Modeled total",targetCoverage:"of target",plusPP:"additional target coverage"});
+Object.assign(i18n.fr,{
+ navImpact:"Impact simulé",impactEyebrow:"ANALYSE DE SENSIBILITÉ",impactTitle:"Contribution potentielle aux trois objectifs nationaux",impactSubtitle:"Quel volume de données supplémentaires pourrait être apporté par les ressources recensées ?",baselineTitle:"12 % publiés · base non ventilée",
+ baselineNote:"Le CEGA a annoncé 12 % des données moba ciblées au 15 décembre 2026, sans préciser les valeurs par indicateur (heures, paires traduites, locuteurs). Le modèle estime une contribution additionnelle aux objectifs, pas l’avancement officiel.",
+ scenarioLabel:"Scénario",conservative:"Prudent",middle:"Intermédiaire",optimistic:"Optimiste",custom:"Personnalisé",
+ impactPercentNote:"Chaque pourcentage mesure la couverture additionnelle de l’objectif complet : 50 heures, 6 000 paires traduites et 500 locuteurs distincts. Les scénarios sont des hypothèses, non des prévisions ni des intervalles de confiance.",
+ assumptionsTitle:"Ajuster les hypothèses de conversion",screenedYield:"Rendement net médias / radio (%)",catalogueYield:"Rendement net catalogues religieux (%)",translationRate:"Paires acceptées par heure nette",recruitRate:"Nouveaux locuteurs par partenaire (5 pistes)",
+ netYieldNote:"Le rendement intègre conjointement l’accès, les droits, la parole moba admissible, la qualité et les doublons entre sources et avec le corpus existant. Sans autorisation ou acceptation, choisir un rendement nul. Les archives non quantifiées ne contribuent pas aux heures simulées.",
+ contributionsTitle:"Contribution par ressource",impactSpeech:"Heures nettes",impactPairs:"Paires traduites",impactSpeakers:"Nouveaux locuteurs",impactBasis:"Méthode / limites",impactMethod:"Méthode de projection et conditions d’acceptation",simulationCode:"Code de simulation",
+ unknownImpactNote:"— = non quantifié ou non modélisé ; ne signifie pas zéro disponible. Les paires individuelles sont arrondies à l'affichage ; les totaux partent des valeurs non arrondies. Le recrutement suppose cinq partenaires distincts et de nouveaux locuteurs acceptés ; aucun engagement n’est confirmé.",
+ impactMethodText:"Pour chaque source avec durée : heures nettes additionnelles = secondes brutes ÷ 3 600 × rendement de sa catégorie ; paires dérivées de l’audio = heures nettes × taux de paires par heure. Le mode intégral utilise plutôt les versets candidats pour le Nouveau Testament et les paires audio des seuls médias filtrés. Additionner les sources après application du rendement net. Lors d’un pilote, mesurer par source la langue, le consentement, les doublons, les heures acceptées et les segments traduits.",
+ translationCaveat:"Le taux de paires par heure est une hypothèse de planification, non un résultat mesuré. Il suppose que la parole est transcrite, traduite et validée selon le protocole du projet. Les lexiques écrits, traductions existantes et textes religieux parallèles pourraient apporter d’autres données, mais sont exclus du calcul jusqu’à vérification des droits, de l’alignement, de l’admissibilité et des doublons. Pas de double comptage audio/texte.",
+ speakerCaveat:"Les voix enregistrées ne correspondent pas automatiquement à des locuteurs uniques ou admissibles. Ce scénario modélise de nouveaux enregistrements consentis, via cinq partenaires communautaires potentiels, après déduplication avec le corpus national et entre partenaires. Aucun effectif n’est déduit des abonnés, vues ou vidéos.",
+ baselineCaveat:"Il ne s’agit pas d’une prévision du taux de 12 %. Pour calculer l’avancement après intégration, additionner la base effectivement acceptée et la nouvelle contribution acceptée de chaque indicateur, puis diviser par son objectif. Éliminer les recoupements avant addition. Tous les rendements simulés peuvent être nuls.",
+ pathwayScreen:"Métadonnées → médias admissibles → validation / traduction",pathwayCatalogue:"Catalogue → droits et admissibilité → validation / traduction",pathwayRecruit:"Partenaire potentiel de recrutement de nouveaux locuteurs",pathwayArchive:"Archive non quantifiée ; filtrer et mesurer d’abord",pathwayText:"Texte / lexique bilingue potentiel ; auditer, aligner, compter les phrases acceptées",pathwayCorpus:"Corpus / référence existants ; dédupliquer et établir la base, pas de données supplémentaires",pathwayModel:"Modèle / outil ; aide au traitement, pas de nouvelles données humaines",impactTotal:"Total simulé",targetCoverage:"de l’objectif",plusPP:"de couverture additionnelle"});
+Object.assign(i18n.en,{
+ full:"Full follow-up · stretch",opportunityTitle:"Full-follow-up potential (illustrative upper scenario)",
+ opportunityIntro:"If all identified resources could be accessed, approved and converted at the stated stretch assumptions, the three target quantities could be reached. This is an opportunity scenario, not a measured corpus.",
+ opportunityLimits:"50h 56m of gross runtime, ~7,957 reference verse-alignment units plus ~2,597 potential pairs from screened nonreligious media at 180/hour, and 14 media/community leads × 50 newly accepted speakers. Assumes full eligibility, rights, zero overlap and productive follow-up. For speakers, 36 per lead would already reach 500. Unknown archive sizes and other resources mean the true maximum is not known.",
+ verseEvidence:"The Moba New Testament app confirms verse-by-verse Moba/French or English alignment. A published parallel-corpus study uses 7,957 standard New Testament verse positions; the Moba edition-specific usable count was not measured. These are candidate alignment slots, not validated translated sentences.",
+ mobaApp:"Moba New Testament app",verseCount:"Verse-count reference",pathwayVerse:"~7,957 candidate verse alignments × catalogue yield; one accepted pair per eligible verse assumed",
+ pathwayNoDouble:"Catalogue audio yield modeled; additional translated pairs excluded to avoid duplicate religious text",
+ pathwayRecruit:"Prospective recruitment lead; new eligible speakers assumed",
+ fullFoot:"Full follow-up = 100% of gross runtime accepted, one valid pair per eligible verse plus 180 pairs per screened hour, 50 new speakers across each of the 14 leads. Other scenarios use audio-derived pairs only and five partner leads.",
+ recruitRate:"New speakers per active lead",translationRate:"Accepted pairs per net media hour",
+ unknownImpactNote:"— = not quantified or not modeled. Individual pairs are rounded for display; totals use unrounded values. Recruitment requires distinct, newly accepted speakers; no partner has committed.",
+ translationCaveat:"In full-follow-up mode, the existing Moba New Testament provides approximately 7,957 reference verse slots, multiplied by the catalogue yield and assuming one accepted pair per eligible verse. New pairs from screened media are modeled at the selected rate; other religious materials are excluded from pairs to avoid double counting. Lower scenarios model audio-derived pairs only. All rates are planning assumptions. Lexicons, education and unquantified media could add further value after rights, alignment, domain and overlap checks.",
+ speakerCaveat:"Existing recorded voices are not unique or eligible speakers by default. Full follow-up assumes 14 media/radio lead entries can recruit distinct, consenting eligible new speakers; the lower scenarios assume five specific leads. Some entries may overlap or not be productive. No speaker count is inferred from followers, views, or clips."});
+Object.assign(i18n.fr,{
+ full:"Toutes les pistes · plafond simulé",opportunityTitle:"Potentiel de suivi intégral (scénario maximal illustratif)",
+ opportunityIntro:"Si toutes les ressources recensées étaient accessibles, autorisées et convertibles selon les hypothèses ambitieuses, les trois objectifs pourraient être atteints. Il s’agit d’un potentiel, non d’un corpus effectivement mesuré.",
+ opportunityLimits:"50 h 56 de médias bruts, ~7 957 unités d’alignement de versets et ~2 597 paires potentielles de médias non religieux à 180/h, et 14 pistes médias/communautés × 50 nouveaux locuteurs acceptés. Suppose droits, admissibilité intégrale, aucun doublon et suivi productif. 36 personnes par piste suffiraient à atteindre 500. Le maximum réel reste inconnu (archives et autres ressources non quantifiées).",
+ verseEvidence:"L’application du Nouveau Testament moba confirme l’alignement verset par verset en français ou anglais. Une étude de corpus parallèle utilise 7 957 positions de versets standard ; le nombre admissible de l’édition moba n’a pas été mesuré. Ce sont des unités candidates, non des phrases traduites validées.",
+ mobaApp:"Application Nouveau Testament moba",verseCount:"Référence du nombre de versets",pathwayVerse:"~7 957 alignements candidats × rendement du catalogue ; une paire acceptée par verset admissible",
+ pathwayNoDouble:"Rendement audio modélisé ; nouvelles paires religieuses exclues pour éviter les doublons",
+ pathwayRecruit:"Piste de recrutement ; nouveaux locuteurs admissibles simulés",
+ fullFoot:"Suivi intégral = 100 % des médias bruts acceptés, une paire valide par verset admissible et 180 paires par heure de média filtré, 50 nouveaux locuteurs pour chacune des 14 pistes. Les autres scénarios utilisent les paires dérivées de l’audio et cinq pistes partenaires.",
+ recruitRate:"Nouveaux locuteurs par piste active",translationRate:"Paires acceptées / heure nette de média",
+ unknownImpactNote:"— = non quantifié ou non modélisé. Les paires individuelles sont arrondies à l’affichage ; les totaux partent des valeurs non arrondies. Les locuteurs doivent être distincts et nouvellement acceptés ; aucun engagement n’est confirmé.",
+ translationCaveat:"En mode intégral, le Nouveau Testament moba apporte environ 7 957 positions de versets de référence, multipliées par le rendement du catalogue en supposant une paire acceptée par verset admissible. Les autres paires viennent des médias filtrés ; les autres ressources religieuses sont exclues du calcul des paires pour éviter les doublons. Les scénarios inférieurs utilisent seulement les paires dérivées de l’audio. Les taux sont des hypothèses de planification ; les lexiques, manuels et médias non quantifiés s’ajouteraient après validation.",
+ speakerCaveat:"Les voix enregistrées ne sont pas automatiquement uniques ou admissibles. Le scénario intégral suppose que 14 fiches médias/radio peuvent recruter des locuteurs distincts, consentants et nouvellement acceptés ; les scénarios inférieurs retiennent cinq pistes. Certaines pistes peuvent se recouper ou ne pas aboutir. Aucun effectif n’est déduit des abonnés, vues ou vidéos."});
+const im=window.MOBA_IMPACT,bench=window.MOBA_DATA.benchmark;
+let impactPreset='full',fullProfile=true;
+const formatNum=(v,d=0)=>new Intl.NumberFormat(lang,{minimumFractionDigits:d,maximumFractionDigits:d}).format(v);
+function impactAssumptions(){
+ const get=(id,max)=>Math.min(max,Math.max(0,Number(byId(id).value)||0));
+ return {screened:get('yieldScreened',100)/100,catalogue:get('yieldCatalogue',100)/100,pairsPerHour:get('translationRate',600),perPartner:Math.floor(get('recruitRate',500)),fullFollowup:fullProfile};
+}
+function impactPresetUI(){
+ const select=byId('impactScenario');select.replaceChildren();
+ for(const k of [...Object.keys(im.presets),'custom'])option(select,k,t(k));select.value=impactPreset;
+}
+function applyImpactPreset(k){
+ impactPreset=k;if(k!=='custom'){const a=im.presets[k];fullProfile=Boolean(a.fullFollowup);for(const [id,val] of [['yieldScreened',a.screened*100],['yieldCatalogue',a.catalogue*100],['translationRate',a.pairsPerHour],['recruitRate',a.perPartner]])byId(id).value=val}
+ renderImpact();
+}
+function renderImpact(){
+ impactPresetUI();
+ const targets=[['hours',bench.target_speech_hours,'speechTarget',' h'],['pairs',bench.target_translated_pairs,'pairsTarget',''],['speakers',bench.target_speakers,'speakersTarget','']];
+ function coverageCell(result,key,unit){const d=key==='hours'?2:0;let td=elem('td');td.append(elem('strong',null,formatNum(result.totals[key],d)+unit),elem('small',null,'+'+formatNum(result.coverage[key],1)+'% '+t('targetCoverage')));return td}
+ const summary=Object.entries(im.presets).map(([k,a])=>{const r=im.project(records,a,bench),tr=elem('tr',impactPreset===k?'highlight':'');let label=elem('td');label.append(elem('strong',null,t(k)),elem('small',null,formatNum(a.screened*100)+'% / '+formatNum(a.catalogue*100)+'% · '+a.pairsPerHour+' · '+a.perPartner));tr.append(label,...targets.map(([key,_,__,unit])=>coverageCell(r,key,unit)));return tr});
+ byId('scenarioSummary').replaceChildren(...summary);
+ const r=im.project(records,impactAssumptions(),bench),full=im.project(records,im.presets.full,bench);
+ function boxes(result){return targets.map(([key,target,label,unit])=>{let box=elem('div','impact-kpi'),track=elem('div','impact-track'),fill=elem('i');fill.style.width=Math.min(100,result.coverage[key])+'%';track.append(fill);box.append(elem('small',null,t(label)),elem('strong',null,'+'+formatNum(result.totals[key],key==='hours'?2:0)+unit),elem('small',null,formatNum(result.coverage[key],1)+'% '+t('targetCoverage')+' ('+formatNum(target)+unit+')'),track);return box})}
+ byId('impactTotals').replaceChildren(...boxes(r));byId('fullHeadline').replaceChildren(...boxes(full));
+ let rows=[...r.rows].sort((a,b)=>((b.hours??0)-(a.hours??0))||((b.speakers??0)-(a.speakers??0))||a.id-b.id).map(x=>{
+   const record=records.find(y=>y.id===x.id),tr=elem('tr'),name=elem('td'),basis=elem('td');
+   name.append(record.links.length?link(record.links[0],null,record.name):elem('span',null,record.name));
+   let notes=[];if(record.runtime_basis)notes.push(t(record.runtime_basis==='screened'?'pathwayScreen':'pathwayCatalogue'));
+   else if(record.cat==='text')notes.push(t('pathwayText'));else if([19,20].includes(record.id))notes.push(t('pathwayCorpus'));else if(record.cat==='research')notes.push(t('pathwayModel'));else notes.push(t('pathwayArchive'));
+   if(fullProfile&&record.id===16)notes.push(t('pathwayVerse'));else if(fullProfile&&record.runtime_basis==='catalogue')notes.push(t('pathwayNoDouble'));
+   if(r.partnerIds.includes(record.id))notes.push(t('pathwayRecruit'));
+   basis.textContent=notes.join(' · ');
+   function cell(val,target,digits,unit){const td=elem('td');if(val===null)td.textContent='—';else{td.append(elem('strong',null,formatNum(val,digits)+unit),elem('small',null,'+'+formatNum(val/target*100,1)+'%'))}return td}
+   tr.append(name,elem('td',null,duration(record.raw_runtime_seconds)),cell(x.hours,bench.target_speech_hours,2,' h'),cell(x.pairs,bench.target_translated_pairs,0,''),cell(x.speakers,bench.target_speakers,0,''),basis);return tr;
+ });
+ const total=elem('tr','total-row');total.append(elem('td',null,t('impactTotal')),elem('td',null,duration(gross)),...targets.map(([key,_,__,unit])=>coverageCell(r,key,unit)),elem('td',null,t('plusPP')));
+ byId('impactSources').replaceChildren(total,...rows);
+}
+byId('impactScenario').addEventListener('change',()=>applyImpactPreset(byId('impactScenario').value));
+for(const id of ['yieldScreened','yieldCatalogue','translationRate','recruitRate'])byId(id).addEventListener('input',()=>{impactPreset='custom';renderImpact()});
 render();

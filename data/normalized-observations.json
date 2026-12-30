@@ -1,0 +1,749 @@
+[
+  {
+    "id": 1,
+    "priority": "P1",
+    "owner_name": "ONE HD Television Yendu Kua",
+    "platform": "YouTube • Ghana",
+    "evidence_links": [
+      {
+        "label": "Moba Traditions playlist",
+        "url": "https://www.youtube.com/playlist?list=PLslrLslVm2gPPwUUcqqLnhFBFMABLHMgY"
+      }
+    ],
+    "observed_quantity": "35 candidate videos / 13h 05m raw runtime (23 likely Moba 6h 52m; 12 mixed/uncertain 6h 12m). 113 playlist entries; first 100 screened by title.",
+    "contact_links": [
+      {
+        "label": "Channel About",
+        "url": "https://www.youtube.com/@onehdtelevisionyendukua/about"
+      }
+    ],
+    "contact_note": "[Channel About](https://www.youtube.com/@onehdtelevisionyendukua/about) → View email address (verification required).",
+    "potential_value": "Very high: long street interviews, vocabulary quizzes, diverse voices. Language and rights not yet verified.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 2,
+    "priority": "P1",
+    "owner_name": "Alex Boukale – Le Fils des Savanes",
+    "platform": "YouTube + TikTok • Togo",
+    "evidence_links": [
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@alexboukalefilsdessavanes/videos"
+      },
+      {
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@le_fils_des_savanes"
+      }
+    ],
+    "observed_quantity": "984 YouTube uploads total; 32 of first 33 displayed TikTok clips Moba/Bimoba-tagged. 3 explicit vocabulary/culture candidates ≈11m 31s raw. 1.1M TikTok followers.",
+    "contact_links": [
+      {
+        "label": "TikTok profile / Message",
+        "url": "https://www.tiktok.com/@le_fils_des_savanes"
+      }
+    ],
+    "contact_note": "[TikTok profile / Message](https://www.tiktok.com/@le_fils_des_savanes) (public bio contact also listed on profile).",
+    "potential_value": "Very high: lessons, interviews and community reach; duplicates across platforms possible; hours not established.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 3,
+    "priority": "P1",
+    "owner_name": "Télévision Dapaong–Savanes",
+    "platform": "YouTube + Facebook",
+    "evidence_links": [
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@Televisiondapaongsavanes/videos"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/profile.php?id=100076077242040"
+      }
+    ],
+    "observed_quantity": "327 total YouTube uploads. 4 explicitly Moba-titled clips 27m 04s; 5 further interviews/vox pops 37m 52s; 9 candidates 1h 04m 56s raw.",
+    "contact_links": [
+      {
+        "label": "Business email",
+        "url": "mailto:feldjatoo@gmail.com"
+      }
+    ],
+    "contact_note": "[Business email](mailto:feldjatoo@gmail.com) · WhatsApp +228 92 99 01 01 (channel About lists promotion contact).",
+    "potential_value": "Very high: everyday speech, humor and local interviews. Most music excluded; source rights/language to validate.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 4,
+    "priority": "P1",
+    "owner_name": "Radio Communautaire des Savanes 102.5 FM",
+    "platform": "Radio + Facebook • Dapaong",
+    "evidence_links": [
+      {
+        "label": "Station",
+        "url": "https://radiocommunautairedessavanes.net/a-propos/"
+      },
+      {
+        "label": "Example clip",
+        "url": "https://www.facebook.com/radiorcomdap/videos/518050930770903/"
+      }
+    ],
+    "observed_quantity": "1m 28s mixed Moba/Kotokoli-themed clip; archive hours unknown. Station confirms local-language programming.",
+    "contact_links": [
+      {
+        "label": "Station contact listing",
+        "url": "https://africawebradio.bj/client/inforadio/47"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/radiorcomdap"
+      }
+    ],
+    "contact_note": "[Station contact listing](https://africawebradio.bj/client/inforadio/47): radioruralesavanes@gmail.com, +228 93 40 98 74; [Facebook](https://www.facebook.com/radiorcomdap).",
+    "potential_value": "Very high: potential long-form broadcast archives, varied community topics. Ask for original media and duration by language.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 5,
+    "priority": "P1",
+    "owner_name": "GEME-SA / Savanes Infos",
+    "platform": "Media network • Dapaong",
+    "evidence_links": [
+      {
+        "label": "Partners across Savanes",
+        "url": "https://gemesatogo.org/nos-partenaires/"
+      },
+      {
+        "label": "26-programme campaign",
+        "url": "https://atop.tg/tone-sensibilisation-radiophonique-sur-la-cohesion-sociale-les-professionnels-des-medias-evaluent-les-acquis-a-mi-parcours-de-la-campagne/"
+      }
+    ],
+    "observed_quantity": "26 radio programmes in French and Moba combined reported Dec 2025 (not all Moba or necessarily GEME-SA owned). 16 FM stations, 2 online radios, 4 web outlets.",
+    "contact_links": [
+      {
+        "label": "GEME-SA",
+        "url": "https://gemesatogo.org/"
+      },
+      {
+        "label": "published organizational contact",
+        "url": "https://gemesatogo.org/wp-content/uploads/2024/11/PLAN-STRATEGIQUE-REVISE-GEMESA-2019-2024-VF.pdf#page=1"
+      }
+    ],
+    "contact_note": "[GEME-SA](https://gemesatogo.org/) · [published organizational contact](https://gemesatogo.org/wp-content/uploads/2024/11/PLAN-STRATEGIQUE-REVISE-GEMESA-2019-2024-VF.pdf#page=1): gemesatogo@gmail.com",
+    "potential_value": "Very high: introduction to archive owners; request cleared general-public broadcasts; avoid vulnerable-person or sensitive material.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 6,
+    "priority": "P2",
+    "owner_name": "Laabali Média",
+    "platform": "Facebook + news • Dapaong",
+    "evidence_links": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/laabalinews"
+      },
+      {
+        "label": "Moba food report",
+        "url": "https://www.facebook.com/laabalinews/videos/1135111097183440/"
+      },
+      {
+        "label": "Website",
+        "url": "https://laabali.com/"
+      }
+    ],
+    "observed_quantity": "2m 26s Moba-related report on local mustard; four results in public Facebook search. Language and hours unknown.",
+    "contact_links": [
+      {
+        "label": "Publisher Facebook",
+        "url": "https://www.facebook.com/laabalinews"
+      }
+    ],
+    "contact_note": "[Publisher Facebook](https://www.facebook.com/laabalinews) / Message if enabled; website.",
+    "potential_value": "High: local reportage. Select non-sensitive cultural and everyday subjects only.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 7,
+    "priority": "P2",
+    "owner_name": "YENNU TV",
+    "platform": "Facebook",
+    "evidence_links": [
+      {
+        "label": "Page",
+        "url": "https://www.facebook.com/people/YENNU-TV/100064057272441/"
+      },
+      {
+        "label": "Example non-music lead",
+        "url": "https://www.facebook.com/100064057272441/videos/1100647837007388/"
+      }
+    ],
+    "observed_quantity": "Two search hits; one was musical-instrument themed and excluded from speech count. Duration/language unknown.",
+    "contact_links": [
+      {
+        "label": "Publisher page",
+        "url": "https://www.facebook.com/people/YENNU-TV/100064057272441/"
+      }
+    ],
+    "contact_note": "[Publisher page](https://www.facebook.com/people/YENNU-TV/100064057272441/) / Message if available.",
+    "potential_value": "Medium: culturally relevant archives; confirm Moba versus Bimoba/Gourma, original rights.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 8,
+    "priority": "P2",
+    "owner_name": "Radio Motaog / Radio Télévision Nataan",
+    "platform": "Radio + Facebook • Savanes",
+    "evidence_links": [
+      {
+        "label": "Radio Motaog",
+        "url": "https://worldradio.online/station/radio-motaog/"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/radiotelevisionnataan"
+      }
+    ],
+    "observed_quantity": "Archive hours unknown; directory describes Savanes language/culture programming; actual Moba schedule not established.",
+    "contact_links": [
+      {
+        "label": "Published station directory",
+        "url": "https://worldradio.online/station/radio-motaog/"
+      }
+    ],
+    "contact_note": "[Published station directory](https://worldradio.online/station/radio-motaog/): radionataan@gmail.com (confirm current ownership).",
+    "potential_value": "High potential: request list of talk programmes, not music.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 9,
+    "priority": "P2",
+    "owner_name": "Radio Nataane FM",
+    "platform": "Radio • Bombouaka",
+    "evidence_links": [
+      {
+        "label": "GEME-SA media award Dec 2026",
+        "url": "https://gemesatogo.org/dapaong-les-voix-des-femmes-et-des-jeunes-a-lhonneur-lors-de-lapotheose-du-concours-medias-de-geme-sa/"
+      }
+    ],
+    "observed_quantity": "Archive hours unknown; award for radio production confirms active local producer.",
+    "contact_links": [
+      {
+        "label": "GEME-SA network",
+        "url": "https://gemesatogo.org/nos-partenaires/"
+      },
+      {
+        "label": "HAAC station directory",
+        "url": "https://www.haactogo.tg/wp-content/uploads/2025/05/LISTE-DES-RADIOS-AUTORISEES-AU-31-DEC.-2023.pdf#page=17"
+      }
+    ],
+    "contact_note": "[GEME-SA network](https://gemesatogo.org/nos-partenaires/) or [HAAC station directory](https://www.haactogo.tg/wp-content/uploads/2025/05/LISTE-DES-RADIOS-AUTORISEES-AU-31-DEC.-2023.pdf#page=17).",
+    "potential_value": "Potential interview archive; may overlap with Motaog contact, confirm before treating as independent.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 10,
+    "priority": "P2",
+    "owner_name": "Radio MECAP / Radio Courtoisie / Radio Lagmtaaba / NAFA",
+    "platform": "Radio • Savanes",
+    "evidence_links": [
+      {
+        "label": "GEME-SA partner list",
+        "url": "https://gemesatogo.org/nos-partenaires/"
+      },
+      {
+        "label": "HAAC directory",
+        "url": "https://www.haactogo.tg/wp-content/uploads/2025/05/LISTE-DES-RADIOS-AUTORISEES-AU-31-DEC.-2023.pdf#page=17"
+      }
+    ],
+    "observed_quantity": "Unquantified; Moba programming not individually confirmed.",
+    "contact_links": [],
+    "contact_note": "GEME-SA public email listed above; station contact through official directory.",
+    "potential_value": "Useful discovery leads, not verified Moba corpora. Ask network for relevant archive owners.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 11,
+    "priority": "P3",
+    "owner_name": "Adeline Officiel",
+    "platform": "TikTok • Togo",
+    "evidence_links": [
+      {
+        "label": "Evidence of Moba-language video",
+        "url": "https://togopost.tg/savanes-adeline-tacle-occasions-peinturees/"
+      }
+    ],
+    "observed_quantity": "One spoken-Moba video dated July 6 2024 reported by local press; actual runtime unknown.",
+    "contact_links": [],
+    "contact_note": "Exact account handle/contact not independently matched; do not publish a guessed profile.",
+    "potential_value": "Promising everyday/social commentary creator, still needs identity verification.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 12,
+    "priority": "P3",
+    "owner_name": "Vidéo Moba Togo TV",
+    "platform": "YouTube",
+    "evidence_links": [
+      {
+        "label": "Channel",
+        "url": "https://www.youtube.com/@videomobatogotv746/videos"
+      }
+    ],
+    "observed_quantity": "15 total uploads; mixed music/non-Moba. 1m 50s [speech candidate](https://www.youtube.com/watch?v=jAISvfHkPHg), Moba language not confirmed.",
+    "contact_links": [
+      {
+        "label": "Channel",
+        "url": "https://www.youtube.com/@videomobatogotv746/about"
+      }
+    ],
+    "contact_note": "[Channel](https://www.youtube.com/@videomobatogotv746/about), contact not verified.",
+    "potential_value": "Low priority; creator rights and speech content uncertain.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 13,
+    "priority": "P3",
+    "owner_name": "Savanes Actu",
+    "platform": "Facebook",
+    "evidence_links": [
+      {
+        "label": "One search-result reel",
+        "url": "https://www.facebook.com/reel/1548632679536346/"
+      }
+    ],
+    "observed_quantity": "One public result, speech and duration unverified.",
+    "contact_links": [],
+    "contact_note": "Open reel and use publisher profile; direct email not verified.",
+    "potential_value": "Discovery lead only.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 14,
+    "priority": "P3",
+    "owner_name": "Archives Audiovisuelles du Togo (AATG)",
+    "platform": "YouTube / TikTok / archival media",
+    "evidence_links": [
+      {
+        "label": "YouTube catalogue",
+        "url": "https://www.youtube.com/@ArchivesAudiovisuellesduTogo"
+      },
+      {
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@archives_togo"
+      }
+    ],
+    "observed_quantity": "143 total channel uploads in indexed channel metadata; preservation project covers decades of Togolese radio and television. Moba-specific holdings not verified.",
+    "contact_links": [
+      {
+        "label": "Channel About",
+        "url": "https://www.youtube.com/@ArchivesAudiovisuellesduTogo/about"
+      },
+      {
+        "label": "TikTok profile",
+        "url": "https://www.tiktok.com/@archives_togo"
+      }
+    ],
+    "contact_note": "[Channel About](https://www.youtube.com/@ArchivesAudiovisuellesduTogo/about) or [TikTok profile](https://www.tiktok.com/@archives_togo).",
+    "potential_value": "Potential archive referral, not counted as Moba data.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 15,
+    "priority": "P1",
+    "owner_name": "ATAPEB / SIL Togo-Benin",
+    "platform": "Dictionary, books, grammar",
+    "evidence_links": [
+      {
+        "label": "2016 dictionary",
+        "url": "https://togo-benin.sil.org/resources/archives/85310"
+      },
+      {
+        "label": "2008 dictionary",
+        "url": "https://muaba-benn.com/en/books/dictionary"
+      },
+      {
+        "label": "Webonary",
+        "url": "https://www.webonary.org/moba"
+      }
+    ],
+    "observed_quantity": "5,803 entries in 2016 edition; 440-page 2008 lexicon with about 400 idioms and 14 grammar appendices. Related editions, not additive.",
+    "contact_links": [
+      {
+        "label": "ATAPEB contact",
+        "url": "https://muaba-benn.com/en/contact"
+      },
+      {
+        "label": "SIL contact",
+        "url": "https://togo-benin.sil.org/contact"
+      }
+    ],
+    "contact_note": "[ATAPEB contact](https://muaba-benn.com/en/contact): atapeb@muaba-benn.com · [SIL contact](https://togo-benin.sil.org/contact): Webmaster_Togo-Benin@sil.org",
+    "potential_value": "Very high for text + standard orthography. Rights not confirmed; request machine-readable version and permission.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 16,
+    "priority": "P1",
+    "owner_name": "Faith Comes By Hearing / Bible Society of Togo / Wycliffe",
+    "platform": "Aligned narration / text",
+    "evidence_links": [
+      {
+        "label": "MegaVoice Moba catalogue",
+        "url": "https://megavoice.com/language/moba/"
+      },
+      {
+        "label": "Scripture Earth",
+        "url": "https://www.scriptureearth.org/00eng.php?iso=mfq&rod=00000&var="
+      },
+      {
+        "label": "Moba NT app",
+        "url": "https://play.google.com/store/apps/details?id=org.wycliffe.moba.togo.nt"
+      }
+    ],
+    "observed_quantity": "22h 57m New Testament dramatized audio listed by catalogue; app has parallel French/English text. [2008 text rights reserved](https://arc.dbs.org/data/scripture/MFQWBT/index.html).",
+    "contact_links": [
+      {
+        "label": "MegaVoice contact",
+        "url": "https://megavoice.com/contact/"
+      },
+      {
+        "label": "ATAPEB contact",
+        "url": "https://muaba-benn.com/fr/contact"
+      }
+    ],
+    "contact_note": "[MegaVoice contact](https://megavoice.com/contact/) to identify rights holders; [ATAPEB contact](https://muaba-benn.com/fr/contact) for local edition.",
+    "potential_value": "High volume but narrow domain, known overlap with language corpora likely. Music/drama segments not automatically clean speech.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 17,
+    "priority": "P2",
+    "owner_name": "Global Recordings Network (GRN)",
+    "platform": "Narration and scripted stories",
+    "evidence_links": [
+      {
+        "label": "MegaVoice catalogue",
+        "url": "https://megavoice.com/language/moba/"
+      }
+    ],
+    "observed_quantity": "Six Moba-labelled GRN audio items total 4h 02m rounded catalogue runtime (47+48+42+41+20+44 min). Music possibly present.",
+    "contact_links": [
+      {
+        "label": "GRN Togo contact",
+        "url": "https://globalrecordings.net/en/tg"
+      }
+    ],
+    "contact_note": "[GRN Togo contact](https://globalrecordings.net/en/tg) → Email.",
+    "potential_value": "Useful audio plus source scripts where available; request original recordings and translation rights.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 18,
+    "priority": "P2",
+    "owner_name": "CRU / LUMO",
+    "platform": "Dubbed educational/religious video",
+    "evidence_links": [
+      {
+        "label": "MegaVoice catalogue",
+        "url": "https://megavoice.com/language/moba/"
+      }
+    ],
+    "observed_quantity": "3 LUMO gospel films 9h 31m 24s total; CRU also lists several films/audio. Do not sum into NT hours; editions/content can overlap.",
+    "contact_links": [
+      {
+        "label": "MegaVoice publisher liaison",
+        "url": "https://megavoice.com/contact/"
+      },
+      {
+        "label": "Scripture Earth",
+        "url": "https://www.scriptureearth.org/00eng.php?iso=mfq&rod=00000&var="
+      }
+    ],
+    "contact_note": "[MegaVoice publisher liaison](https://megavoice.com/contact/) · [Scripture Earth](https://www.scriptureearth.org/00eng.php?iso=mfq&rod=00000&var=).",
+    "potential_value": "Useful with rights and clean dialogue; scripted, possible music/background audio, duplicates.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 19,
+    "priority": "P1",
+    "owner_name": "Umbaji / Eyaa-Tom",
+    "platform": "Research/audio dataset",
+    "evidence_links": [
+      {
+        "label": "Dataset",
+        "url": "https://huggingface.co/datasets/Umbaji/Eyaa-Tom"
+      },
+      {
+        "label": "2025 paper",
+        "url": "https://aclanthology.org/2025.africanlp-1.20.pdf"
+      }
+    ],
+    "observed_quantity": "1,010 public audio rows, 402 MB across languages; Moba-only hours not stated. CC BY-NC 4.0; full access by request.",
+    "contact_links": [
+      {
+        "label": "Umbaji contact",
+        "url": "https://www.umbaji.org/en/contact"
+      }
+    ],
+    "contact_note": "[Umbaji contact](https://www.umbaji.org/en/contact): contact@umbaji.org / justin.bakoubolo@umbaji.org",
+    "potential_value": "Baseline for comparison and deduplication, not new outside data.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 20,
+    "priority": "P1",
+    "owner_name": "Voix du Togo / Togo AI Lab",
+    "platform": "National language data collection",
+    "evidence_links": [
+      {
+        "label": "Contribution portal",
+        "url": "https://voixdutogo.gouv.tg/"
+      },
+      {
+        "label": "CEGA report",
+        "url": "https://cega.berkeley.edu/feature/togo-launches-national-effort-to-build-ai-data-in-local-languages/"
+      }
+    ],
+    "observed_quantity": "Dec 15 2026 report: Moba 12% of target data; programme targets 50h validated speech, 6,000 translated sentences, 500 speakers per language. Exact Moba hour count not disclosed.",
+    "contact_links": [
+      {
+        "label": "Government announcement",
+        "url": "https://www.numerique.gouv.tg/actualites/le-togo-mobilise-ses-citoyens-pour-creer-une-intelligence-artificielle-qui-parle-ses-50-langues-nationales"
+      },
+      {
+        "label": "Umbaji liaison",
+        "url": "https://www.umbaji.org/en/contact"
+      }
+    ],
+    "contact_note": "[Government announcement](https://www.numerique.gouv.tg/actualites/le-togo-mobilise-ses-citoyens-pour-creer-une-intelligence-artificielle-qui-parle-ses-50-langues-nationales) · [Umbaji liaison](https://www.umbaji.org/en/contact).",
+    "potential_value": "Priority coordination partner: determine actual gaps and whether outside sources already included.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 21,
+    "priority": "P2",
+    "owner_name": "ASJP",
+    "platform": "Linguistic wordlist",
+    "evidence_links": [
+      {
+        "label": "Moba mfq",
+        "url": "https://asjp.clld.org/languages/MOBA"
+      }
+    ],
+    "observed_quantity": "Small standardized comparative wordlist, source Prost 1967; displayed dataset CC BY 4.0. Count not visible in checked page.",
+    "contact_links": [
+      {
+        "label": "ASJP project",
+        "url": "https://asjp.clld.org/"
+      }
+    ],
+    "contact_note": "[ASJP project](https://asjp.clld.org/)",
+    "potential_value": "Useful open baseline; phonetic transcription not necessarily current spelling.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 22,
+    "priority": "P2",
+    "owner_name": "AfriLangues (langue-africaine.com)",
+    "platform": "Everyday learner prompts",
+    "evidence_links": [
+      {
+        "label": "152 Moba lessons",
+        "url": "https://langue-africaine.com/pages/free-lessons.php?language_id=1"
+      }
+    ],
+    "observed_quantity": "152 lesson prompts displayed; many unanswered, do not count as translated pairs.",
+    "contact_links": [
+      {
+        "label": "Partnership/contact form",
+        "url": "https://langue-africaine.com/legal/contact.php"
+      }
+    ],
+    "contact_note": "[Partnership/contact form](https://langue-africaine.com/legal/contact.php)",
+    "potential_value": "Useful for designing a practical prompt list and collaborating with learners.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 23,
+    "priority": "P2",
+    "owner_name": "Lugha Yangu",
+    "platform": "Community dictionary",
+    "evidence_links": [
+      {
+        "label": "Bimoba dictionary",
+        "url": "https://lughayangu.com/bimoba"
+      }
+    ],
+    "observed_quantity": "Community contribution page exists; verified word count unavailable. Bimoba variety requires review against mfq.",
+    "contact_links": [
+      {
+        "label": "Website",
+        "url": "https://lughayangu.com/bimoba"
+      }
+    ],
+    "contact_note": "[Website](https://lughayangu.com/bimoba)",
+    "potential_value": "Potential contributor pipeline; not a verified Moba corpus.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 24,
+    "priority": "P2",
+    "owner_name": "Meta MMS / Umbaji TTS",
+    "platform": "Existing speech models",
+    "evidence_links": [
+      {
+        "label": "Meta MMS mfq",
+        "url": "https://huggingface.co/facebook/mms-tts-mfq"
+      },
+      {
+        "label": "Umbaji fine-tune",
+        "url": "https://huggingface.co/Umbaji/eyaa-tom-mms-tts-mfq"
+      }
+    ],
+    "observed_quantity": "Existing models (not new human speech); Meta 36.3M params; both CC BY-NC 4.0. Native speaker performance untested.",
+    "contact_links": [
+      {
+        "label": "Hugging Face model discussions",
+        "url": "https://huggingface.co/facebook/mms-tts-mfq/discussions"
+      },
+      {
+        "label": "Umbaji",
+        "url": "https://www.umbaji.org/en/contact"
+      }
+    ],
+    "contact_note": "[Hugging Face model discussions](https://huggingface.co/facebook/mms-tts-mfq/discussions) · [Umbaji](https://www.umbaji.org/en/contact)",
+    "potential_value": "Technical baseline, not raw data; avoid synthetic audio in human speech totals.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 25,
+    "priority": "P2",
+    "owner_name": "OPUS multilingual translation",
+    "platform": "Existing model",
+    "evidence_links": [
+      {
+        "label": "Model card",
+        "url": "https://huggingface.co/vonjack/opus-mt-mul-en-big"
+      }
+    ],
+    "observed_quantity": "Lists mfq source, English target; Moba-specific performance not established.",
+    "contact_links": [
+      {
+        "label": "Model repository",
+        "url": "https://huggingface.co/vonjack/opus-mt-mul-en-big"
+      }
+    ],
+    "contact_note": "[Model repository](https://huggingface.co/vonjack/opus-mt-mul-en-big)",
+    "potential_value": "Benchmark potential only; not proof of adequate bilingual data or French support.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": 26,
+    "priority": "P1",
+    "owner_name": "Peace Corps Togo / Live Lingua",
+    "platform": "Moba-English teaching manual",
+    "evidence_links": [
+      {
+        "label": "Course",
+        "url": "https://www.livelingua.com/course/peace-corps/Moba_Language_Lessons"
+      },
+      {
+        "label": "PDF mirror",
+        "url": "https://yojik.eu/languages/PeaceCorps/Moba/moba2010.pdf#page=3"
+      }
+    ],
+    "observed_quantity": "111 pages, 13 lessons covering greetings, shopping, food, transport, work and more. No audio or video available in this course. Parallel pair count not established.",
+    "contact_links": [
+      {
+        "label": "Peace Corps Togo office",
+        "url": "https://www.peacecorps.gov/togo/about/"
+      },
+      {
+        "label": "Live Lingua contact",
+        "url": "https://www.livelingua.com/public/index.php/contact"
+      }
+    ],
+    "contact_note": "[Peace Corps Togo office](https://www.peacecorps.gov/togo/about/) · [Live Lingua contact](https://www.livelingua.com/public/index.php/contact): support@livelingua.com for course media.",
+    "potential_value": "Very high for practical bilingual text. Host describes collection as public domain; confirm manual-specific rights before republishing. Potential source for recording new aligned audio.",
+    "reviewed_moba_speech_seconds": null,
+    "permission_cleared_seconds": null,
+    "deduplicated_seconds": null,
+    "checked_at": "2026-12-30"
+  }
+]

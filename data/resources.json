@@ -1,0 +1,1507 @@
+{
+  "checkedAt": "2026-12-30",
+  "records": [
+    {
+      "id": 1,
+      "priority": "P1",
+      "name": "ONE HD Television Yendu Kua",
+      "cat": "video",
+      "platform": {
+        "en": "YouTube • Ghana",
+        "fr": "YouTube · Ghana"
+      },
+      "metric": {
+        "en": "13h 05m",
+        "fr": "13 h 05"
+      },
+      "inventory": {
+        "en": "35 candidate videos / 13h 05m raw runtime (23 likely Moba 6h 52m; 12 mixed/uncertain 6h 12m). 113 playlist entries; first 100 screened by title.",
+        "fr": "35 vidéos candidates, 13 h 05 de durée brute (23 probablement en moba : 6 h 52 ; 12 mixtes ou incertaines : 6 h 12). 113 vidéos dans la playlist, 100 titres examinés."
+      },
+      "value": {
+        "en": "Very high: long street interviews, vocabulary quizzes, diverse voices. Language and rights not yet verified.",
+        "fr": "Très utile : entretiens de rue, quiz de vocabulaire et diversité de voix. Langue et droits à confirmer."
+      },
+      "contact": {
+        "en": "Business email is available through the YouTube About tab (verification required).",
+        "fr": "Adresse professionnelle accessible via « À propos » sur YouTube (vérification requise)."
+      },
+      "links": [
+        {
+          "label": "Moba Traditions playlist",
+          "url": "https://www.youtube.com/playlist?list=PLslrLslVm2gPPwUUcqqLnhFBFMABLHMgY",
+          "fr": "Playlist Traditions moba"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Channel About",
+          "url": "https://www.youtube.com/@onehdtelevisionyendukua/about",
+          "fr": "À propos"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 2,
+      "priority": "P1",
+      "name": "Alex Boukale – Le Fils des Savanes",
+      "cat": "video",
+      "platform": {
+        "en": "YouTube + TikTok • Togo",
+        "fr": "YouTube + TikTok · Togo"
+      },
+      "metric": {
+        "en": "984 videos",
+        "fr": "984 vidéos"
+      },
+      "inventory": {
+        "en": "984 YouTube uploads total; 32 of first 33 displayed TikTok clips Moba/Bimoba-tagged. 3 explicit vocabulary/culture candidates ≈11m 31s raw. 1.1M TikTok followers.",
+        "fr": "984 publications YouTube au total. 32 des 33 premières vidéos TikTok affichées portent un hashtag moba/bimoba. Trois vidéos candidates de vocabulaire/culture : ≈ 11 min 31 s. 1,1 M d'abonnés TikTok."
+      },
+      "value": {
+        "en": "Very high: lessons, interviews and community reach; duplicates across platforms possible; hours not established.",
+        "fr": "Très utile : leçons, entretiens et large communauté. Recoupements possibles entre plateformes ; durée de parole inconnue."
+      },
+      "contact": {
+        "en": "TikTok profile has a Message button and lists public contact details.",
+        "fr": "Profil TikTok avec bouton Message et coordonnées publiques."
+      },
+      "links": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@alexboukalefilsdessavanes/videos",
+          "fr": "YouTube"
+        },
+        {
+          "label": "TikTok",
+          "url": "https://www.tiktok.com/@le_fils_des_savanes",
+          "fr": "TikTok"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "TikTok profile / Message",
+          "url": "https://www.tiktok.com/@le_fils_des_savanes",
+          "fr": "Profil TikTok / Message"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 3,
+      "priority": "P1",
+      "name": "Télévision Dapaong–Savanes",
+      "cat": "video",
+      "platform": {
+        "en": "YouTube + Facebook",
+        "fr": "YouTube + Facebook"
+      },
+      "metric": {
+        "en": "1h 05m",
+        "fr": "1 h 05"
+      },
+      "inventory": {
+        "en": "327 total YouTube uploads. 4 explicitly Moba-titled clips 27m 04s; 5 further interviews/vox pops 37m 52s; 9 candidates 1h 04m 56s raw.",
+        "fr": "327 vidéos YouTube au total. 4 titres explicitement moba : 27 min 04 s ; 5 entretiens supplémentaires : 37 min 52 s. 9 vidéos candidates : 1 h 04 min 56 s."
+      },
+      "value": {
+        "en": "Very high: everyday speech, humor and local interviews. Most music excluded; source rights/language to validate.",
+        "fr": "Parole quotidienne, humour et entretiens locaux. Les clips musicaux ont été écartés du décompte ; langue et droits à confirmer."
+      },
+      "contact": {
+        "en": "Public email and WhatsApp for promotion inquiries are listed in the channel About section.",
+        "fr": "Courriel et WhatsApp professionnels indiqués dans la présentation YouTube."
+      },
+      "links": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@Televisiondapaongsavanes/videos",
+          "fr": "YouTube"
+        },
+        {
+          "label": "Facebook",
+          "url": "https://www.facebook.com/profile.php?id=100076077242040",
+          "fr": "Facebook"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Business email",
+          "url": "mailto:feldjatoo@gmail.com",
+          "fr": "Courriel professionnel"
+        },
+        {
+          "label": "WhatsApp (business)",
+          "url": "https://wa.me/22892990101",
+          "fr": "WhatsApp professionnel"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 4,
+      "priority": "P1",
+      "name": "Radio Communautaire des Savanes 102.5 FM",
+      "cat": "radio",
+      "platform": {
+        "en": "Radio + Facebook • Dapaong",
+        "fr": "Radio + Facebook · Dapaong"
+      },
+      "metric": {
+        "en": "1m 28s",
+        "fr": "1 min 28 s"
+      },
+      "inventory": {
+        "en": "1m 28s mixed Moba/Kotokoli-themed clip; archive hours unknown. Station confirms local-language programming.",
+        "fr": "Clip sur une plaisanterie moba/kotokoli : 1 min 28 s. Durée des archives inconnue. Programmation en langues locales confirmée par la station."
+      },
+      "value": {
+        "en": "Very high: potential long-form broadcast archives, varied community topics. Ask for original media and duration by language.",
+        "fr": "Grand potentiel : émissions longues et sujets communautaires variés. Demander les archives originales et leurs durées par langue."
+      },
+      "contact": {
+        "en": "Station directory and Facebook page.",
+        "fr": "Annuaire de la station et page Facebook."
+      },
+      "links": [
+        {
+          "label": "Station",
+          "url": "https://radiocommunautairedessavanes.net/a-propos/",
+          "fr": "Station"
+        },
+        {
+          "label": "Example clip",
+          "url": "https://www.facebook.com/radiorcomdap/videos/518050930770903/",
+          "fr": "Extrait"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Station contact listing",
+          "url": "https://africawebradio.bj/client/inforadio/47",
+          "fr": "Annuaire / coordonnées"
+        },
+        {
+          "label": "Facebook",
+          "url": "https://www.facebook.com/radiorcomdap",
+          "fr": "Facebook"
+        },
+        {
+          "label": "radioruralesavanes@gmail.com",
+          "url": "mailto:radioruralesavanes@gmail.com",
+          "fr": "radioruralesavanes@gmail.com"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 5,
+      "priority": "P1",
+      "name": "GEME-SA / Savanes Infos",
+      "cat": "radio",
+      "platform": {
+        "en": "Media network • Dapaong",
+        "fr": "Réseau de médias · Dapaong"
+      },
+      "metric": {
+        "en": "26 programmes",
+        "fr": "26 émissions"
+      },
+      "inventory": {
+        "en": "26 radio programmes in French and Moba combined reported Dec 2025 (not all Moba or necessarily GEME-SA owned). 16 FM stations, 2 online radios, 4 web outlets.",
+        "fr": "26 émissions en français et en moba réunis (bilan de décembre 2025). 16 radios FM, 2 radios en ligne et 4 sites web. Pas nécessairement toutes produites par GEME-SA."
+      },
+      "value": {
+        "en": "Very high: introduction to archive owners; request cleared general-public broadcasts; avoid vulnerable-person or sensitive material.",
+        "fr": "Mise en relation avec les détenteurs d'archives. Privilégier les émissions destinées au grand public, avec autorisations."
+      },
+      "contact": {
+        "en": "Public organization contact and website.",
+        "fr": "Courriel public de l'organisation et site officiel."
+      },
+      "links": [
+        {
+          "label": "Partners across Savanes",
+          "url": "https://gemesatogo.org/nos-partenaires/",
+          "fr": "Partenaires des Savanes"
+        },
+        {
+          "label": "26-programme campaign",
+          "url": "https://atop.tg/tone-sensibilisation-radiophonique-sur-la-cohesion-sociale-les-professionnels-des-medias-evaluent-les-acquis-a-mi-parcours-de-la-campagne/",
+          "fr": "Campagne : 26 émissions"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "GEME-SA",
+          "url": "https://gemesatogo.org/",
+          "fr": "GEME-SA"
+        },
+        {
+          "label": "published organizational contact",
+          "url": "https://gemesatogo.org/wp-content/uploads/2024/11/PLAN-STRATEGIQUE-REVISE-GEMESA-2019-2024-VF.pdf#page=1",
+          "fr": "Coordonnées de l'association"
+        },
+        {
+          "label": "gemesatogo@gmail.com",
+          "url": "mailto:gemesatogo@gmail.com",
+          "fr": "gemesatogo@gmail.com"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 6,
+      "priority": "P2",
+      "name": "Laabali Média",
+      "cat": "video",
+      "platform": {
+        "en": "Facebook + news • Dapaong",
+        "fr": "Facebook + presse · Dapaong"
+      },
+      "metric": {
+        "en": "2m 26s",
+        "fr": "2 min 26 s"
+      },
+      "inventory": {
+        "en": "2m 26s Moba-related report on local mustard; four results in public Facebook search. Language and hours unknown.",
+        "fr": "Reportage sur la moutarde moba : 2 min 26 s. Quatre résultats dans la recherche publique Facebook. Langue et durée totale inconnues."
+      },
+      "value": {
+        "en": "High: local reportage. Select non-sensitive cultural and everyday subjects only.",
+        "fr": "Reportages locaux : privilégier les sujets culturels et quotidiens non sensibles."
+      },
+      "contact": {
+        "en": "Publisher website and Facebook page.",
+        "fr": "Page Facebook et site du média."
+      },
+      "links": [
+        {
+          "label": "Facebook",
+          "url": "https://www.facebook.com/laabalinews",
+          "fr": "Facebook"
+        },
+        {
+          "label": "Moba food report",
+          "url": "https://www.facebook.com/laabalinews/videos/1135111097183440/",
+          "fr": "Reportage culinaire moba"
+        },
+        {
+          "label": "Website",
+          "url": "https://laabali.com/",
+          "fr": "Site web"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Publisher Facebook",
+          "url": "https://www.facebook.com/laabalinews",
+          "fr": "Page Facebook"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 7,
+      "priority": "P2",
+      "name": "YENNU TV",
+      "cat": "video",
+      "platform": {
+        "en": "Facebook",
+        "fr": "Facebook"
+      },
+      "metric": {
+        "en": "Unquantified",
+        "fr": "À quantifier"
+      },
+      "inventory": {
+        "en": "Two search hits; one was musical-instrument themed and excluded from speech count. Duration/language unknown.",
+        "fr": "Deux résultats repérés ; l'un consacré à un instrument de musique a été exclu du décompte de parole. Durée et langue inconnues."
+      },
+      "value": {
+        "en": "Medium: culturally relevant archives; confirm Moba versus Bimoba/Gourma, original rights.",
+        "fr": "Archives culturelles ; distinguer moba, bimoba et gourma et confirmer les droits."
+      },
+      "contact": {
+        "en": "Publisher page; message if available.",
+        "fr": "Page officielle Facebook, messagerie selon disponibilité."
+      },
+      "links": [
+        {
+          "label": "Page",
+          "url": "https://www.facebook.com/people/YENNU-TV/100064057272441/",
+          "fr": "Page"
+        },
+        {
+          "label": "Example non-music lead",
+          "url": "https://www.facebook.com/100064057272441/videos/1100647837007388/",
+          "fr": "Vidéo à examiner"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Publisher page",
+          "url": "https://www.facebook.com/people/YENNU-TV/100064057272441/",
+          "fr": "Page du média"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 8,
+      "priority": "P2",
+      "name": "Radio Motaog / Radio Télévision Nataan",
+      "cat": "radio",
+      "platform": {
+        "en": "Radio + Facebook • Savanes",
+        "fr": "Radio + Facebook · Savanes"
+      },
+      "metric": {
+        "en": "Unquantified",
+        "fr": "À quantifier"
+      },
+      "inventory": {
+        "en": "Archive hours unknown; directory describes Savanes language/culture programming; actual Moba schedule not established.",
+        "fr": "Archives non quantifiées. Annuaire décrivant une programmation culturelle et linguistique des Savanes ; grille en moba non confirmée."
+      },
+      "value": {
+        "en": "High potential: request list of talk programmes, not music.",
+        "fr": "Demander la liste des émissions parlées, hors musique."
+      },
+      "contact": {
+        "en": "Published station directory; confirm current ownership.",
+        "fr": "Annuaire de la station ; confirmer l'adresse actuelle."
+      },
+      "links": [
+        {
+          "label": "Radio Motaog",
+          "url": "https://worldradio.online/station/radio-motaog/",
+          "fr": "Radio Motaog"
+        },
+        {
+          "label": "Facebook",
+          "url": "https://www.facebook.com/radiotelevisionnataan",
+          "fr": "Facebook"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Published station directory",
+          "url": "https://worldradio.online/station/radio-motaog/",
+          "fr": "Annuaire de la station"
+        },
+        {
+          "label": "radionataan@gmail.com",
+          "url": "mailto:radionataan@gmail.com",
+          "fr": "radionataan@gmail.com"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 9,
+      "priority": "P2",
+      "name": "Radio Nataane FM",
+      "cat": "radio",
+      "platform": {
+        "en": "Radio • Bombouaka",
+        "fr": "Radio · Bombouaka"
+      },
+      "metric": {
+        "en": "Unquantified",
+        "fr": "À quantifier"
+      },
+      "inventory": {
+        "en": "Archive hours unknown; award for radio production confirms active local producer.",
+        "fr": "Durée des archives inconnue ; un prix de la production radio en décembre 2026 confirme l'activité locale."
+      },
+      "value": {
+        "en": "Potential interview archive; may overlap with Motaog contact, confirm before treating as independent.",
+        "fr": "Archives d'entretiens possibles ; confirmer le lien éventuel avec Radio Motaog avant de compter séparément."
+      },
+      "contact": {
+        "en": "GEME-SA network or HAAC station directory.",
+        "fr": "Réseau GEME-SA et annuaire HAAC."
+      },
+      "links": [
+        {
+          "label": "GEME-SA media award Dec 2026",
+          "url": "https://gemesatogo.org/dapaong-les-voix-des-femmes-et-des-jeunes-a-lhonneur-lors-de-lapotheose-du-concours-medias-de-geme-sa/",
+          "fr": "Prix GEME-SA déc. 2026"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "GEME-SA network",
+          "url": "https://gemesatogo.org/nos-partenaires/",
+          "fr": "Réseau GEME-SA"
+        },
+        {
+          "label": "HAAC station directory",
+          "url": "https://www.haactogo.tg/wp-content/uploads/2025/05/LISTE-DES-RADIOS-AUTORISEES-AU-31-DEC.-2023.pdf#page=17",
+          "fr": "Annuaire HAAC"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 10,
+      "priority": "P2",
+      "name": "Radio MECAP / Radio Courtoisie / Radio Lagmtaaba / NAFA",
+      "cat": "radio",
+      "platform": {
+        "en": "Radio • Savanes",
+        "fr": "Radio · Savanes"
+      },
+      "metric": {
+        "en": "4 stations",
+        "fr": "4 stations"
+      },
+      "inventory": {
+        "en": "Unquantified; Moba programming not individually confirmed.",
+        "fr": "Durées inconnues. La programmation en moba de chaque station n'a pas été confirmée."
+      },
+      "value": {
+        "en": "Useful discovery leads, not verified Moba corpora. Ask network for relevant archive owners.",
+        "fr": "Pistes pour repérer les propriétaires d'archives, pas des corpus moba vérifiés."
+      },
+      "contact": {
+        "en": "GEME-SA network or official station directory.",
+        "fr": "Réseau GEME-SA et annuaire officiel des stations."
+      },
+      "links": [
+        {
+          "label": "GEME-SA partner list",
+          "url": "https://gemesatogo.org/nos-partenaires/",
+          "fr": "Partenaires GEME-SA"
+        },
+        {
+          "label": "HAAC directory",
+          "url": "https://www.haactogo.tg/wp-content/uploads/2025/05/LISTE-DES-RADIOS-AUTORISEES-AU-31-DEC.-2023.pdf#page=17",
+          "fr": "Annuaire HAAC"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "GEME-SA email",
+          "url": "mailto:gemesatogo@gmail.com",
+          "fr": "Courriel GEME-SA"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 11,
+      "priority": "P3",
+      "name": "Adeline Officiel",
+      "cat": "video",
+      "platform": {
+        "en": "TikTok • Togo",
+        "fr": "TikTok · Togo"
+      },
+      "metric": {
+        "en": "1 reported clip",
+        "fr": "1 vidéo signalée"
+      },
+      "inventory": {
+        "en": "One spoken-Moba video dated July 6 2024 reported by local press; actual runtime unknown.",
+        "fr": "Une vidéo parlée en moba du 6 juillet 2024 est signalée par la presse locale ; durée inconnue."
+      },
+      "value": {
+        "en": "Promising everyday/social commentary creator, still needs identity verification.",
+        "fr": "Commentaires sur la vie quotidienne. Profil exact et identité à vérifier."
+      },
+      "contact": {
+        "en": "Exact account/contact not verified; see the news article.",
+        "fr": "Profil/contact non confirmé ; consulter l'article."
+      },
+      "links": [
+        {
+          "label": "Evidence of Moba-language video",
+          "url": "https://togopost.tg/savanes-adeline-tacle-occasions-peinturees/",
+          "fr": "Article sur la vidéo moba"
+        }
+      ],
+      "contacts": [],
+      "rights": "check"
+    },
+    {
+      "id": 12,
+      "priority": "P3",
+      "name": "Vidéo Moba Togo TV",
+      "cat": "video",
+      "platform": {
+        "en": "YouTube",
+        "fr": "YouTube"
+      },
+      "metric": {
+        "en": "15 videos",
+        "fr": "15 vidéos"
+      },
+      "inventory": {
+        "en": "15 total uploads; mixed music/non-Moba. 1m 50s speech candidate, Moba language not confirmed.",
+        "fr": "15 vidéos au total, mélange de musique et d'autres langues. Une vidéo candidate de 1 min 50 s ; langue non confirmée."
+      },
+      "value": {
+        "en": "Low priority; creator rights and speech content uncertain.",
+        "fr": "Priorité faible tant que les droits et la parole moba ne sont pas confirmés."
+      },
+      "contact": {
+        "en": "YouTube channel; contact not independently verified.",
+        "fr": "Chaîne YouTube ; contact direct non vérifié."
+      },
+      "links": [
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@videomobatogotv746/videos",
+          "fr": "Chaîne"
+        },
+        {
+          "label": "speech candidate",
+          "url": "https://www.youtube.com/watch?v=jAISvfHkPHg",
+          "fr": "Extrait candidat"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Channel",
+          "url": "https://www.youtube.com/@videomobatogotv746/about",
+          "fr": "Chaîne"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 13,
+      "priority": "P3",
+      "name": "Savanes Actu",
+      "cat": "video",
+      "platform": {
+        "en": "Facebook",
+        "fr": "Facebook"
+      },
+      "metric": {
+        "en": "1 result",
+        "fr": "1 résultat"
+      },
+      "inventory": {
+        "en": "One public result, speech and duration unverified.",
+        "fr": "Un résultat public ; parole et durée non vérifiées."
+      },
+      "value": {
+        "en": "Discovery lead only.",
+        "fr": "Piste à examiner."
+      },
+      "contact": {
+        "en": "Open the reel to find the publisher.",
+        "fr": "Ouvrir la vidéo pour accéder à la page de l'éditeur."
+      },
+      "links": [
+        {
+          "label": "One search-result reel",
+          "url": "https://www.facebook.com/reel/1548632679536346/",
+          "fr": "Reel repéré"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Publisher reel",
+          "url": "https://www.facebook.com/reel/1548632679536346/",
+          "fr": "Reel du média"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 14,
+      "priority": "P3",
+      "name": "Archives Audiovisuelles du Togo (AATG)",
+      "cat": "video",
+      "platform": {
+        "en": "YouTube / TikTok / archival media",
+        "fr": "YouTube / TikTok / archives"
+      },
+      "metric": {
+        "en": "143 videos",
+        "fr": "143 vidéos"
+      },
+      "inventory": {
+        "en": "143 total channel uploads in indexed channel metadata; preservation project covers decades of Togolese radio and television. Moba-specific holdings not verified.",
+        "fr": "143 vidéos au total dans les métadonnées indexées. Projet de conservation des archives audiovisuelles du Togo. Fonds spécifiquement moba non confirmés."
+      },
+      "value": {
+        "en": "Potential archive referral, not counted as Moba data.",
+        "fr": "Possible orientation vers des archives ; aucun volume moba comptabilisé."
+      },
+      "contact": {
+        "en": "Channel About or TikTok profile.",
+        "fr": "Chaîne YouTube et profil TikTok."
+      },
+      "links": [
+        {
+          "label": "YouTube catalogue",
+          "url": "https://www.youtube.com/@ArchivesAudiovisuellesduTogo",
+          "fr": "Catalogue YouTube"
+        },
+        {
+          "label": "TikTok",
+          "url": "https://www.tiktok.com/@archives_togo",
+          "fr": "TikTok"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Channel About",
+          "url": "https://www.youtube.com/@ArchivesAudiovisuellesduTogo/about",
+          "fr": "À propos"
+        },
+        {
+          "label": "TikTok profile",
+          "url": "https://www.tiktok.com/@archives_togo",
+          "fr": "Profil TikTok"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 15,
+      "priority": "P1",
+      "name": "ATAPEB / SIL Togo-Benin",
+      "cat": "text",
+      "platform": {
+        "en": "Dictionary, books, grammar",
+        "fr": "Dictionnaire, livres, grammaire"
+      },
+      "metric": {
+        "en": "5,803 entries",
+        "fr": "5 803 entrées"
+      },
+      "inventory": {
+        "en": "5,803 entries in 2016 edition; 440-page 2008 lexicon with about 400 idioms and 14 grammar appendices. Related editions, not additive.",
+        "fr": "5 803 entrées dans l'édition de 2016 ; lexique de 2008 de 440 pages avec environ 400 expressions et 14 annexes de grammaire. Éditions apparentées, à ne pas additionner."
+      },
+      "value": {
+        "en": "Very high for text + standard orthography. Rights not confirmed; request machine-readable version and permission.",
+        "fr": "Référence pour le texte et l'orthographe. Demander une version exploitable et l'autorisation de réutilisation."
+      },
+      "contact": {
+        "en": "ATAPEB and SIL official contacts.",
+        "fr": "Contacts officiels ATAPEB et SIL Togo-Bénin."
+      },
+      "links": [
+        {
+          "label": "2016 dictionary",
+          "url": "https://togo-benin.sil.org/resources/archives/85310",
+          "fr": "Dictionnaire 2016"
+        },
+        {
+          "label": "2008 dictionary",
+          "url": "https://muaba-benn.com/en/books/dictionary",
+          "fr": "Dictionnaire 2008"
+        },
+        {
+          "label": "Webonary",
+          "url": "https://www.webonary.org/moba",
+          "fr": "Webonary"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "ATAPEB contact",
+          "url": "https://muaba-benn.com/en/contact",
+          "fr": "Contact ATAPEB"
+        },
+        {
+          "label": "SIL contact",
+          "url": "https://togo-benin.sil.org/contact",
+          "fr": "Contact SIL"
+        },
+        {
+          "label": "atapeb@muaba-benn.com",
+          "url": "mailto:atapeb@muaba-benn.com",
+          "fr": "atapeb@muaba-benn.com"
+        },
+        {
+          "label": "Webmaster_Togo-Benin@sil.org",
+          "url": "mailto:Webmaster_Togo-Benin@sil.org",
+          "fr": "Webmaster_Togo-Benin@sil.org"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 16,
+      "priority": "P1",
+      "name": "Faith Comes By Hearing / Bible Society of Togo / Wycliffe",
+      "cat": "audio",
+      "platform": {
+        "en": "Aligned narration / text",
+        "fr": "Narration et texte alignés"
+      },
+      "metric": {
+        "en": "22h 57m",
+        "fr": "22 h 57"
+      },
+      "inventory": {
+        "en": "22h 57m New Testament dramatized audio listed by catalogue; app has parallel French/English text. 2008 text rights reserved.",
+        "fr": "22 h 57 de Nouveau Testament audio dramatisé selon le catalogue ; application avec textes français et anglais parallèles. Droits réservés pour le texte de 2008."
+      },
+      "value": {
+        "en": "High volume but narrow domain, known overlap with language corpora likely. Music/drama segments not automatically clean speech.",
+        "fr": "Volume important mais domaine limité ; recoupements possibles avec les corpus existants. Musique et bruit à exclure."
+      },
+      "contact": {
+        "en": "MegaVoice to identify rights holders; ATAPEB for local edition.",
+        "fr": "Contacter MegaVoice pour les ayants droit et ATAPEB pour l'édition locale."
+      },
+      "links": [
+        {
+          "label": "MegaVoice Moba catalogue",
+          "url": "https://megavoice.com/language/moba/",
+          "fr": "Catalogue MegaVoice moba"
+        },
+        {
+          "label": "Scripture Earth",
+          "url": "https://www.scriptureearth.org/00eng.php?iso=mfq&rod=00000&var=",
+          "fr": "Scripture Earth"
+        },
+        {
+          "label": "Moba NT app",
+          "url": "https://play.google.com/store/apps/details?id=org.wycliffe.moba.togo.nt",
+          "fr": "Application NT moba"
+        },
+        {
+          "label": "2008 text rights reserved",
+          "url": "https://arc.dbs.org/data/scripture/MFQWBT/index.html",
+          "fr": "Droits du texte 2008"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "MegaVoice contact",
+          "url": "https://megavoice.com/contact/",
+          "fr": "Contact MegaVoice"
+        },
+        {
+          "label": "ATAPEB contact",
+          "url": "https://muaba-benn.com/fr/contact",
+          "fr": "Contact ATAPEB"
+        }
+      ],
+      "rights": "reserved"
+    },
+    {
+      "id": 17,
+      "priority": "P2",
+      "name": "Global Recordings Network (GRN)",
+      "cat": "audio",
+      "platform": {
+        "en": "Narration and scripted stories",
+        "fr": "Narration et récits"
+      },
+      "metric": {
+        "en": "4h 02m",
+        "fr": "4 h 02"
+      },
+      "inventory": {
+        "en": "Six Moba-labelled GRN audio items total 4h 02m rounded catalogue runtime (47+48+42+41+20+44 min). Music possibly present.",
+        "fr": "Six ressources audio moba de GRN : 4 h 02 selon les durées arrondies du catalogue (47 + 48 + 42 + 41 + 20 + 44 min). Musique possible."
+      },
+      "value": {
+        "en": "Useful audio plus source scripts where available; request original recordings and translation rights.",
+        "fr": "Audio et scripts éventuels ; demander les originaux et les droits de traduction."
+      },
+      "contact": {
+        "en": "GRN Togo contact page.",
+        "fr": "Contact du bureau GRN au Togo."
+      },
+      "links": [
+        {
+          "label": "MegaVoice catalogue",
+          "url": "https://megavoice.com/language/moba/",
+          "fr": "MegaVoice catalogue"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "GRN Togo contact",
+          "url": "https://globalrecordings.net/en/tg",
+          "fr": "Contact GRN Togo"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 18,
+      "priority": "P2",
+      "name": "CRU / LUMO",
+      "cat": "audio",
+      "platform": {
+        "en": "Dubbed educational/religious video",
+        "fr": "Vidéo doublée / religieuse"
+      },
+      "metric": {
+        "en": "9h 31m",
+        "fr": "9 h 31"
+      },
+      "inventory": {
+        "en": "3 LUMO gospel films 9h 31m 24s total; CRU also lists several films/audio. Do not sum into NT hours; editions/content can overlap.",
+        "fr": "Trois films des Évangiles LUMO : 9 h 31 min 24 s au total. CRU propose aussi des films et audios. Ne pas additionner au Nouveau Testament : recoupements possibles."
+      },
+      "value": {
+        "en": "Useful with rights and clean dialogue; scripted, possible music/background audio, duplicates.",
+        "fr": "Dialogues utiles sous réserve de droits ; contenu scénarisé, musique/bruit et doublons éventuels."
+      },
+      "contact": {
+        "en": "MegaVoice publisher liaison and Scripture Earth.",
+        "fr": "MegaVoice pour contacter les éditeurs ; Scripture Earth."
+      },
+      "links": [
+        {
+          "label": "MegaVoice catalogue",
+          "url": "https://megavoice.com/language/moba/",
+          "fr": "MegaVoice catalogue"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "MegaVoice publisher liaison",
+          "url": "https://megavoice.com/contact/",
+          "fr": "Contact éditeur MegaVoice"
+        },
+        {
+          "label": "Scripture Earth",
+          "url": "https://www.scriptureearth.org/00eng.php?iso=mfq&rod=00000&var=",
+          "fr": "Scripture Earth"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 19,
+      "priority": "P1",
+      "name": "Umbaji / Eyaa-Tom",
+      "cat": "research",
+      "platform": {
+        "en": "Research/audio dataset",
+        "fr": "Recherche / corpus audio"
+      },
+      "metric": {
+        "en": "1,010 rows",
+        "fr": "1 010 lignes"
+      },
+      "inventory": {
+        "en": "1,010 public audio rows, 402 MB across languages; Moba-only hours not stated. CC BY-NC 4.0; full access by request.",
+        "fr": "1 010 lignes audio publiques, 402 Mo, toutes langues confondues. Durée moba non indiquée. CC BY-NC 4.0 ; accès intégral sur demande."
+      },
+      "value": {
+        "en": "Baseline for comparison and deduplication, not new outside data.",
+        "fr": "Référence pour comparer et dédupliquer, pas de nouvelles données externes."
+      },
+      "contact": {
+        "en": "Official organizational contacts.",
+        "fr": "Contacts officiels Umbaji."
+      },
+      "links": [
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/Umbaji/Eyaa-Tom",
+          "fr": "Corpus"
+        },
+        {
+          "label": "2025 paper",
+          "url": "https://aclanthology.org/2025.africanlp-1.20.pdf",
+          "fr": "Article scientifique 2025"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Umbaji contact",
+          "url": "https://www.umbaji.org/en/contact",
+          "fr": "Contact Umbaji"
+        },
+        {
+          "label": "contact@umbaji.org",
+          "url": "mailto:contact@umbaji.org",
+          "fr": "contact@umbaji.org"
+        },
+        {
+          "label": "justin.bakoubolo@umbaji.org",
+          "url": "mailto:justin.bakoubolo@umbaji.org",
+          "fr": "justin.bakoubolo@umbaji.org"
+        }
+      ],
+      "rights": "nc"
+    },
+    {
+      "id": 20,
+      "priority": "P1",
+      "name": "Voix du Togo / Togo AI Lab",
+      "cat": "research",
+      "platform": {
+        "en": "National language data collection",
+        "fr": "Collecte nationale"
+      },
+      "metric": {
+        "en": "12% of target",
+        "fr": "12 % de l'objectif"
+      },
+      "inventory": {
+        "en": "Dec 15 2026 report: Moba 12% of target data; programme targets 50h validated speech, 6,000 translated sentences, 500 speakers per language. Exact Moba hour count not disclosed.",
+        "fr": "Bilan du 15 décembre 2026 : Moba à 12 % de l'objectif. Cibles par langue : 50 h de parole validée, 6 000 phrases traduites, 500 locuteurs. Nombre exact d'heures moba non publié."
+      },
+      "value": {
+        "en": "Priority coordination partner: determine actual gaps and whether outside sources already included.",
+        "fr": "Partenaire prioritaire pour déterminer les manques réels et les sources déjà intégrées."
+      },
+      "contact": {
+        "en": "Official government portal/announcement and Umbaji liaison.",
+        "fr": "Portail officiel, annonce gouvernementale et contact Umbaji."
+      },
+      "links": [
+        {
+          "label": "Contribution portal",
+          "url": "https://voixdutogo.gouv.tg/",
+          "fr": "Portail de contribution"
+        },
+        {
+          "label": "CEGA report",
+          "url": "https://cega.berkeley.edu/feature/togo-launches-national-effort-to-build-ai-data-in-local-languages/",
+          "fr": "Bilan CEGA"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Government announcement",
+          "url": "https://www.numerique.gouv.tg/actualites/le-togo-mobilise-ses-citoyens-pour-creer-une-intelligence-artificielle-qui-parle-ses-50-langues-nationales",
+          "fr": "Annonce gouvernementale"
+        },
+        {
+          "label": "Umbaji liaison",
+          "url": "https://www.umbaji.org/en/contact",
+          "fr": "Contact Umbaji"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 21,
+      "priority": "P2",
+      "name": "ASJP",
+      "cat": "text",
+      "platform": {
+        "en": "Linguistic wordlist",
+        "fr": "Lexique linguistique"
+      },
+      "metric": {
+        "en": "Open wordlist",
+        "fr": "Lexique ouvert"
+      },
+      "inventory": {
+        "en": "Small standardized comparative wordlist, source Prost 1967; displayed dataset CC BY 4.0. Count not visible in checked page.",
+        "fr": "Petit lexique comparatif standardisé (Prost, 1967), code mfq. Licence affichée CC BY 4.0. Nombre d'entrées non visible."
+      },
+      "value": {
+        "en": "Useful open baseline; phonetic transcription not necessarily current spelling.",
+        "fr": "Référence ouverte ; notation phonétique à distinguer de l'orthographe actuelle."
+      },
+      "contact": {
+        "en": "ASJP project site.",
+        "fr": "Site du projet ASJP."
+      },
+      "links": [
+        {
+          "label": "Moba mfq",
+          "url": "https://asjp.clld.org/languages/MOBA",
+          "fr": "Moba mfq"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "ASJP project",
+          "url": "https://asjp.clld.org/",
+          "fr": "Projet ASJP"
+        }
+      ],
+      "rights": "cc"
+    },
+    {
+      "id": 22,
+      "priority": "P2",
+      "name": "AfriLangues (langue-africaine.com)",
+      "cat": "text",
+      "platform": {
+        "en": "Everyday learner prompts",
+        "fr": "Phrases d'apprentissage"
+      },
+      "metric": {
+        "en": "152 lessons",
+        "fr": "152 leçons"
+      },
+      "inventory": {
+        "en": "152 lesson prompts displayed; many unanswered, do not count as translated pairs.",
+        "fr": "152 propositions de leçons moba affichées. Beaucoup sont sans réponse ; ne pas les compter comme phrases traduites."
+      },
+      "value": {
+        "en": "Useful for designing a practical prompt list and collaborating with learners.",
+        "fr": "Utile pour construire des exercices pratiques et collaborer avec les apprenants."
+      },
+      "contact": {
+        "en": "Official contact/partnership form.",
+        "fr": "Formulaire officiel de contact et partenariat."
+      },
+      "links": [
+        {
+          "label": "152 Moba lessons",
+          "url": "https://langue-africaine.com/pages/free-lessons.php?language_id=1",
+          "fr": "152 leçons moba"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Partnership/contact form",
+          "url": "https://langue-africaine.com/legal/contact.php",
+          "fr": "Formulaire de partenariat"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 23,
+      "priority": "P2",
+      "name": "Lugha Yangu",
+      "cat": "text",
+      "platform": {
+        "en": "Community dictionary",
+        "fr": "Dictionnaire communautaire"
+      },
+      "metric": {
+        "en": "Unquantified",
+        "fr": "À quantifier"
+      },
+      "inventory": {
+        "en": "Community contribution page exists; verified word count unavailable. Bimoba variety requires review against mfq.",
+        "fr": "Page de contribution disponible ; nombre de mots vérifiés inconnu. La variété bimoba doit être comparée au moba mfq."
+      },
+      "value": {
+        "en": "Potential contributor pipeline; not a verified Moba corpus.",
+        "fr": "Piste pour recruter des contributeurs, pas un corpus moba vérifié."
+      },
+      "contact": {
+        "en": "Community website.",
+        "fr": "Site communautaire."
+      },
+      "links": [
+        {
+          "label": "Bimoba dictionary",
+          "url": "https://lughayangu.com/bimoba",
+          "fr": "Dictionnaire bimoba"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Website",
+          "url": "https://lughayangu.com/bimoba",
+          "fr": "Site web"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 24,
+      "priority": "P2",
+      "name": "Meta MMS / Umbaji TTS",
+      "cat": "research",
+      "platform": {
+        "en": "Existing speech models",
+        "fr": "Modèles de synthèse vocale"
+      },
+      "metric": {
+        "en": "2 models",
+        "fr": "2 modèles"
+      },
+      "inventory": {
+        "en": "Existing models (not new human speech); Meta 36.3M params; both CC BY-NC 4.0. Native speaker performance untested.",
+        "fr": "Modèles existants, pas de nouvelles voix humaines. Meta : 36,3 M de paramètres ; les deux modèles CC BY-NC 4.0. Qualité non évaluée par des locuteurs."
+      },
+      "value": {
+        "en": "Technical baseline, not raw data; avoid synthetic audio in human speech totals.",
+        "fr": "Références techniques, à exclure du décompte des heures humaines."
+      },
+      "contact": {
+        "en": "Model discussion and Umbaji.",
+        "fr": "Discussions Hugging Face et contact Umbaji."
+      },
+      "links": [
+        {
+          "label": "Meta MMS mfq",
+          "url": "https://huggingface.co/facebook/mms-tts-mfq",
+          "fr": "Meta MMS mfq"
+        },
+        {
+          "label": "Umbaji fine-tune",
+          "url": "https://huggingface.co/Umbaji/eyaa-tom-mms-tts-mfq",
+          "fr": "Modèle Umbaji"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Hugging Face model discussions",
+          "url": "https://huggingface.co/facebook/mms-tts-mfq/discussions",
+          "fr": "Discussions Hugging Face"
+        },
+        {
+          "label": "Umbaji",
+          "url": "https://www.umbaji.org/en/contact",
+          "fr": "Umbaji"
+        }
+      ],
+      "rights": "nc"
+    },
+    {
+      "id": 25,
+      "priority": "P2",
+      "name": "OPUS multilingual translation",
+      "cat": "research",
+      "platform": {
+        "en": "Existing model",
+        "fr": "Modèle de traduction"
+      },
+      "metric": {
+        "en": "Experimental model",
+        "fr": "Modèle expérimental"
+      },
+      "inventory": {
+        "en": "Lists mfq source, English target; Moba-specific performance not established.",
+        "fr": "Le code mfq est indiqué en langue source et l'anglais en cible ; qualité spécifique au moba non démontrée."
+      },
+      "value": {
+        "en": "Benchmark potential only; not proof of adequate bilingual data or French support.",
+        "fr": "Référence à tester, pas preuve d'un corpus suffisant ni de la traduction vers le français."
+      },
+      "contact": {
+        "en": "Model repository.",
+        "fr": "Dépôt du modèle."
+      },
+      "links": [
+        {
+          "label": "Model card",
+          "url": "https://huggingface.co/vonjack/opus-mt-mul-en-big",
+          "fr": "Fiche du modèle"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Model repository",
+          "url": "https://huggingface.co/vonjack/opus-mt-mul-en-big",
+          "fr": "Dépôt du modèle"
+        }
+      ],
+      "rights": "check"
+    },
+    {
+      "id": 26,
+      "priority": "P1",
+      "name": "Peace Corps Togo / Live Lingua",
+      "cat": "text",
+      "platform": {
+        "en": "Moba-English teaching manual",
+        "fr": "Manuel moba–anglais"
+      },
+      "metric": {
+        "en": "111 pages",
+        "fr": "111 pages"
+      },
+      "inventory": {
+        "en": "111 pages, 13 lessons covering greetings, shopping, food, transport, work and more. No audio or video available in this course. Parallel pair count not established.",
+        "fr": "111 pages et 13 leçons : salutations, achats, alimentation, transports, travail, etc. Aucun audio ni vidéo disponible. Nombre de phrases alignées inconnu."
+      },
+      "value": {
+        "en": "Very high for practical bilingual text. Host describes collection as public domain; confirm manual-specific rights before republishing. Potential source for recording new aligned audio.",
+        "fr": "Très utile pour les textes bilingues de la vie quotidienne. L'hébergeur présente sa collection comme relevant du domaine public ; confirmer les droits du manuel. Potentiel de nouveaux enregistrements alignés."
+      },
+      "contact": {
+        "en": "Peace Corps Togo office and Live Lingua course support.",
+        "fr": "Bureau Peace Corps au Togo et contact Live Lingua."
+      },
+      "links": [
+        {
+          "label": "Course",
+          "url": "https://www.livelingua.com/course/peace-corps/Moba_Language_Lessons",
+          "fr": "Cours"
+        },
+        {
+          "label": "PDF mirror",
+          "url": "https://yojik.eu/languages/PeaceCorps/Moba/moba2010.pdf#page=3",
+          "fr": "Manuel PDF"
+        }
+      ],
+      "contacts": [
+        {
+          "label": "Peace Corps Togo office",
+          "url": "https://www.peacecorps.gov/togo/about/",
+          "fr": "Bureau Peace Corps Togo"
+        },
+        {
+          "label": "Live Lingua contact",
+          "url": "https://www.livelingua.com/public/index.php/contact",
+          "fr": "Contact Live Lingua"
+        },
+        {
+          "label": "support@livelingua.com",
+          "url": "mailto:support@livelingua.com",
+          "fr": "support@livelingua.com"
+        }
+      ],
+      "rights": "check"
+    }
+  ],
+  "examples": [
+    {
+      "source": "ONE HD",
+      "title": {
+        "en": "Dapaong street vocabulary quiz",
+        "fr": "Quiz de vocabulaire dans les rues de Dapaong"
+      },
+      "url": "https://www.youtube.com/watch?v=39w6YDOMnaU",
+      "duration": "~50 min",
+      "qualification": {
+        "en": "Title and description explicitly identify Moba interviews",
+        "fr": "Titre et description : entretiens en moba"
+      },
+      "durationFr": "~50 min"
+    },
+    {
+      "source": "ONE HD",
+      "title": {
+        "en": "Local food preparation",
+        "fr": "Préparation de nourriture locale"
+      },
+      "url": "https://www.youtube.com/watch?v=WXRLF2iccHI",
+      "duration": "~85 min",
+      "qualification": {
+        "en": "Moba-labelled, speech proportion unknown",
+        "fr": "Titre moba ; proportion parlée inconnue"
+      },
+      "durationFr": "~85 min"
+    },
+    {
+      "source": "Alex Boukale",
+      "title": {
+        "en": "Names of things in Moba",
+        "fr": "Noms des choses en moba"
+      },
+      "url": "https://www.youtube.com/watch?v=9u3ebIY6pFo",
+      "duration": "~3 min",
+      "qualification": {
+        "en": "Explicit learning video",
+        "fr": "Vidéo d'apprentissage explicite"
+      },
+      "durationFr": "~3 min"
+    },
+    {
+      "source": "Alex Boukale",
+      "title": {
+        "en": "Moba/Gourma cultural points",
+        "fr": "Points de culture moba/gourma"
+      },
+      "url": "https://www.youtube.com/watch?v=D5yzVLkUiko",
+      "duration": "3:58",
+      "qualification": {
+        "en": "Dialect and speech need review",
+        "fr": "Variété et parole à vérifier"
+      },
+      "durationFr": "3:58"
+    },
+    {
+      "source": "Alex Boukale",
+      "title": {
+        "en": "Moba/Gourma history",
+        "fr": "Histoire moba/gourma"
+      },
+      "url": "https://www.youtube.com/watch?v=jqLOcgB0ukI",
+      "duration": "4:33",
+      "qualification": {
+        "en": "Mixed-variety candidate",
+        "fr": "Variété mixte possible"
+      },
+      "durationFr": "4:33"
+    },
+    {
+      "source": "Alex Boukale",
+      "title": {
+        "en": "The farmer and herder",
+        "fr": "Le paysan et l'éleveur"
+      },
+      "url": "https://www.tiktok.com/@le_fils_des_savanes/video/7507933609198669061",
+      "duration": "Unknown",
+      "qualification": {
+        "en": "Original-sound, Moba-tagged; confirm actual speech and consent",
+        "fr": "Son original, hashtag moba ; parole et consentement à confirmer"
+      },
+      "durationFr": "Inconnue"
+    },
+    {
+      "source": "Dapaong TV",
+      "title": {
+        "en": "Micro-trottoir: names of years in Moba",
+        "fr": "Micro-trottoir : les années en moba"
+      },
+      "url": "https://www.youtube.com/watch?v=CM18Ib4eNQY",
+      "duration": "9:31",
+      "qualification": {
+        "en": "Explicit vocabulary and street speech",
+        "fr": "Vocabulaire et parole de rue"
+      },
+      "durationFr": "9:31"
+    },
+    {
+      "source": "Dapaong TV",
+      "title": {
+        "en": "Currency amounts in Moba",
+        "fr": "Les montants d'argent en moba"
+      },
+      "url": "https://www.youtube.com/watch?v=IDsYA7Poydc",
+      "duration": "8:04",
+      "qualification": {
+        "en": "Explicit practical vocabulary",
+        "fr": "Vocabulaire pratique"
+      },
+      "durationFr": "8:04"
+    },
+    {
+      "source": "Dapaong TV",
+      "title": {
+        "en": "Moba comedy",
+        "fr": "Comédie moba"
+      },
+      "url": "https://www.youtube.com/watch?v=bfb7qIgYmso",
+      "duration": "3:38",
+      "qualification": {
+        "en": "Scripted or spontaneous to review",
+        "fr": "Dialogue scénarisé ou spontané à vérifier"
+      },
+      "durationFr": "3:38"
+    },
+    {
+      "source": "Dapaong TV",
+      "title": {
+        "en": "Moba comedy: Koda Boy",
+        "fr": "Comédie moba : Koda Boy"
+      },
+      "url": "https://www.youtube.com/watch?v=oJwzfZ4vn7g",
+      "duration": "5:51",
+      "qualification": {
+        "en": "Speech/music mix unknown",
+        "fr": "Mélange parole/musique inconnu"
+      },
+      "durationFr": "5:51"
+    },
+    {
+      "source": "Dapaong TV",
+      "title": {
+        "en": "Interview with Goto and Gozo",
+        "fr": "Entretien avec Goto et Gozo"
+      },
+      "url": "https://www.youtube.com/watch?v=sd_6NUT_xmc",
+      "duration": "11:37",
+      "qualification": {
+        "en": "Language not confirmed",
+        "fr": "Langue non confirmée"
+      },
+      "durationFr": "11:37"
+    },
+    {
+      "source": "Dapaong TV",
+      "title": {
+        "en": "Guest N-Yannale",
+        "fr": "Invité N-Yannale"
+      },
+      "url": "https://www.youtube.com/watch?v=zFAzNq4LrtU",
+      "duration": "11:19",
+      "qualification": {
+        "en": "Language not confirmed",
+        "fr": "Langue non confirmée"
+      },
+      "durationFr": "11:19"
+    },
+    {
+      "source": "Dapaong TV",
+      "title": {
+        "en": "Street interview",
+        "fr": "Micro-trottoir"
+      },
+      "url": "https://www.youtube.com/watch?v=24GDMNRzw9A",
+      "duration": "3:47",
+      "qualification": {
+        "en": "Language not confirmed",
+        "fr": "Langue non confirmée"
+      },
+      "durationFr": "3:47"
+    },
+    {
+      "source": "Dapaong TV",
+      "title": {
+        "en": "Django One interview",
+        "fr": "Entretien Django One"
+      },
+      "url": "https://www.youtube.com/watch?v=X-O3uz9aLUk",
+      "duration": "2:20",
+      "qualification": {
+        "en": "Language not confirmed",
+        "fr": "Langue non confirmée"
+      },
+      "durationFr": "2:20"
+    },
+    {
+      "source": "Dapaong TV",
+      "title": {
+        "en": "March 8 street interview",
+        "fr": "Micro-trottoir du 8 mars"
+      },
+      "url": "https://www.youtube.com/watch?v=IFTB_2OFsNo",
+      "duration": "8:49",
+      "qualification": {
+        "en": "Language not confirmed",
+        "fr": "Langue non confirmée"
+      },
+      "durationFr": "8:49"
+    },
+    {
+      "source": "Radio Savanes",
+      "title": {
+        "en": "Moba/Kotokoli story",
+        "fr": "Histoire moba/kotokoli"
+      },
+      "url": "https://www.facebook.com/radiorcomdap/videos/518050930770903/",
+      "duration": "1:28",
+      "qualification": {
+        "en": "Mixed-language candidate",
+        "fr": "Contenu potentiellement mixte"
+      },
+      "durationFr": "1:28"
+    },
+    {
+      "source": "Laabali",
+      "title": {
+        "en": "Moba mustard report",
+        "fr": "Reportage sur la moutarde moba"
+      },
+      "url": "https://www.facebook.com/laabalinews/videos/1135111097183440/",
+      "duration": "2:26",
+      "qualification": {
+        "en": "Language unknown",
+        "fr": "Langue inconnue"
+      },
+      "durationFr": "2:26"
+    }
+  ],
+  "counts": {
+    "video": 9,
+    "radio": 5,
+    "text": 5,
+    "audio": 3,
+    "research": 4
+  }
+}

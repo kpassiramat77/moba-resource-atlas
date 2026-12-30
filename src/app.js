@@ -12,43 +12,98 @@ function elem(tag,cls,txt){const a=document.createElement(tag);if(cls)a.classNam
 function link(item,cls,label){const a=elem('a',cls,label||item[lang==='fr'?'fr':'label']||item.label);a.href=item.url;if(!item.url.startsWith('mailto:')){a.target='_blank';a.rel='noopener noreferrer'}return a}
 function option(select,value,label){let o=elem('option',null,label);o.value=value;select.append(o);}
 function setLanguage(v){lang=v;document.documentElement.lang=v;document.title=t('title')+' | Moba / MFQ';const u=new URL(location.href);u.searchParams.set('lang',v);history.replaceState(null,'',u);render()}
+Object.assign(i18n.fr,{
+ brand:"Inventaire de données linguistiques",eyebrow:"TOGO · SAVANES · MFQ",title:"Inventaire des ressources moba",
+ sub:"Identifier les sources de données existantes, estimer leur volume et faciliter la prise de contact avec leurs détenteurs.",
+ dateLabel:"Date du relevé",version:"Inventaire v1 · relevé manuel",navInventory:"Inventaire",navStats:"Statistiques",navMethod:"Méthode",navSamples:"Enregistrements",viewLabel:"Vue",
+ interpret:"À retenir",interpretText:"Le volume brut représente le potentiel de médias repérés, pas des heures de parole moba uniques et validées. D'autres archives restent à quantifier.",
+ inventory:"Sources recensées",inventoryNote:"Classées par priorité de prise de contact. Les unités de quantité diffèrent selon les ressources.",
+ downloadCsv:"CSV",searchLabel:"Rechercher",category:"Type",sortLabel:"Tri",sortPriority:"Priorité",sortRuntime:"Durée brute",sortName:"Nom A–Z",reset:"Effacer",
+ scrollHint:"Sur téléphone : faire défiler le tableau horizontalement.",colRank:"Priorité",colSource:"Source / plateforme",colContent:"Contenu",colQuantity:"Quantité observée",colRuntime:"Durée potentielle",colRights:"Droits / données",colAction:"Source / contact",recording:"Enregistrement",qualification:"Qualification",
+ tableFoot:"P1 = priorité élevée · P2 = à explorer · P3 = piste à vérifier. — = inconnu / non applicable. Durée potentielle = durée brute, pas de parole validée.",
+ statsTitle:"Statistiques et couverture",statsSubtitle:"Métriques séparées par unité et niveau de vérification",coverage:"Types de ressources",prioDistribution:"Priorité de recherche",benchmark:"Collecte nationale · CEGA",
+ benchmarkLabel:" de l’objectif moba annoncé",benchNote:"Objectifs par langue. Heures moba réellement validées non publiées. Bilan du 15/12/2026.",runtimeTitle:"Durée brute repérée par source",runtimeNote:"Chaque barre représente la durée brute observée. Les autres archives n'ont pas été quantifiées.",runtimeSplit:"Décomposition du potentiel brut",grossCaveat:"La somme peut inclure des doublons, des éditions qui se recoupent, de la musique et d'autres langues ; ce n'est pas un corpus unique.",
+ screened:"Candidats médias / radio",catalogue:"Catalogues religieux",gross:"Potentiel brut total",unknownRuntime:"À quantifier",verifiedUnknown:"Non mesuré",withRuntime:"sources avec durée",of:"sur",entries:"fiches",rawBasis:"Origine : métadonnées",catBasis:"Origine : catalogue",
+ k1:"Sources recensées",k1n:"Fiches, pas des corpus uniques",k2:"Potentiel brut identifié",k2n:"8 sources avec durée mesurée/cataloguée",k3:"Enregistrements exemples",k3n:"Liens vers des médias publics",k4:"Priorité élevée",k4n:"Sources à examiner en premier",k5:"Parole validée",k5n:"Durée nette autorisée non mesurée",
+ methodTitle:"Méthode et limites",methodText:"Inventaire de métadonnées publiques et de catalogues, sans téléchargement de médias ni prise de contact. Les durées brutes peuvent inclure du silence, de la musique, d'autres langues ou des doublons. Les chiffres de distribution utilisent les 26 fiches, une catégorie principale par fiche. Les durées potentielles sont la somme de huit observations ; les autres durées restent inconnues.",foot:"Inventaire indépendant · aucune affiliation officielle revendiquée."});
+Object.assign(i18n.en,{
+ brand:"Language data inventory",eyebrow:"TOGO · SAVANES · MFQ",title:"Moba resource inventory",
+ sub:"Identify existing data sources, quantify their potential volume, and connect researchers with the people who hold them.",
+ dateLabel:"Observation date",version:"Inventory v1 · manual review",navInventory:"Inventory",navStats:"Statistics",navMethod:"Methodology",navSamples:"Recordings",viewLabel:"View",
+ interpret:"Key point",interpretText:"Gross runtime shows potential media already identified, not unique, validated Moba speech. Other archives remain unquantified.",
+ inventory:"Source registry",inventoryNote:"Ranked by proposed outreach priority. Observed quantity units vary by resource type.",
+ downloadCsv:"CSV",searchLabel:"Search",category:"Type",sortLabel:"Sort",sortPriority:"Priority",sortRuntime:"Raw runtime",sortName:"Name A–Z",reset:"Clear",
+ scrollHint:"On mobile, scroll the table horizontally.",colRank:"Priority",colSource:"Source / platform",colContent:"Content",colQuantity:"Observed quantity",colRuntime:"Potential runtime",colRights:"Rights / data",colAction:"Source / contact",recording:"Recording",qualification:"Qualification",
+ tableFoot:"P1 = high priority · P2 = explore · P3 = verify lead. — = unknown / not applicable. Potential runtime means gross media, not validated speech.",
+ statsTitle:"Statistics and coverage",statsSubtitle:"Metrics separated by unit and evidence level",coverage:"Resource types",prioDistribution:"Research priority",benchmark:"National collection · CEGA",
+ benchmarkLabel:" of the reported Moba target",benchNote:"Targets per language. Actual validated Moba hours are not published. Report dated 15 Dec 2026.",runtimeTitle:"Identified raw runtime by source",runtimeNote:"Each bar represents observed gross runtime. Other archives remain unquantified.",runtimeSplit:"Gross potential breakdown",grossCaveat:"The total can include overlapping editions, duplicates, music and other languages; it is not a unique corpus.",
+ screened:"Screened media / radio",catalogue:"Religious catalogues",gross:"Total gross potential",unknownRuntime:"Unquantified",verifiedUnknown:"Not measured",withRuntime:"sources with runtime",of:"of",entries:"entries",rawBasis:"Basis: metadata",catBasis:"Basis: catalogue",
+ k1:"Sources identified",k1n:"Entries, not unique corpora",k2:"Identified gross potential",k2n:"8 sources with screened/catalogued durations",k3:"Recording examples",k3n:"Links to public media",k4:"High-priority leads",k4n:"Sources to review first",k5:"Validated speech",k5n:"Authorized net duration not measured",
+ methodTitle:"Methodology and limitations",methodText:"Inventory of public metadata and catalogues, without downloading media or contacting owners. Gross durations may include silence, music, other languages or duplicates. Distribution statistics use the 26 entries with one primary category each. Potential runtime is the sum of eight observations; remaining durations are unknown.",foot:"Independent research inventory · no official affiliation claimed."});
+let currentSort='priority';
+const cats=['video','radio','text','audio','research'];
+const palette=['#195a42','#d1a932','#426f91','#b84b53','#83958d'];
+const shortNames={1:"ONE HD",2:"Alex Boukale",3:"Dapaong TV",4:"Radio Savanes",6:"Laabali",16:"New Testament",17:"GRN",18:"LUMO"};
+function duration(sec){if(sec==null)return '—';let minutes=Math.round(sec/60);let h=Math.floor(minutes/60),m=minutes%60;if(sec<3600)return lang==='fr'?Math.floor(sec/60)+' min '+String(sec%60).padStart(2,'0')+' s':Math.floor(sec/60)+'m '+String(sec%60).padStart(2,'0')+'s';return lang==='fr'?h+' h '+String(m).padStart(2,'0'):h+'h '+String(m).padStart(2,'0')+'m'}
+const runtime=records.filter(r=>Number.isFinite(r.raw_runtime_seconds));
+const totals=runtime.reduce((o,r)=>(o[r.runtime_basis]+=r.raw_runtime_seconds,o),{screened:0,catalogue:0});
+const gross=totals.screened+totals.catalogue;
+function makeDonut(el,series,center,unit){
+ const total=series.reduce((s,x)=>s+x.value,0);let pos=0;
+ const stops=series.map(x=>{const a=pos;pos+=100*x.value/total;return x.color+' '+a+'% '+pos+'%'});
+ const chart=elem('div','donut');chart.style.background='conic-gradient('+stops.join(',')+')';chart.setAttribute('role','img');chart.setAttribute('aria-label',series.map(x=>x.label+': '+x.display).join(', '));
+ const c=elem('div','donut-center');c.append(elem('b',null,center),elem('small',null,unit));chart.append(c);
+ const legend=elem('div','chart-legend');
+ for(const s of series){const line=elem('div','legend-line');let sw=elem('span','swatch');sw.style.background=s.color;line.append(sw,elem('span',null,s.label),elem('b',null,s.display+' · '+Math.round(s.value/total*100)+'%'));legend.append(line)}
+ el.replaceChildren(chart,legend);
+}
 function render(){
  document.querySelectorAll('[data-i]').forEach(n=>n.textContent=t(n.dataset.i));
- byId('query').placeholder=t('placeholder');
- byId('fr').setAttribute('aria-pressed',String(lang==='fr'));byId('en').setAttribute('aria-pressed',String(lang==='en'));
- let currentCat=byId('category').value,currentPri=byId('priority').value;
- byId('category').replaceChildren(); option(byId('category'),'all',t('all'));for(let k of ['video','radio','text','audio','research'])option(byId('category'),k,t(k));byId('category').value=currentCat||'all';
- byId('priority').replaceChildren();option(byId('priority'),'all',t('allp'));for(let k of ['P1','P2','P3'])option(byId('priority'),k,t(k));byId('priority').value=currentPri||'all';
- const ks=[['k1',String(records.length),'k1n'],['k2',lang==='fr'?'13 h 05':'13h 05m','k2n'],['k3',lang==='fr'?'5 803':'5,803','k3n'],['k4',lang==='fr'?'111 pages':'111 pages','k4n']];
+ byId('query').placeholder=t('placeholder');byId('fr').setAttribute('aria-pressed',String(lang==='fr'));byId('en').setAttribute('aria-pressed',String(lang==='en'));
+ const currentCat=byId('category').value,currentPri=byId('priority').value;
+ byId('category').replaceChildren();option(byId('category'),'all',t('all'));for(const k of cats)option(byId('category'),k,t(k));byId('category').value=currentCat||'all';
+ byId('priority').replaceChildren();option(byId('priority'),'all',t('allp'));for(const k of ['P1','P2','P3'])option(byId('priority'),k,t(k));byId('priority').value=currentPri||'all';
+ byId('sort').replaceChildren();option(byId('sort'),'priority',t('sortPriority'));option(byId('sort'),'runtime',t('sortRuntime'));option(byId('sort'),'name',t('sortName'));byId('sort').value=currentSort;
+ const priorities=['P1','P2','P3'].map(k=>({k,n:records.filter(r=>r.priority===k).length}));
+ const ks=[['k1',records.length,'k1n'],['k2',duration(gross),'k2n'],['k3',examples.length,'k3n'],['k4',priorities[0].n,'k4n'],['k5',t('verifiedUnknown'),'k5n']];
  byId('kpis').replaceChildren(...ks.map(([label,metric,sub])=>{let box=elem('div','kpi');box.append(elem('span','k-label',t(label)),elem('strong',null,metric),elem('p',null,t(sub)));return box}));
- let max=Math.max(...Object.values(counts));byId('bars').replaceChildren(...['video','radio','text','audio','research'].map(k=>{let bar=elem('div','bar-row');let track=elem('div','bar-track'),fill=elem('div','bar-fill');fill.style.width=100*(counts[k]||0)/max+'%';track.append(fill);bar.append(elem('span',null,t(k)),track,elem('span','bar-n',counts[k]||0));return bar}));
- byId('exampleCount').textContent=examples.length+' '+t('sample');
- byId('examples').replaceChildren(...examples.map(e=>{let row=elem('div','example-row'),desc=elem('div');desc.append(link({url:e.url,label:l(e.title)},null,l(e.title)),elem('small',null,e.source));row.append(desc,elem('span','example-time',lang==='fr'?e.durationFr:e.duration),elem('div',null,l(e.qualification)));return row}));
+ makeDonut(byId('categoryPie'),cats.map((k,i)=>({label:t(k),value:counts[k],display:String(counts[k]),color:palette[i]})),records.length,t('entries'));
+ makeDonut(byId('priorityPie'),priorities.map((v,i)=>({label:t(v.k),value:v.n,display:String(v.n),color:[palette[0],palette[1],'#a5b2aa'][i]})),records.length,t('entries'));
+ makeDonut(byId('runtimePie'),['screened','catalogue'].map((k,i)=>({label:t(k),value:totals[k],display:duration(totals[k]),color:[palette[0],palette[1]][i]})),duration(gross),lang==='fr'?'brut':'gross');
+ const rtab=elem('table','runtime-table');
+ for(const [k,v] of [['screened',totals.screened],['catalogue',totals.catalogue],['gross',gross]]){const tr=elem('tr',k==='gross'?'total':null);tr.append(elem('td',null,t(k)),elem('td',null,duration(v)));rtab.append(tr)}byId('runtimeTable').replaceChildren(rtab);
+ const mx=Math.max(...runtime.map(r=>r.raw_runtime_seconds));byId('runtimeBars').replaceChildren(...[...runtime].sort((a,b)=>b.raw_runtime_seconds-a.raw_runtime_seconds).map(r=>{let b=elem('div','runtime-bar'),track=elem('div','track'),fill=elem('i',r.runtime_basis);fill.style.width=r.raw_runtime_seconds/mx*100+'%';track.append(fill);b.append(elem('span',null,shortNames[r.id]),track,elem('b',null,duration(r.raw_runtime_seconds)));return b}));
+ byId('exampleCount').textContent=examples.length+' '+t('sample');byId('examples').replaceChildren(...examples.map(e=>{const tr=elem('tr');let c=elem('td');c.append(link({url:e.url,label:l(e.title)},null,l(e.title)));tr.append(elem('td',null,e.source),c,elem('td','metric',lang==='fr'?e.durationFr:e.duration),elem('td',null,l(e.qualification)));return tr}));
  renderRows();
 }
 function renderRows(){
  let q=normalize(byId('query').value.trim()),cat=byId('category').value,pri=byId('priority').value;
- let filtered=records.filter(d=>(cat==='all'||cat===d.cat)&&(pri==='all'||pri===d.priority)&&(!q||normalize(JSON.stringify(d)+' '+t(d.cat)).includes(q))).sort((a,b)=>a.priority.localeCompare(b.priority)||a.id-b.id);
+ let filtered=records.filter(d=>(cat==='all'||cat===d.cat)&&(pri==='all'||pri===d.priority)&&(!q||normalize(JSON.stringify(d)+' '+t(d.cat)).includes(q)));
+ filtered.sort((a,b)=>currentSort==='runtime'?((b.raw_runtime_seconds??-1)-(a.raw_runtime_seconds??-1))||a.priority.localeCompare(b.priority):currentSort==='name'?a.name.localeCompare(b.name):a.priority.localeCompare(b.priority)||a.id-b.id);
  byId('results').textContent=filtered.length+' / '+records.length+' '+t('results');byId('empty').hidden=filtered.length>0;
- byId('rows').replaceChildren(...filtered.map(d=>{
-  let article=elem('article','resource'),row=elem('div','row-main'),identity=elem('div');
-  identity.append(elem('h3','name',d.name),elem('span','platform',l(d.platform)));let bs=elem('div','badges');bs.append(elem('span','pill '+d.priority.toLowerCase(),t(d.priority)),elem('span','pill',t(d.cat)));identity.append(bs);
-  let metric=elem('div');metric.append(elem('div','metric',l(d.metric)),elem('small','metric-note',t('measure')));
-  let rights=elem('div');rights.append(elem('span','right-pill '+(d.rights==='nc'||d.rights==='cc'?'licensed':d.rights==='reserved'?'reserved':''),t(d.rights)));
-  let actions=elem('div','actions'),btn=elem('button','details-toggle',t('details'));btn.type='button';
-  btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-controls','detail-'+d.id);actions.append(btn);
-  if(d.contacts.length)actions.append(link(d.contacts[0],'button-link main',t('contact')));else if(d.links.length)actions.append(link(d.links[0],'button-link',t('view')));
-  row.append(identity,metric,rights,actions);
-  let detail=elem('div','row-detail');detail.id='detail-'+d.id;detail.hidden=true;
-  let left=elem('div'),right=elem('div');left.append(elem('h3',null,t('volume')),elem('p',null,l(d.inventory)),elem('h3',null,t('value')),elem('p',null,l(d.value)),elem('h3',null,t('evidence')));
-  let evidence=elem('div','linklist');for(let a of d.links)evidence.append(link(a));left.append(evidence);
-  right.append(elem('h3',null,t('routes')),elem('p',null,l(d.contact)));let contacts=elem('div','linklist');for(let a of d.contacts)contacts.append(link(a));right.append(contacts);if(!d.contacts.length)right.append(elem('p',null,t('noContact')));
-  detail.append(left,right);btn.addEventListener('click',()=>{detail.hidden=!detail.hidden;btn.setAttribute('aria-expanded',String(!detail.hidden));btn.textContent=t(detail.hidden?'details':'close')});
-  article.append(row,detail);return article;
+ byId('rows').replaceChildren(...filtered.flatMap(d=>{
+  const row=elem('tr','resource-row'),tds=Array.from({length:7},()=>elem('td'));
+  tds[0].append(elem('span','pill '+d.priority.toLowerCase(),d.priority));
+  tds[1].append(elem('h3','name',d.name),elem('span','platform',l(d.platform)));
+  tds[2].textContent=l(d.summary);
+  tds[3].append(elem('span','metric',l(d.observed_quantity||d.metric)));
+  tds[4].append(elem('span','metric',duration(d.raw_runtime_seconds)));
+  if(d.runtime_basis)tds[4].append(elem('small','metric-note',t(d.runtime_basis==='screened'?'rawBasis':'catBasis')));
+  tds[5].append(elem('span','right-pill '+(d.rights==='nc'||d.rights==='cc'?'licensed':d.rights==='reserved'?'reserved':''),t(d.rights)));
+  let actions=elem('div','actions'),btn=elem('button','details-toggle',t('details'));btn.type='button';btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-controls','detail-'+d.id);
+  if(d.links.length)actions.append(link(d.links[0],'button-link',t('source')));
+  if(d.contacts.length)actions.append(link(d.contacts[0],'button-link main',t('contact')));
+  actions.append(btn);tds[6].append(actions);row.append(...tds);
+  const detailRow=elem('tr','detail-row');detailRow.id='detail-'+d.id;detailRow.hidden=true;const cell=elem('td');cell.colSpan=7;let detail=elem('div','row-detail'),left=elem('div'),right=elem('div');
+  left.append(elem('h3',null,t('volume')),elem('p',null,l(d.inventory)),elem('h3',null,t('value')),elem('p',null,l(d.value)),elem('h3',null,t('evidence')));const evidence=elem('div','linklist');d.links.forEach(a=>evidence.append(link(a)));left.append(evidence);
+  right.append(elem('h3',null,t('routes')),elem('p',null,l(d.contact)));const contacts=elem('div','linklist');d.contacts.forEach(a=>contacts.append(link(a)));right.append(contacts);if(!d.contacts.length)right.append(elem('p',null,t('noContact')));
+  detail.append(left,right);cell.append(detail);detailRow.append(cell);
+  btn.addEventListener('click',()=>{detailRow.hidden=!detailRow.hidden;btn.setAttribute('aria-expanded',String(!detailRow.hidden));btn.textContent=t(detailRow.hidden?'details':'close')});return [row,detailRow];
  }));
 }
-byId('en').addEventListener('click',()=>setLanguage('en'));byId('fr').addEventListener('click',()=>setLanguage('fr'));
-byId('query').addEventListener('input',renderRows);byId('category').addEventListener('change',renderRows);byId('priority').addEventListener('change',renderRows);
-byId('reset').addEventListener('click',()=>{byId('query').value='';byId('category').value='all';byId('priority').value='all';renderRows()});
+byId('en').addEventListener('click',()=>setLanguage('en'));byId('fr').addEventListener('click',()=>setLanguage('fr'));byId('query').addEventListener('input',renderRows);byId('category').addEventListener('change',renderRows);byId('priority').addEventListener('change',renderRows);
+byId('sort').addEventListener('change',()=>{currentSort=byId('sort').value;renderRows()});
+byId('reset').addEventListener('click',()=>{byId('query').value='';byId('category').value='all';byId('priority').value='all';currentSort='priority';byId('sort').value=currentSort;renderRows()});
+document.querySelectorAll('.tab').forEach(tab=>tab.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(a=>a.classList.toggle('active',a===tab))}));
 byId('share').addEventListener('click',async()=>{let url=location.href;try{if(navigator.share){await navigator.share({title:document.title,url});return}await navigator.clipboard.writeText(url);byId('share').textContent=t('copied');setTimeout(()=>byId('share').textContent=t('share'),1800)}catch(e){if(e.name!=='AbortError')window.prompt(t('share'),url)}});
 render();

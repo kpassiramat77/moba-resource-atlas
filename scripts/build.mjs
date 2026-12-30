@@ -16,3 +16,10 @@ await Promise.all(['index.html','styles.css','app.js'].map(f=>copyFile(path.join
 await writeFile(path.join(root,'dist/data.js'),'window.MOBA_DATA = '+JSON.stringify(data)+';\n');
 await writeFile(path.join(root,'dist/resources.json'),JSON.stringify(data,null,2)+'\n');
 console.log(`Built ${data.records.length} bilingual records and ${data.examples.length} examples; category counts: ${JSON.stringify(counts)}`);
+const cols=['id','priority','name','cat','platform_en','platform_fr','summary_en','summary_fr','observed_quantity_en','observed_quantity_fr','raw_runtime_seconds','runtime_basis','reviewed_moba_speech_seconds','permission_cleared_speech_seconds','deduplicated_speech_seconds','rights','source_links','public_contact_links','checked_at'];
+const csv=v=>'"'+String(v??'').replaceAll('"','""')+'"';
+const table=data.records.map(r=>[r.id,r.priority,r.name,r.cat,r.platform.en,r.platform.fr,r.summary?.en,r.summary?.fr,(r.observed_quantity??r.metric).en,(r.observed_quantity??r.metric).fr,r.raw_runtime_seconds,r.runtime_basis,r.reviewed_moba_speech_seconds,r.permission_cleared_speech_seconds,r.deduplicated_speech_seconds,r.rights,r.links.map(x=>x.url).join(' | '),r.contacts.map(x=>x.url).join(' | '),data.checkedAt]);
+await writeFile(path.join(root,'dist/resources.csv'),'\uFEFF'+[cols,...table].map(row=>row.map(csv).join(',')).join('\n')+'\n');
+const raw=data.records.filter(r=>Number.isFinite(r.raw_runtime_seconds));
+const seconds=raw.reduce((s,r)=>s+r.raw_runtime_seconds,0);
+console.log('Gross runtime across '+raw.length+' source records: '+seconds+' seconds. Not unique, licensed or validated speech.');

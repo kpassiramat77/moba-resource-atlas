@@ -40,7 +40,20 @@
           "fr": "À propos"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Street interviews, vocabulary quizzes and local culture",
+        "fr": "Entretiens de rue, quiz de vocabulaire, culture locale"
+      },
+      "raw_runtime_seconds": 47119,
+      "runtime_basis": "screened",
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null,
+      "observed_quantity": {
+        "en": "35 candidates",
+        "fr": "35 vidéos candidates"
+      }
     },
     {
       "id": 2,
@@ -86,7 +99,20 @@
           "fr": "Profil TikTok / Message"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Vocabulary lessons and TikTok/YouTube community content",
+        "fr": "Leçons de vocabulaire et contenus communautaires"
+      },
+      "raw_runtime_seconds": 691,
+      "runtime_basis": "screened",
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null,
+      "observed_quantity": {
+        "en": "3 candidates / 984 channel uploads",
+        "fr": "3 vidéos candidates / 984 vidéos publiées"
+      }
     },
     {
       "id": 3,
@@ -137,7 +163,20 @@
           "fr": "WhatsApp professionnel"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Interviews, vox pops and comedy",
+        "fr": "Entretiens, micro-trottoirs, comédie"
+      },
+      "raw_runtime_seconds": 3896,
+      "runtime_basis": "screened",
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null,
+      "observed_quantity": {
+        "en": "9 candidates",
+        "fr": "9 vidéos candidates"
+      }
     },
     {
       "id": 4,
@@ -178,6 +217,11 @@
       ],
       "contacts": [
         {
+          "label": "radioruralesavanes@gmail.com",
+          "url": "mailto:radioruralesavanes@gmail.com",
+          "fr": "radioruralesavanes@gmail.com"
+        },
+        {
           "label": "Station contact listing",
           "url": "https://africawebradio.bj/client/inforadio/47",
           "fr": "Annuaire / coordonnées"
@@ -186,14 +230,22 @@
           "label": "Facebook",
           "url": "https://www.facebook.com/radiorcomdap",
           "fr": "Facebook"
-        },
-        {
-          "label": "radioruralesavanes@gmail.com",
-          "url": "mailto:radioruralesavanes@gmail.com",
-          "fr": "radioruralesavanes@gmail.com"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Local-language radio programming",
+        "fr": "Émissions radio en langues locales"
+      },
+      "raw_runtime_seconds": 88,
+      "runtime_basis": "screened",
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null,
+      "observed_quantity": {
+        "en": "1 clip",
+        "fr": "1 extrait"
+      }
     },
     {
       "id": 5,
@@ -234,6 +286,11 @@
       ],
       "contacts": [
         {
+          "label": "gemesatogo@gmail.com",
+          "url": "mailto:gemesatogo@gmail.com",
+          "fr": "gemesatogo@gmail.com"
+        },
+        {
           "label": "GEME-SA",
           "url": "https://gemesatogo.org/",
           "fr": "GEME-SA"
@@ -242,14 +299,18 @@
           "label": "published organizational contact",
           "url": "https://gemesatogo.org/wp-content/uploads/2024/11/PLAN-STRATEGIQUE-REVISE-GEMESA-2019-2024-VF.pdf#page=1",
           "fr": "Coordonnées de l'association"
-        },
-        {
-          "label": "gemesatogo@gmail.com",
-          "url": "mailto:gemesatogo@gmail.com",
-          "fr": "gemesatogo@gmail.com"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Radio production and media archive network",
+        "fr": "Réseau d'archives et de production radio"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 6,
@@ -300,7 +361,20 @@
           "fr": "Page Facebook"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Local reportage and everyday topics",
+        "fr": "Reportages locaux et vie quotidienne"
+      },
+      "raw_runtime_seconds": 146,
+      "runtime_basis": "screened",
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null,
+      "observed_quantity": {
+        "en": "1 report",
+        "fr": "1 reportage"
+      }
     },
     {
       "id": 7,
@@ -346,7 +420,16 @@
           "fr": "Page du média"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Cultural videos and reels",
+        "fr": "Vidéos et reels culturels"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 8,
@@ -387,17 +470,26 @@
       ],
       "contacts": [
         {
-          "label": "Published station directory",
-          "url": "https://worldradio.online/station/radio-motaog/",
-          "fr": "Annuaire de la station"
-        },
-        {
           "label": "radionataan@gmail.com",
           "url": "mailto:radionataan@gmail.com",
           "fr": "radionataan@gmail.com"
+        },
+        {
+          "label": "Published station directory",
+          "url": "https://worldradio.online/station/radio-motaog/",
+          "fr": "Annuaire de la station"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Radio archives; Moba schedule not confirmed",
+        "fr": "Archives radio ; grille moba à confirmer"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 9,
@@ -443,7 +535,16 @@
           "fr": "Annuaire HAAC"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Local radio producer",
+        "fr": "Production radio locale"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 10,
@@ -489,7 +590,16 @@
           "fr": "Courriel GEME-SA"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Regional stations; verify programming",
+        "fr": "Radios régionales ; programmation à confirmer"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 11,
@@ -524,7 +634,16 @@
         }
       ],
       "contacts": [],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Reported Moba-language TikTok clip",
+        "fr": "Vidéo TikTok en moba signalée"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 12,
@@ -570,7 +689,16 @@
           "fr": "Chaîne"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Mixed video archive; speech unconfirmed",
+        "fr": "Archive vidéo mixte ; parole à confirmer"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 13,
@@ -611,7 +739,16 @@
           "fr": "Reel du média"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Facebook reel; language unconfirmed",
+        "fr": "Reel Facebook ; langue à confirmer"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 14,
@@ -662,7 +799,16 @@
           "fr": "Profil TikTok"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "National audiovisual archives",
+        "fr": "Archives audiovisuelles nationales"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 15,
@@ -708,16 +854,6 @@
       ],
       "contacts": [
         {
-          "label": "ATAPEB contact",
-          "url": "https://muaba-benn.com/en/contact",
-          "fr": "Contact ATAPEB"
-        },
-        {
-          "label": "SIL contact",
-          "url": "https://togo-benin.sil.org/contact",
-          "fr": "Contact SIL"
-        },
-        {
           "label": "atapeb@muaba-benn.com",
           "url": "mailto:atapeb@muaba-benn.com",
           "fr": "atapeb@muaba-benn.com"
@@ -726,9 +862,28 @@
           "label": "Webmaster_Togo-Benin@sil.org",
           "url": "mailto:Webmaster_Togo-Benin@sil.org",
           "fr": "Webmaster_Togo-Benin@sil.org"
+        },
+        {
+          "label": "ATAPEB contact",
+          "url": "https://muaba-benn.com/en/contact",
+          "fr": "Contact ATAPEB"
+        },
+        {
+          "label": "SIL contact",
+          "url": "https://togo-benin.sil.org/contact",
+          "fr": "Contact SIL"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Dictionary, grammar and idioms",
+        "fr": "Dictionnaire, grammaire et expressions"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 16,
@@ -789,7 +944,20 @@
           "fr": "Contact ATAPEB"
         }
       ],
-      "rights": "reserved"
+      "rights": "reserved",
+      "summary": {
+        "en": "Narrated scripture with parallel text",
+        "fr": "Écritures narrées et texte parallèle"
+      },
+      "raw_runtime_seconds": 82620,
+      "runtime_basis": "catalogue",
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null,
+      "observed_quantity": {
+        "en": "1 edition",
+        "fr": "1 édition"
+      }
     },
     {
       "id": 17,
@@ -830,7 +998,20 @@
           "fr": "Contact GRN Togo"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Scripted stories and recordings",
+        "fr": "Récits scénarisés et enregistrements"
+      },
+      "raw_runtime_seconds": 14520,
+      "runtime_basis": "catalogue",
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null,
+      "observed_quantity": {
+        "en": "6 audio items",
+        "fr": "6 audios"
+      }
     },
     {
       "id": 18,
@@ -876,7 +1057,20 @@
           "fr": "Scripture Earth"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Dubbed films and dialogue",
+        "fr": "Films doublés et dialogues"
+      },
+      "raw_runtime_seconds": 34284,
+      "runtime_basis": "catalogue",
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null,
+      "observed_quantity": {
+        "en": "3 films",
+        "fr": "3 films"
+      }
     },
     {
       "id": 19,
@@ -917,11 +1111,6 @@
       ],
       "contacts": [
         {
-          "label": "Umbaji contact",
-          "url": "https://www.umbaji.org/en/contact",
-          "fr": "Contact Umbaji"
-        },
-        {
           "label": "contact@umbaji.org",
           "url": "mailto:contact@umbaji.org",
           "fr": "contact@umbaji.org"
@@ -930,9 +1119,23 @@
           "label": "justin.bakoubolo@umbaji.org",
           "url": "mailto:justin.bakoubolo@umbaji.org",
           "fr": "justin.bakoubolo@umbaji.org"
+        },
+        {
+          "label": "Umbaji contact",
+          "url": "https://www.umbaji.org/en/contact",
+          "fr": "Contact Umbaji"
         }
       ],
-      "rights": "nc"
+      "rights": "nc",
+      "summary": {
+        "en": "Audio research dataset across languages",
+        "fr": "Corpus audio de recherche multilingue"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 20,
@@ -983,7 +1186,16 @@
           "fr": "Contact Umbaji"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "National speech and text collection",
+        "fr": "Collecte nationale de parole et de texte"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 21,
@@ -1024,7 +1236,16 @@
           "fr": "Projet ASJP"
         }
       ],
-      "rights": "cc"
+      "rights": "cc",
+      "summary": {
+        "en": "Comparative linguistic wordlist",
+        "fr": "Lexique linguistique comparatif"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 22,
@@ -1065,7 +1286,16 @@
           "fr": "Formulaire de partenariat"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Everyday prompts; some unanswered",
+        "fr": "Leçons quotidiennes ; réponses partielles"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 23,
@@ -1106,7 +1336,16 @@
           "fr": "Site web"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Community dictionary, Bimoba variety",
+        "fr": "Dictionnaire communautaire, variété bimoba"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 24,
@@ -1157,7 +1396,16 @@
           "fr": "Umbaji"
         }
       ],
-      "rights": "nc"
+      "rights": "nc",
+      "summary": {
+        "en": "Moba text-to-speech models",
+        "fr": "Modèles de synthèse vocale du moba"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 25,
@@ -1198,7 +1446,16 @@
           "fr": "Dépôt du modèle"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Multilingual translation model",
+        "fr": "Modèle de traduction multilingue"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     },
     {
       "id": 26,
@@ -1239,6 +1496,11 @@
       ],
       "contacts": [
         {
+          "label": "support@livelingua.com",
+          "url": "mailto:support@livelingua.com",
+          "fr": "support@livelingua.com"
+        },
+        {
           "label": "Peace Corps Togo office",
           "url": "https://www.peacecorps.gov/togo/about/",
           "fr": "Bureau Peace Corps Togo"
@@ -1247,14 +1509,18 @@
           "label": "Live Lingua contact",
           "url": "https://www.livelingua.com/public/index.php/contact",
           "fr": "Contact Live Lingua"
-        },
-        {
-          "label": "support@livelingua.com",
-          "url": "mailto:support@livelingua.com",
-          "fr": "support@livelingua.com"
         }
       ],
-      "rights": "check"
+      "rights": "check",
+      "summary": {
+        "en": "Moba–English practical language lessons",
+        "fr": "Leçons pratiques moba–anglais"
+      },
+      "raw_runtime_seconds": null,
+      "runtime_basis": null,
+      "reviewed_moba_speech_seconds": null,
+      "permission_cleared_speech_seconds": null,
+      "deduplicated_speech_seconds": null
     }
   ],
   "examples": [
@@ -1503,5 +1769,14 @@
     "text": 5,
     "audio": 3,
     "research": 4
+  },
+  "benchmark": {
+    "source_url": "https://cega.berkeley.edu/feature/togo-launches-national-effort-to-build-ai-data-in-local-languages/",
+    "reported_at": "2026-12-15",
+    "reported_progress_pct": 12,
+    "target_speech_hours": 50,
+    "target_translated_pairs": 6000,
+    "target_speakers": 500,
+    "actual_validated_speech_hours": null
   }
 }

@@ -201,3 +201,6 @@ body:not([data-page="overview"]) #action-panel,body:not([data-page="contribution
 .disclaimer-label{display:block;font-size:.88rem;letter-spacing:0;font-weight:680;color:#465a63;margin:1px 0 4px}
 .method-disclaimer{background:#f5f8fa;border:1px solid #d9e2e7;border-radius:10px;padding:15px 17px;margin:16px 0 21px;color:#425765}.method-disclaimer strong{font-size:.95rem}.method-disclaimer p{margin:6px 0 0;line-height:1.5}
 @media(max-width:700px){.disclaimer-label{font-size:.83rem}.method-disclaimer{padding:13px}}
+.brand-mark.togo-flag{width:40px;height:25px;min-width:40px;display:block;border-radius:3px;overflow:hidden;background:transparent;box-shadow:0 0 0 1px #162a3e12}
+.brand-mark.togo-flag svg{display:block;width:100%;height:100%}
+@media(max-width:700px){.brand-mark.togo-flag{width:32px;height:20px;min-width:32px}}

@@ -1,10 +1,11 @@
 const assert=require('node:assert/strict');
 const {records,benchmark}=require('../data/resources.json');
+const speakerPlan=require('../data/speaker-leads.json');
 const {project,presets}=require('../src/simulation-model.js');
-const scenarios=Object.entries(presets).map(([name,a])=>({name,...project(records,a,benchmark)}));
+const scenarios=Object.entries(presets).map(([name,a])=>({name,...project(records,a,benchmark,speakerPlan)}));
 const mid=scenarios.find(s=>s.name==='middle');
 const full=scenarios.find(s=>s.name==='full');
-assert.equal(full.totals.speakers,700);
+assert.equal(full.totals.speakers,740);
 assert.equal(full.totals.pairs,10554);
 assert.equal(full.rows.find(r=>r.id===16).pairs,7957);
 assert.equal(full.rows.find(r=>r.id===18).pairs,null);
@@ -17,3 +18,6 @@ assert.equal(mid.rows.find(r=>r.id===5).speakers,10);
 assert.equal(project(records,{screened:0,catalogue:0,pairsPerHour:0,perPartner:0},benchmark).totals.hours,0);
 assert.throws(()=>project(records,{screened:2,catalogue:0,pairsPerHour:0,perPartner:0},benchmark));
 for(const s of scenarios)console.log(s.name,s.totals,s.coverage);
+
+const half=project(records,{...presets.full,followup:.5},benchmark,speakerPlan);
+assert.equal(half.totals.speakers,370);assert.equal(half.totals.pairs,5277);assert.equal(full.speakerRows.length,25);assert(Math.abs(half.totals.hours-full.totals.hours*.5)<1e-6);console.log('50% follow-up:',half.totals);

@@ -161,12 +161,45 @@ Object.assign(i18n.fr,{
  unknownImpactNote:"— = non quantifié ou non modélisé. Les paires individuelles sont arrondies à l’affichage ; les totaux partent des valeurs non arrondies. Les locuteurs doivent être distincts et nouvellement acceptés ; aucun engagement n’est confirmé.",
  translationCaveat:"En mode intégral, le Nouveau Testament moba apporte environ 7 957 positions de versets de référence, multipliées par le rendement du catalogue en supposant une paire acceptée par verset admissible. Les autres paires viennent des médias filtrés ; les autres ressources religieuses sont exclues du calcul des paires pour éviter les doublons. Les scénarios inférieurs utilisent seulement les paires dérivées de l’audio. Les taux sont des hypothèses de planification ; les lexiques, manuels et médias non quantifiés s’ajouteraient après validation.",
  speakerCaveat:"Les voix enregistrées ne sont pas automatiquement uniques ou admissibles. Le scénario intégral suppose que 14 fiches médias/radio peuvent recruter des locuteurs distincts, consentants et nouvellement acceptés ; les scénarios inférieurs retiennent cinq pistes. Certaines pistes peuvent se recouper ou ne pas aboutir. Aucun effectif n’est déduit des abonnés, vues ou vidéos."});
-const im=window.MOBA_IMPACT,bench=window.MOBA_DATA.benchmark;
+Object.assign(i18n.en,{
+ title:"Moba: closing the data gap",sub:"Research-backed opportunities to accelerate Voix du Togo’s data collection.",baselineCompactTitle:"Published Moba progress",baselineCompactNote:"15 Dec 2026 · CEGA. No metric-level baseline published.",
+ hookTitle:"New sources could cover all three targets",hookDesc:"Additional potential under the full-follow-up scenario. Change the share mobilized to explore the impact.",
+ followupLabel:"Share of modeled opportunity mobilized",hookCaveat:"Hypothetical, not validated data. The published 12% is aggregate; it cannot be added to individual metrics.",
+ exploreResources:"Sources & contacts",exploreSpeakers:"Speaker opportunities",contributionDesc:"Source-level contributions follow the selected share and assumptions.",
+ speakerLeadTitle:"Speaker recruitment & recorded-voice opportunities",speakerLeadIntro:"Separate channels and stations from actual people. Public account lists and candidate recordings support outreach; individuals must still opt in, meet eligibility and be deduplicated.",
+ speakerRosterTitle:"Named outreach units",speakerEvidenceTitle:"Evidence / scope",speakerQuota:"Proposed quota (100%)",speakerRosterCaveat:"25 named outreach units include 21 potential recruitment units, 12 named radio stations, and four coordination/archive referrals with no separate quota. Some stations, creators or audiences overlap. Quotas are planning assumptions, not actual speaker counts. No children or other ineligible participants should be counted. Unverified account or station contact is a lead, not permission.",
+ appearanceTitle:"Existing media: voice appearances to screen",appearanceNote:"The table simulates possible appearances per candidate recording, not unique or eligible speakers. Examples may overlap across platforms, programs and sources. Do not add appearance estimates to the new recruitment quota.",
+ candidateItems:"Candidate items",voicesPerItem:"Assumed voices / item",possibleAppearances:"Possible voice appearances",
+ leadCount:"Named outreach units",recruitCount:"Recruitment units",radioCount:"Named radio stations",referral:"Referral only",coordinator:"Coordinator",creator:"Creator / media",press:"Press outlet",radioStation:"Radio station",
+ fullFoot:"The primary scenario assumes full eligibility and the source-specific quotas in the speaker register. The 50 reference quota is a multiplier base; adjusting it scales the individual proposed quotas proportionally. Lower scenario presets use 5 partners and audio-derived translations only.",
+ recruitRate:"Reference speaker quota (50 = planned)",opportunityLimits:"At 100%, known raw media total 50h 56m; 7,957 reference verse slots plus 2,597 potential pairs from screened media; 740 distinct new speakers from the source-specific proposed quotas. Unknown archives not included. This is an upper illustrative scenario, not a physical maximum or guaranteed accepted corpus.",
+ speakerCaveat:"The detailed roster separates 25 named outreach entries into 21 proposed recruitment units and 4 coordination or archive-only routes. The model uses proposed quotas of 100 for high-reach creators, 50 for strong local channels, 30 for most listed radio stations and 15–25 for smaller media. These are chosen workload assumptions, not observed conversion rates. Confirm independent ownership, actual reach and eligibility, avoid double-counting and count only new, consenting, validated speakers. Existing footage may expose interview participants and hosts, but the possible appearance counts are explicitly modeled separately and not added to recruitment.",
+ baselineCaveat:"To compute a post-merge result, use (actual validated baseline for the metric + incremental accepted units) ÷ target. The published 12% is not a per-metric baseline. The follow-up slider applies a uniform share of the modeled volume and recruitment quota, not a random sample of equally valuable sources; in practice prioritization and yield vary.",
+ impactPercentNote:"Percentages represent the share of the full national target represented by the modeled increment. The comparison isolates follow-up coverage by keeping the full-scenario assumptions fixed.",
+ baselineTitle:"12% reported",targetCoverage:"of target"});
+Object.assign(i18n.fr,{
+ title:"Moba : combler le déficit de données",sub:"Des ressources documentées pour accélérer la collecte de Voix du Togo.",baselineCompactTitle:"Avancement moba annoncé",baselineCompactNote:"15 déc. 2026 · CEGA. Pas de ventilation par indicateur.",
+ hookTitle:"Les nouvelles ressources pourraient couvrir les trois objectifs",hookDesc:"Potentiel additionnel en cas de suivi intégral. Ajustez la part mobilisée pour explorer l’impact.",
+ followupLabel:"Part du potentiel mobilisée",hookCaveat:"Hypothèse, non données validées. Les 12 % sont globaux ; ils ne s’ajoutent pas aux indicateurs individuels.",
+ exploreResources:"Sources et contacts",exploreSpeakers:"Pistes de locuteurs",contributionDesc:"Les contributions par source suivent la part et les hypothèses sélectionnées.",
+ speakerLeadTitle:"Pistes de recrutement et occurrences de voix",speakerLeadIntro:"Distinguer les chaînes et radios des personnes. Les comptes et enregistrements candidats facilitent le recrutement ; les personnes doivent consentir, être admissibles et dédupliquées.",
+ speakerRosterTitle:"Registre des pistes nommées",speakerEvidenceTitle:"Éléments / portée",speakerQuota:"Quota proposé (100 %)",speakerRosterCaveat:"25 pistes nommées, dont 21 de recrutement, 12 radios et 4 orientations/coordination sans quota distinct. Certaines radios, créateurs ou audiences peuvent se recouper. Les quotas sont des hypothèses de planification, pas des effectifs observés. Ne pas compter les mineurs ni les personnes non admissibles. Une piste de contact non vérifiée ne vaut pas autorisation.",
+ appearanceTitle:"Médias existants : occurrences de voix à examiner",appearanceNote:"Simulation des occurrences par enregistrement candidat, non des locuteurs uniques ou admissibles. Certains médias peuvent se recouper. Ne pas additionner ces occurrences aux quotas de nouveaux locuteurs.",
+ candidateItems:"Unités candidates",voicesPerItem:"Voix supposées / unité",possibleAppearances:"Occurrences potentielles",
+ leadCount:"Pistes nommées",recruitCount:"Pistes de recrutement",radioCount:"Radios nommées",referral:"Orientation",coordinator:"Coordination",creator:"Créateur / média",press:"Presse",radioStation:"Radio",
+ fullFoot:"Le scénario principal suppose l’admissibilité intégrale et les quotas détaillés du registre. Le quota de référence 50 sert de multiplicateur ; le modifier ajuste tous les quotas proportionnellement. Les autres scénarios retiennent 5 partenaires et les traductions dérivées de l’audio.",
+ recruitRate:"Quota de référence (50 = plan)",opportunityLimits:"À 100 %, 50 h 56 de médias bruts, 7 957 positions de versets de référence et 2 597 paires potentielles des médias filtrés ; 740 nouveaux locuteurs distincts selon les quotas proposés. Archives non quantifiées exclues. Il s’agit d’un scénario maximal illustratif, pas d’une limite physique ni d’un corpus garanti.",
+ speakerCaveat:"Le registre distingue 25 pistes nommées, dont 21 de recrutement et 4 d’orientation/coordination. Le modèle propose 100 personnes pour les créateurs à forte audience, 50 pour les principaux médias locaux, 30 pour la plupart des radios et 15–25 pour les plus petits médias : hypothèses de charge, non taux observés. Vérifier indépendance, portée, admissibilité et consentement ; dédupliquer avant de compter les nouveaux locuteurs. Les occurrences de voix issues d’entretiens sont simulées séparément et ne s’ajoutent pas aux quotas.",
+ baselineCaveat:"Pour calculer l’avancement après intégration : (base réelle acceptée + nouvelles unités acceptées) ÷ objectif. Les 12 % ne sont pas une base par indicateur. Le curseur applique une part uniforme au potentiel et au quota, pas à un échantillon de sources de valeur identique ; priorité et rendement varient en pratique.",
+ impactPercentNote:"Les pourcentages rapportent la contribution additionnelle simulée à l’objectif national complet. Le tableau compare les parts de suivi à hypothèses maximales constantes.",
+ targetCoverage:"de l’objectif"});
+
+const im=window.MOBA_IMPACT,bench=window.MOBA_DATA.benchmark,speakerPlan=window.MOBA_DATA.speaker_plan;
 let impactPreset='full',fullProfile=true;
 const formatNum=(v,d=0)=>new Intl.NumberFormat(lang,{minimumFractionDigits:d,maximumFractionDigits:d}).format(v);
 function impactAssumptions(){
  const get=(id,max)=>Math.min(max,Math.max(0,Number(byId(id).value)||0));
- return {screened:get('yieldScreened',100)/100,catalogue:get('yieldCatalogue',100)/100,pairsPerHour:get('translationRate',600),perPartner:Math.floor(get('recruitRate',500)),fullFollowup:fullProfile};
+ return {screened:get('yieldScreened',100)/100,catalogue:get('yieldCatalogue',100)/100,pairsPerHour:get('translationRate',600),perPartner:Math.floor(get('recruitRate',500)),fullFollowup:fullProfile,followup:get('followupRate',100)/100};
 }
 function impactPresetUI(){
  const select=byId('impactScenario');select.replaceChildren();
@@ -180,11 +213,13 @@ function renderImpact(){
  impactPresetUI();
  const targets=[['hours',bench.target_speech_hours,'speechTarget',' h'],['pairs',bench.target_translated_pairs,'pairsTarget',''],['speakers',bench.target_speakers,'speakersTarget','']];
  function coverageCell(result,key,unit){const d=key==='hours'?2:0;let td=elem('td');td.append(elem('strong',null,formatNum(result.totals[key],d)+unit),elem('small',null,'+'+formatNum(result.coverage[key],1)+'% '+t('targetCoverage')));return td}
- const summary=Object.entries(im.presets).map(([k,a])=>{const r=im.project(records,a,bench),tr=elem('tr',impactPreset===k?'highlight':'');let label=elem('td');label.append(elem('strong',null,t(k)),elem('small',null,formatNum(a.screened*100)+'% / '+formatNum(a.catalogue*100)+'% · '+a.pairsPerHour+' · '+a.perPartner));tr.append(label,...targets.map(([key,_,__,unit])=>coverageCell(r,key,unit)));return tr});
+ const summary=[.25,.5,.75,1].map(f=>{const r=im.project(records,{...im.presets.full,followup:f},bench,speakerPlan),tr=elem('tr',Number(byId('followupRate').value)===f*100?'highlight':'');let label=elem('td');label.append(elem('strong',null,formatNum(f*100)+'%'));tr.append(label,...targets.map(([key,_,__,unit])=>coverageCell(r,key,unit)));return tr});
  byId('scenarioSummary').replaceChildren(...summary);
- const r=im.project(records,impactAssumptions(),bench),full=im.project(records,im.presets.full,bench);
- function boxes(result){return targets.map(([key,target,label,unit])=>{let box=elem('div','impact-kpi'),track=elem('div','impact-track'),fill=elem('i');fill.style.width=Math.min(100,result.coverage[key])+'%';track.append(fill);box.append(elem('small',null,t(label)),elem('strong',null,'+'+formatNum(result.totals[key],key==='hours'?2:0)+unit),elem('small',null,formatNum(result.coverage[key],1)+'% '+t('targetCoverage')+' ('+formatNum(target)+unit+')'),track);return box})}
- byId('impactTotals').replaceChildren(...boxes(r));byId('fullHeadline').replaceChildren(...boxes(full));
+ const r=im.project(records,impactAssumptions(),bench,speakerPlan);
+ byId('followupValue').textContent=formatNum(Number(byId('followupRate').value))+'%';
+ function boxes(result){return targets.map(([key,target,label,unit])=>{let box=elem('div','impact-kpi'),track=elem('div','impact-track'),fill=elem('i');fill.style.width=Math.min(100,result.coverage[key])+'%';track.append(fill);box.append(elem('small',null,t(label)),elem('strong',null,'+'+formatNum(result.totals[key],key==='hours'?1:0)+unit),elem('small',null,(lang==='fr'?'Objectif : ':'Goal: ')+formatNum(target)+unit),elem('small','big-pct',formatNum(result.coverage[key],1)+'% '+t('targetCoverage')),track);return box})}
+ byId('impactTotals').replaceChildren(...boxes(r));
+ renderSpeakerPlan(r);
  let rows=[...r.rows].sort((a,b)=>((b.hours??0)-(a.hours??0))||((b.speakers??0)-(a.speakers??0))||a.id-b.id).map(x=>{
    const record=records.find(y=>y.id===x.id),tr=elem('tr'),name=elem('td'),basis=elem('td');
    name.append(record.links.length?link(record.links[0],null,record.name):elem('span',null,record.name));
@@ -199,6 +234,18 @@ function renderImpact(){
  const total=elem('tr','total-row');total.append(elem('td',null,t('impactTotal')),elem('td',null,duration(gross)),...targets.map(([key,_,__,unit])=>coverageCell(r,key,unit)),elem('td',null,t('plusPP')));
  byId('impactSources').replaceChildren(total,...rows);
 }
+function renderSpeakerPlan(result){
+ const leads=speakerPlan.leads;
+ byId('speakerEvidence').replaceChildren(...[[leads.length,'leadCount'],[leads.filter(x=>x.planned_speakers_at_full_followup>0).length,'recruitCount'],[leads.filter(x=>x.kind==='radio').length,'radioCount']].map(([n,k])=>{const b=elem('div');b.append(elem('strong',null,n),elem('span',null,t(k)));return b}));
+ const displayed=fullProfile?result.speakerRows:leads.map(lead=>({...lead,modeled_speakers:null}));
+ byId('speakerRoster').replaceChildren(...displayed.map(lead=>{let row=elem('tr'),name=elem('td'),contact=elem('td');name.append(elem('strong',null,lead.name),elem('small',null,t(lead.kind==='radio'?'radioStation':lead.kind)));
+ lead.accounts.forEach((url,i)=>name.append(link({url},null,(url.includes('youtube')?'YouTube':url.includes('tiktok')?'TikTok':url.includes('facebook')?'Facebook':t('source'))+(lead.accounts.length>1?' '+(i+1):''))));
+ if(lead.contact)contact.append(link({url:lead.contact},null,t('contact')));else contact.textContent='—';
+ row.append(name,elem('td',null,l(lead.evidence)),elem('td',null,lead.planned_speakers_at_full_followup?formatNum(lead.planned_speakers_at_full_followup):'—'),elem('td',null,lead.modeled_speakers==null||!lead.planned_speakers_at_full_followup?'—':formatNum(lead.modeled_speakers,lead.modeled_speakers%1?1:0)),contact);return row}));
+ byId('appearanceRows').replaceChildren(...speakerPlan.screening_opportunities.map(x=>{const row=elem('tr'),name=elem('td');name.append(link({url:x.source},null,x.name));row.append(name,elem('td',null,x.candidate_units),elem('td',null,x.assumed_voices_per_unit),elem('td',null,x.candidate_units*x.assumed_voices_per_unit),elem('td',null,l(x.basis)));return row}));
+}
+byId('followupRate').addEventListener('input',renderImpact);
+byId('halfFollowup').addEventListener('click',()=>{byId('followupRate').value=50;renderImpact()});
 byId('impactScenario').addEventListener('change',()=>applyImpactPreset(byId('impactScenario').value));
 for(const id of ['yieldScreened','yieldCatalogue','translationRate','recruitRate'])byId(id).addEventListener('input',()=>{impactPreset='custom';renderImpact()});
 render();

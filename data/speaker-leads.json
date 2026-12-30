@@ -1,0 +1,514 @@
+{
+  "checked_at": "2026-12-30",
+  "leads": [
+    {
+      "record_id": 1,
+      "name": "ONE HD Television Yendu Kua",
+      "kind": "creator",
+      "planned_speakers_at_full_followup": 100,
+      "accounts": [
+        "https://www.youtube.com/playlist?list=PLslrLslVm2gPPwUUcqqLnhFBFMABLHMgY"
+      ],
+      "contact": "https://www.youtube.com/@onehdtelevisionyendukua/about",
+      "evidence": {
+        "en": "35 screened video candidates (23 likely Moba); host and street interview guests; Ghana eligibility to confirm",
+        "fr": "35 vidéos candidates (23 probablement moba) ; animateurs et personnes interrogées ; vérifier l’admissibilité au Ghana"
+      },
+      "route": {
+        "en": "Request eligible new participants and opt-in recordings.",
+        "fr": "Solliciter des participants admissibles et des enregistrements consentis."
+      }
+    },
+    {
+      "record_id": 2,
+      "name": "Alex Boukale / Le Fils des Savanes",
+      "kind": "creator",
+      "planned_speakers_at_full_followup": 100,
+      "accounts": [
+        "https://www.tiktok.com/@le_fils_des_savanes",
+        "https://www.youtube.com/@alexboukalefilsdessavanes/videos"
+      ],
+      "contact": "https://www.tiktok.com/@le_fils_des_savanes",
+      "evidence": {
+        "en": "32 of 33 TikTok clips language-tagged; 3 YouTube candidates; 984 channel uploads; ~1.1M followers (not speaker count)",
+        "fr": "32 clips TikTok sur 33 étiquetés ; 3 candidats YouTube ; 984 vidéos ; ~1,1 M abonnés (pas des locuteurs)"
+      },
+      "route": {
+        "en": "Request eligible new participants and opt-in recordings.",
+        "fr": "Solliciter des participants admissibles et des enregistrements consentis."
+      }
+    },
+    {
+      "record_id": 3,
+      "name": "Télévision Dapaong–Savanes",
+      "kind": "creator",
+      "planned_speakers_at_full_followup": 50,
+      "accounts": [
+        "https://www.youtube.com/@Televisiondapaongsavanes/videos",
+        "https://www.facebook.com/profile.php?id=100076077242040"
+      ],
+      "contact": "mailto:feldjatoo@gmail.com",
+      "evidence": {
+        "en": "9 video candidates, including 5 interviews / vox pops; one title names Goto and Gozo, languages and unique voices unknown",
+        "fr": "9 vidéos candidates, dont 5 entretiens / micro-trottoirs ; un titre nomme Goto et Gozo, langues et voix uniques inconnues"
+      },
+      "route": {
+        "en": "Request eligible new participants and opt-in recordings.",
+        "fr": "Solliciter des participants admissibles et des enregistrements consentis."
+      }
+    },
+    {
+      "record_id": 6,
+      "name": "Laabali Média",
+      "kind": "creator",
+      "planned_speakers_at_full_followup": 25,
+      "accounts": [
+        "https://www.facebook.com/laabalinews",
+        "https://laabali.com/"
+      ],
+      "contact": "https://www.facebook.com/laabalinews",
+      "evidence": {
+        "en": "One 2m26s report; additional local journalism, audience outreach",
+        "fr": "Un reportage de 2 min 26 s ; autres reportages locaux, mobilisation du public"
+      },
+      "route": {
+        "en": "Request eligible new participants and opt-in recordings.",
+        "fr": "Solliciter des participants admissibles et des enregistrements consentis."
+      }
+    },
+    {
+      "record_id": 7,
+      "name": "YENNU TV",
+      "kind": "creator",
+      "planned_speakers_at_full_followup": 25,
+      "accounts": [
+        "https://www.facebook.com/people/YENNU-TV/100064057272441/"
+      ],
+      "contact": "https://www.facebook.com/people/YENNU-TV/100064057272441/",
+      "evidence": {
+        "en": "Archive size and participants unverified",
+        "fr": "Volume des archives et participants non vérifiés"
+      },
+      "route": {
+        "en": "Request eligible new participants and opt-in recordings.",
+        "fr": "Solliciter des participants admissibles et des enregistrements consentis."
+      }
+    },
+    {
+      "record_id": 11,
+      "name": "Adeline Officiel",
+      "kind": "creator",
+      "planned_speakers_at_full_followup": 15,
+      "accounts": [
+        "https://togopost.tg/savanes-adeline-tacle-occasions-peinturees/"
+      ],
+      "contact": null,
+      "evidence": {
+        "en": "One reported Moba TikTok; exact profile unverified",
+        "fr": "Une vidéo TikTok moba signalée ; profil exact non vérifié"
+      },
+      "route": {
+        "en": "Request eligible new participants and opt-in recordings.",
+        "fr": "Solliciter des participants admissibles et des enregistrements consentis."
+      }
+    },
+    {
+      "record_id": 12,
+      "name": "Vidéo Moba Togo TV",
+      "kind": "creator",
+      "planned_speakers_at_full_followup": 15,
+      "accounts": [
+        "https://www.youtube.com/@videomobatogotv746/videos"
+      ],
+      "contact": "https://www.youtube.com/@videomobatogotv746/about",
+      "evidence": {
+        "en": "Archive size and participants unverified",
+        "fr": "Volume des archives et participants non vérifiés"
+      },
+      "route": {
+        "en": "Request eligible new participants and opt-in recordings.",
+        "fr": "Solliciter des participants admissibles et des enregistrements consentis."
+      }
+    },
+    {
+      "record_id": 13,
+      "name": "Savanes Actu",
+      "kind": "creator",
+      "planned_speakers_at_full_followup": 15,
+      "accounts": [
+        "https://www.facebook.com/reel/1548632679536346/"
+      ],
+      "contact": "https://www.facebook.com/reel/1548632679536346/",
+      "evidence": {
+        "en": "Archive size and participants unverified",
+        "fr": "Volume des archives et participants non vérifiés"
+      },
+      "route": {
+        "en": "Request eligible new participants and opt-in recordings.",
+        "fr": "Solliciter des participants admissibles et des enregistrements consentis."
+      }
+    },
+    {
+      "record_id": 14,
+      "name": "Archives Audiovisuelles du Togo",
+      "kind": "referral",
+      "planned_speakers_at_full_followup": 0,
+      "accounts": [
+        "https://www.youtube.com/@ArchivesAudiovisuellesduTogo",
+        "https://www.tiktok.com/@archives_togo"
+      ],
+      "contact": "https://www.youtube.com/@ArchivesAudiovisuellesduTogo/about",
+      "evidence": {
+        "en": "143 channel uploads, not Moba-specific; archive owners to consult",
+        "fr": "143 vidéos, non spécifiques au moba ; consulter les détenteurs des archives"
+      },
+      "route": {
+        "en": "Archive referral; no separate speaker quota.",
+        "fr": "Orientation vers les archives ; pas de quota de locuteurs distinct."
+      }
+    },
+    {
+      "record_id": 4,
+      "name": "Radio Rurale Locale des Savanes / RRL-S 102.5 FM",
+      "kind": "radio",
+      "planned_speakers_at_full_followup": 50,
+      "accounts": [
+        "https://radiocommunautairedessavanes.net/a-propos/",
+        "https://www.facebook.com/radiorcomdap"
+      ],
+      "contact": "mailto:radioruralesavanes@gmail.com",
+      "evidence": {
+        "en": "Local language programming and 1m28s candidate; hosts, guests, call-ins and new recording drives",
+        "fr": "Émissions en langues locales et candidat de 1 min 28 s ; animateurs, invités, auditeurs et nouveaux enregistrements"
+      },
+      "route": {
+        "en": "Request eligible new participants and opt-in recordings.",
+        "fr": "Solliciter des participants admissibles et des enregistrements consentis."
+      }
+    },
+    {
+      "record_id": 8,
+      "name": "Radio Motaog",
+      "kind": "radio",
+      "planned_speakers_at_full_followup": 30,
+      "accounts": [
+        "https://worldradio.online/station/radio-motaog/",
+        "https://www.haactogo.tg/wp-content/uploads/2025/05/LISTE-DES-RADIOS-AUTORISEES-AU-31-DEC.-2023.pdf#page=17"
+      ],
+      "contact": "mailto:radionataan@gmail.com",
+      "evidence": {
+        "en": "Separate station names in GEME-SA list; possible common contact or ownership, consolidate if confirmed",
+        "fr": "Noms distincts dans la liste GEME-SA ; contact ou propriétaire commun possible, regrouper si confirmé"
+      },
+      "route": {
+        "en": "Contact through station or GEME-SA; opt-in audience recruitment.",
+        "fr": "Contacter la station ou GEME-SA ; mobilisation volontaire des auditeurs."
+      }
+    },
+    {
+      "record_id": 9,
+      "name": "Radio Nataan / Nataane FM (Bombouaka)",
+      "kind": "radio",
+      "planned_speakers_at_full_followup": 30,
+      "accounts": [
+        "https://gemesatogo.org/nos-partenaires/",
+        "https://www.haactogo.tg/wp-content/uploads/2025/05/LISTE-DES-RADIOS-AUTORISEES-AU-31-DEC.-2023.pdf#page=17"
+      ],
+      "contact": "https://gemesatogo.org/nos-partenaires/",
+      "evidence": {
+        "en": "Separate station names in GEME-SA list; possible common contact or ownership, consolidate if confirmed",
+        "fr": "Noms distincts dans la liste GEME-SA ; contact ou propriétaire commun possible, regrouper si confirmé"
+      },
+      "route": {
+        "en": "Contact through station or GEME-SA; opt-in audience recruitment.",
+        "fr": "Contacter la station ou GEME-SA ; mobilisation volontaire des auditeurs."
+      }
+    },
+    {
+      "record_id": 10,
+      "name": "Radio Courtoisie",
+      "kind": "radio",
+      "planned_speakers_at_full_followup": 30,
+      "accounts": [
+        "https://gemesatogo.org/nos-partenaires/",
+        "https://www.haactogo.tg/wp-content/uploads/2025/05/LISTE-DES-RADIOS-AUTORISEES-AU-31-DEC.-2023.pdf#page=17"
+      ],
+      "contact": "https://gemesatogo.org/nos-partenaires/",
+      "evidence": {
+        "en": "Named in GEME-SA regional partner list; language and ownership require confirmation",
+        "fr": "Nommée parmi les partenaires régionaux GEME-SA ; langue et propriété à vérifier"
+      },
+      "route": {
+        "en": "Contact through station or GEME-SA; opt-in audience recruitment.",
+        "fr": "Contacter la station ou GEME-SA ; mobilisation volontaire des auditeurs."
+      }
+    },
+    {
+      "record_id": 10,
+      "name": "Radio Communautaire MECAP-FR Togo",
+      "kind": "radio",
+      "planned_speakers_at_full_followup": 30,
+      "accounts": [
+        "https://gemesatogo.org/nos-partenaires/",
+        "https://www.haactogo.tg/wp-content/uploads/2025/05/LISTE-DES-RADIOS-AUTORISEES-AU-31-DEC.-2023.pdf#page=17"
+      ],
+      "contact": "https://gemesatogo.org/nos-partenaires/",
+      "evidence": {
+        "en": "Named in GEME-SA regional partner list; language and ownership require confirmation",
+        "fr": "Nommée parmi les partenaires régionaux GEME-SA ; langue et propriété à vérifier"
+      },
+      "route": {
+        "en": "Contact through station or GEME-SA; opt-in audience recruitment.",
+        "fr": "Contacter la station ou GEME-SA ; mobilisation volontaire des auditeurs."
+      }
+    },
+    {
+      "record_id": 10,
+      "name": "Radio Lagmtaaba (Cinkassé)",
+      "kind": "radio",
+      "planned_speakers_at_full_followup": 30,
+      "accounts": [
+        "https://gemesatogo.org/nos-partenaires/",
+        "https://www.haactogo.tg/wp-content/uploads/2025/05/LISTE-DES-RADIOS-AUTORISEES-AU-31-DEC.-2023.pdf#page=17"
+      ],
+      "contact": "https://gemesatogo.org/nos-partenaires/",
+      "evidence": {
+        "en": "Named in GEME-SA regional partner list; language and ownership require confirmation",
+        "fr": "Nommée parmi les partenaires régionaux GEME-SA ; langue et propriété à vérifier"
+      },
+      "route": {
+        "en": "Contact through station or GEME-SA; opt-in audience recruitment.",
+        "fr": "Contacter la station ou GEME-SA ; mobilisation volontaire des auditeurs."
+      }
+    },
+    {
+      "record_id": 10,
+      "name": "NAFA Radiotélévision (NRTV)",
+      "kind": "radio",
+      "planned_speakers_at_full_followup": 30,
+      "accounts": [
+        "https://gemesatogo.org/nos-partenaires/",
+        "https://www.haactogo.tg/wp-content/uploads/2025/05/LISTE-DES-RADIOS-AUTORISEES-AU-31-DEC.-2023.pdf#page=17"
+      ],
+      "contact": "https://gemesatogo.org/nos-partenaires/",
+      "evidence": {
+        "en": "Named in GEME-SA regional partner list; language and ownership require confirmation",
+        "fr": "Nommée parmi les partenaires régionaux GEME-SA ; langue et propriété à vérifier"
+      },
+      "route": {
+        "en": "Contact through station or GEME-SA; opt-in audience recruitment.",
+        "fr": "Contacter la station ou GEME-SA ; mobilisation volontaire des auditeurs."
+      }
+    },
+    {
+      "record_id": 5,
+      "name": "Radio Voix de l’Oti",
+      "kind": "radio",
+      "planned_speakers_at_full_followup": 30,
+      "accounts": [
+        "https://gemesatogo.org/nos-partenaires/",
+        "https://www.haactogo.tg/wp-content/uploads/2025/05/LISTE-DES-RADIOS-AUTORISEES-AU-31-DEC.-2023.pdf#page=17"
+      ],
+      "contact": "https://gemesatogo.org/nos-partenaires/",
+      "evidence": {
+        "en": "Named in GEME-SA regional partner list; language and ownership require confirmation",
+        "fr": "Nommée parmi les partenaires régionaux GEME-SA ; langue et propriété à vérifier"
+      },
+      "route": {
+        "en": "Contact through station or GEME-SA; opt-in audience recruitment.",
+        "fr": "Contacter la station ou GEME-SA ; mobilisation volontaire des auditeurs."
+      }
+    },
+    {
+      "record_id": 5,
+      "name": "Radio Maria (Dapaong)",
+      "kind": "radio",
+      "planned_speakers_at_full_followup": 30,
+      "accounts": [
+        "https://gemesatogo.org/nos-partenaires/",
+        "https://www.haactogo.tg/wp-content/uploads/2025/05/LISTE-DES-RADIOS-AUTORISEES-AU-31-DEC.-2023.pdf#page=17"
+      ],
+      "contact": "https://gemesatogo.org/nos-partenaires/",
+      "evidence": {
+        "en": "Named in GEME-SA regional partner list; language and ownership require confirmation",
+        "fr": "Nommée parmi les partenaires régionaux GEME-SA ; langue et propriété à vérifier"
+      },
+      "route": {
+        "en": "Contact through station or GEME-SA; opt-in audience recruitment.",
+        "fr": "Contacter la station ou GEME-SA ; mobilisation volontaire des auditeurs."
+      }
+    },
+    {
+      "record_id": 5,
+      "name": "Radio Grâce Divine (Dapaong)",
+      "kind": "radio",
+      "planned_speakers_at_full_followup": 30,
+      "accounts": [
+        "https://gemesatogo.org/nos-partenaires/",
+        "https://www.haactogo.tg/wp-content/uploads/2025/05/LISTE-DES-RADIOS-AUTORISEES-AU-31-DEC.-2023.pdf#page=17"
+      ],
+      "contact": "https://gemesatogo.org/nos-partenaires/",
+      "evidence": {
+        "en": "Named in GEME-SA regional partner list; language and ownership require confirmation",
+        "fr": "Nommée parmi les partenaires régionaux GEME-SA ; langue et propriété à vérifier"
+      },
+      "route": {
+        "en": "Contact through station or GEME-SA; opt-in audience recruitment.",
+        "fr": "Contacter la station ou GEME-SA ; mobilisation volontaire des auditeurs."
+      }
+    },
+    {
+      "record_id": 5,
+      "name": "Radio Espérance",
+      "kind": "radio",
+      "planned_speakers_at_full_followup": 30,
+      "accounts": [
+        "https://gemesatogo.org/nos-partenaires/",
+        "https://www.haactogo.tg/wp-content/uploads/2025/05/LISTE-DES-RADIOS-AUTORISEES-AU-31-DEC.-2023.pdf#page=17"
+      ],
+      "contact": "https://gemesatogo.org/nos-partenaires/",
+      "evidence": {
+        "en": "Named in GEME-SA regional partner list; language and ownership require confirmation",
+        "fr": "Nommée parmi les partenaires régionaux GEME-SA ; langue et propriété à vérifier"
+      },
+      "route": {
+        "en": "Contact through station or GEME-SA; opt-in audience recruitment.",
+        "fr": "Contacter la station ou GEME-SA ; mobilisation volontaire des auditeurs."
+      }
+    },
+    {
+      "record_id": 5,
+      "name": "Radio Bark FM",
+      "kind": "radio",
+      "planned_speakers_at_full_followup": 30,
+      "accounts": [
+        "https://gemesatogo.org/nos-partenaires/",
+        "https://www.haactogo.tg/wp-content/uploads/2025/05/LISTE-DES-RADIOS-AUTORISEES-AU-31-DEC.-2023.pdf#page=17"
+      ],
+      "contact": "https://gemesatogo.org/nos-partenaires/",
+      "evidence": {
+        "en": "Named in GEME-SA regional partner list; language and ownership require confirmation",
+        "fr": "Nommée parmi les partenaires régionaux GEME-SA ; langue et propriété à vérifier"
+      },
+      "route": {
+        "en": "Contact through station or GEME-SA; opt-in audience recruitment.",
+        "fr": "Contacter la station ou GEME-SA ; mobilisation volontaire des auditeurs."
+      }
+    },
+    {
+      "record_id": 5,
+      "name": "Mango–Matin",
+      "kind": "press",
+      "planned_speakers_at_full_followup": 15,
+      "accounts": [
+        "https://gemesatogo.org/nos-partenaires/"
+      ],
+      "contact": "https://gemesatogo.org/nos-partenaires/",
+      "evidence": {
+        "en": "Named press outlet; language content and contact to confirm",
+        "fr": "Presse citée ; contenu linguistique et contact à vérifier"
+      },
+      "route": {
+        "en": "Request eligible new participants and opt-in recordings.",
+        "fr": "Solliciter des participants admissibles et des enregistrements consentis."
+      }
+    },
+    {
+      "record_id": 5,
+      "name": "Télévision Togolaise (TVT)",
+      "kind": "referral",
+      "planned_speakers_at_full_followup": 0,
+      "accounts": [
+        "https://gemesatogo.org/nos-partenaires/"
+      ],
+      "contact": "https://gemesatogo.org/nos-partenaires/",
+      "evidence": {
+        "en": "Named national broadcaster; referral to archived programming",
+        "fr": "Diffuseur national cité ; orientation vers les archives"
+      },
+      "route": {
+        "en": "Request eligible new participants and opt-in recordings.",
+        "fr": "Solliciter des participants admissibles et des enregistrements consentis."
+      }
+    },
+    {
+      "record_id": 5,
+      "name": "Agence Togolaise de Presse (ATOP)",
+      "kind": "referral",
+      "planned_speakers_at_full_followup": 0,
+      "accounts": [
+        "https://atop.tg/tone-sensibilisation-radiophonique-sur-la-cohesion-sociale-les-professionnels-des-medias-evaluent-les-acquis-a-mi-parcours-de-la-campagne/"
+      ],
+      "contact": "https://gemesatogo.org/nos-partenaires/",
+      "evidence": {
+        "en": "Reports 26 broadcasts across French and Moba, involving 16 FM, 2 online radios, 4 websites and ~30 media professionals; overlapping network, not 22 additional speakers",
+        "fr": "Signale 26 émissions en français et moba : 16 FM, 2 radios en ligne, 4 sites et ~30 professionnels ; réseau recoupant les pistes, pas 22 locuteurs supplémentaires"
+      },
+      "route": {
+        "en": "Request eligible new participants and opt-in recordings.",
+        "fr": "Solliciter des participants admissibles et des enregistrements consentis."
+      }
+    },
+    {
+      "record_id": 5,
+      "name": "GEME-SA / Savanes Infos",
+      "kind": "coordinator",
+      "planned_speakers_at_full_followup": 0,
+      "accounts": [
+        "https://gemesatogo.org/nos-partenaires/",
+        "https://atop.tg/tone-sensibilisation-radiophonique-sur-la-cohesion-sociale-les-professionnels-des-medias-evaluent-les-acquis-a-mi-parcours-de-la-campagne/"
+      ],
+      "contact": "mailto:gemesatogo@gmail.com",
+      "evidence": {
+        "en": "12 named radio stations, 3 press outlets and 2 official media in partner list. Coordinate rather than double count.",
+        "fr": "12 radios nommées, 3 presses et 2 médias officiels. Coordination sans double comptage."
+      },
+      "route": {
+        "en": "Request eligible new participants and opt-in recordings.",
+        "fr": "Solliciter des participants admissibles et des enregistrements consentis."
+      }
+    }
+  ],
+  "screening_opportunities": [
+    {
+      "name": "ONE HD",
+      "candidate_units": 35,
+      "assumed_voices_per_unit": 3,
+      "source": "https://www.youtube.com/playlist?list=PLslrLslVm2gPPwUUcqqLnhFBFMABLHMgY",
+      "basis": {
+        "en": "Metadata-screened videos; not all interviews",
+        "fr": "Vidéos filtrées par métadonnées ; pas toutes des interviews"
+      }
+    },
+    {
+      "name": "Alex Boukale · TikTok",
+      "candidate_units": 32,
+      "assumed_voices_per_unit": 1,
+      "source": "https://www.tiktok.com/@le_fils_des_savanes",
+      "basis": {
+        "en": "Moba/Bimoba-tagged clips from 33 displayed; not confirmed speech",
+        "fr": "Clips étiquetés moba/bimoba sur 33 affichés ; parole non confirmée"
+      }
+    },
+    {
+      "name": "Télévision Dapaong–Savanes",
+      "candidate_units": 9,
+      "assumed_voices_per_unit": 3,
+      "source": "https://www.youtube.com/@Televisiondapaongsavanes/videos",
+      "basis": {
+        "en": "9 candidates including 5 interviews / vox pops",
+        "fr": "9 candidats dont 5 interviews / micro-trottoirs"
+      }
+    },
+    {
+      "name": "Savanes/Kara radio campaign",
+      "candidate_units": 26,
+      "assumed_voices_per_unit": 3,
+      "source": "https://atop.tg/tone-sensibilisation-radiophonique-sur-la-cohesion-sociale-les-professionnels-des-medias-evaluent-les-acquis-a-mi-parcours-de-la-campagne/",
+      "basis": {
+        "en": "26 programmes across French and Moba; overlap with stations",
+        "fr": "26 émissions en français et moba ; recoupements avec stations"
+      }
+    }
+  ]
+}

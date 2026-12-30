@@ -3,6 +3,7 @@ import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const data=JSON.parse(await readFile(path.join(root,'data/resources.json'),'utf8'));
+data.speaker_plan=JSON.parse(await readFile(path.join(root,'data/speaker-leads.json'),'utf8'));
 const ids=new Set();
 for(const r of data.records){
  if(ids.has(r.id))throw new Error('Duplicate resource id '+r.id);ids.add(r.id);
@@ -14,6 +15,7 @@ const counts={};for(const r of data.records)counts[r.cat]=(counts[r.cat]||0)+1;d
 await mkdir(path.join(root,'dist'),{recursive:true});
 await Promise.all(['index.html','styles.css','app.js','simulation-model.js'].map(f=>copyFile(path.join(root,'src',f),path.join(root,'dist',f))));
 await writeFile(path.join(root,'dist/data.js'),'window.MOBA_DATA = '+JSON.stringify(data)+';\n');
+await writeFile(path.join(root,'dist/speaker-leads.json'),JSON.stringify(data.speaker_plan,null,2)+'\n');
 await writeFile(path.join(root,'dist/resources.json'),JSON.stringify(data,null,2)+'\n');
 console.log(`Built ${data.records.length} bilingual records and ${data.examples.length} examples; category counts: ${JSON.stringify(counts)}`);
 const cols=['id','priority','name','cat','platform_en','platform_fr','summary_en','summary_fr','observed_quantity_en','observed_quantity_fr','raw_runtime_seconds','runtime_basis','reviewed_moba_speech_seconds','permission_cleared_speech_seconds','deduplicated_speech_seconds','rights','source_links','public_contact_links','checked_at'];

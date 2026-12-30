@@ -72,6 +72,8 @@ function render(){
  makeDonut(byId('categoryPie'),cats.map((k,i)=>({label:t(k),value:counts[k],display:String(counts[k]),color:palette[i]})),records.length,t('entries'));
  makeDonut(byId('priorityPie'),priorities.map((v,i)=>({label:t(v.k),value:v.n,display:String(v.n),color:[palette[0],palette[1],'#a3adbc'][i]})),records.length,t('entries'));
  makeDonut(byId('runtimePie'),['screened','catalogue'].map((k,i)=>({label:t(k),value:totals[k],display:duration(totals[k]),color:[palette[0],palette[1]][i]})),duration(gross),lang==='fr'?'brut':'gross');
+ makeDonut(byId('overviewRuntime'),['screened','catalogue'].map((k,i)=>({label:t(k),value:totals[k],display:duration(totals[k]),color:['#26936b','#e9b94e'][i]})),lang==='fr'?'50 h 56':'50h 56m',lang==='fr'?'durée brute':'gross runtime');
+ makeDonut(byId('overviewSources'),cats.map((k,i)=>({label:t(k),value:counts[k],display:String(counts[k]),color:['#26936b','#e9b94e','#718bb5','#9871b6','#b7c4c9'][i]})),records.length,t('entries'));
  const rtab=elem('table','runtime-table');
  for(const [k,v] of [['screened',totals.screened],['catalogue',totals.catalogue],['gross',gross]]){const tr=elem('tr',k==='gross'?'total':null);tr.append(elem('td',null,t(k)),elem('td',null,duration(v)));rtab.append(tr)}byId('runtimeTable').replaceChildren(rtab);
  const mx=Math.max(...runtime.map(r=>r.raw_runtime_seconds));byId('runtimeBars').replaceChildren(...[...runtime].sort((a,b)=>b.raw_runtime_seconds-a.raw_runtime_seconds).map(r=>{let b=elem('div','runtime-bar'),track=elem('div','track'),fill=elem('i',r.runtime_basis);fill.style.width=r.raw_runtime_seconds/mx*100+'%';track.append(fill);b.append(elem('span',null,shortNames[r.id]),track,elem('b',null,duration(r.raw_runtime_seconds)));return b}));
@@ -230,6 +232,8 @@ Object.assign(i18n.fr,{
  next2Title:"Tester les sources prioritaires",next2Text:"Examiner des échantillons de ONE HD, Télévision Dapaong–Savanes, Alex Boukale et des radios locales avec autorisation et validation linguistique.",
  next3Title:"Recalibrer la simulation",next3Text:"Mesurer les heures nettes, les paires admissibles et les nouveaux locuteurs uniques avant d’extrapoler.",
  detailOpenHint:"Consulter le détail",showMore:"Afficher plus de sources",showAll:"Afficher toutes les sources",shownOf:"affichées",matching:"sources correspondantes"});
+Object.assign(i18n.fr,{title:"Moba | Potentiel de collecte",sub:"Analyse des ressources pour les objectifs de Voix du Togo.",editorKicker:"ÉTUDE INDÉPENDANTE · TOGO",dashboardProgress:"Objectifs de collecte",dashboardProgressDesc:"Avancement publié et potentiel de contribution.",observedTag:"AVANCEMENT PUBLIÉ",simulatedTag:"CONTRIBUTION SIMULÉE",baselineCompactTitle:"Collecte globale moba",baselineCompactNote:"CEGA · 15 décembre 2026. Ventilation non publiée.",hookCaveat:"Le potentiel simulé n’est pas une prévision : il suppose autorisation, admissibilité et absence de doublons. Les 12 % publiés ne sont pas une base pour chaque indicateur. Le repère noir sur les barres indique 100 % de l’objectif.",evidenceTitle:"Ressources identifiées",evidenceSubtitle:"Inventaire des matériaux disponibles et des contacts.",audioFoot:"8 sources quantifiées. Durée brute, non validée.",sourceFoot:"10 sources prioritaires · 17 exemples d’enregistrements.",outreachTitle:"Pistes de mobilisation",evidenceSpeakerTag:"Contacts nommés",evidenceTextTag:"Positions de versets de référence",followupLabel:"Part du potentiel mobilisée",targetRatio:"de l’objectif",brand:"Analyse des données linguistiques"});
+Object.assign(i18n.en,{title:"Moba | Data collection potential",sub:"Resource analysis against the Voix du Togo targets.",editorKicker:"INDEPENDENT STUDY · TOGO",dashboardProgress:"Collection targets",dashboardProgressDesc:"Reported progress and potential contribution.",observedTag:"REPORTED PROGRESS",simulatedTag:"MODELED CONTRIBUTION",baselineCompactTitle:"Overall Moba collection",baselineCompactNote:"CEGA · December 15, 2026. No per-metric breakdown.",hookCaveat:"Modeled potential is not a forecast: it assumes permission, eligibility and no overlap. The reported 12% is not a baseline for each indicator. The black marker on each bar indicates 100% of target.",evidenceTitle:"Identified resources",evidenceSubtitle:"Inventory of available materials and contacts.",audioFoot:"8 quantified sources. Gross, unvalidated duration.",sourceFoot:"10 high-priority sources · 17 recording examples.",outreachTitle:"Outreach opportunities",evidenceSpeakerTag:"Named contact routes",evidenceTextTag:"Reference verse slots",followupLabel:"Share of potential mobilized",targetRatio:"of target",brand:"Language data analysis"});
 const im=window.MOBA_IMPACT,bench=window.MOBA_DATA.benchmark,speakerPlan=window.MOBA_DATA.speaker_plan;
 let impactPreset='full',fullProfile=true;
 const formatNum=(v,d=0)=>new Intl.NumberFormat(lang,{minimumFractionDigits:d,maximumFractionDigits:d}).format(v);
@@ -258,15 +262,17 @@ function renderImpact(){
  byId('targetAxis').textContent='100% · '+t('axisTarget');
  byId('targetAxis').parentElement.style.setProperty('--goal-position',goalPos+'%');
  const plot=targets.map(([key,target,label,unit])=>{
-   const row=elem('div','comparison-row'),line=elem('div','comparison-line'),name=elem('div','comparison-name'),val=elem('div','comparison-values');
+   const row=elem('article','comparison-row dashboard-card '+key+'-card');
+   const icon=elem('div','metric-icon '+(key==='hours'?'audio-icon':key==='pairs'?'text-icon':'speaker-icon'));
+   const paths={hours:'<path d="M3 10v4m4-7v10m5-14v18m5-14v10m4-7v4"/>',pairs:'<path d="M3 5h18v14H3zM7 9h10M7 13h7"/>',speakers:'<circle cx="9" cy="7" r="3"/><path d="M3 20v-2a6 6 0 0112 0v2M16 4a3 3 0 010 6m2 4a5 5 0 013 5"/>'};
+   icon.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+paths[key]+'</svg>';
    const quantity=formatNum(r.totals[key],key==='hours'?1:0)+unit,goal=formatNum(target)+unit,pct=formatNum(r.coverage[key],1)+'%';
-   name.append(elem('strong',null,t(label)),elem('small',null,t('targetLabel')+': '+goal));
-   val.append(elem('strong',null,'+'+quantity),elem('small','comparison-pct',pct));
-   line.append(name,val);
+   const number=elem('div','metric-number','+'+quantity);
+   const goalLine=elem('div','metric-goal');goalLine.append(elem('span',null,t('targetLabel')+': '+goal),elem('strong',null,pct));
    let track=elem('div','comparison-track'),fill=elem('div','comparison-fill'),marker=elem('i','comparison-marker');
    track.setAttribute('role','img');track.setAttribute('aria-label',t(label)+': '+t('modeledLabel')+' '+quantity+'; '+pct+' '+t('targetCoverage')+'; '+t('targetLabel')+' '+goal);
    fill.style.width=Math.min(100,r.coverage[key]/axisMax*100)+'%';marker.style.left=goalPos+'%';track.append(fill,marker);
-   row.append(line,track);return row;
+   row.append(icon,elem('div','metric-eyebrow',t('simulatedTag')),elem('h3',null,t(label)),number,track,goalLine);return row;
  });
  byId('impactTotals').replaceChildren(...plot);
  renderSpeakerPlan(r);

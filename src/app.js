@@ -10,6 +10,8 @@ const l=v=>v?.[lang]??v?.en??v??'';
 const normalize=x=>String(x).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function elem(tag,cls,txt){const a=document.createElement(tag);if(cls)a.className=cls;if(txt!==undefined)a.textContent=txt;return a}
 function link(item,cls,label){const a=elem('a',cls,label||item[lang==='fr'?'fr':'label']||item.label);a.href=item.url;if(!item.url.startsWith('mailto:')){a.target='_blank';a.rel='noopener noreferrer'}return a}
+function labelCells(table){if(!table)return;const headings=[...table.querySelectorAll('thead th')].map(h=>h.textContent);for(const row of table.querySelectorAll('tbody tr:not(.detail-row)'))[...row.children].forEach((c,i)=>c.setAttribute('data-label',headings[i]||''));}
+function labelAllTables(){document.querySelectorAll('table').forEach(labelCells)}
 function option(select,value,label){let o=elem('option',null,label);o.value=value;select.append(o);}
 function setLanguage(v){lang=v;document.documentElement.lang=v;document.title=t('title')+' | Moba / MFQ';const u=new URL(location.href);u.searchParams.set('lang',v);history.replaceState(null,'',u);render()}
 Object.assign(i18n.fr,{
@@ -76,6 +78,7 @@ function render(){
  byId('exampleCount').textContent=examples.length+' '+t('sample');byId('examples').replaceChildren(...examples.map(e=>{const tr=elem('tr');let c=elem('td');c.append(link({url:e.url,label:l(e.title)},null,l(e.title)));tr.append(elem('td',null,e.source),c,elem('td','metric',lang==='fr'?e.durationFr:e.duration),elem('td',null,l(e.qualification)));return tr}));
  renderRows();
  renderImpact();
+ labelAllTables();
 }
 function renderRows(){
  let q=normalize(byId('query').value.trim()),cat=byId('category').value,pri=byId('priority').value;
@@ -101,6 +104,7 @@ function renderRows(){
   detail.append(left,right);cell.append(detail);detailRow.append(cell);
   btn.addEventListener('click',()=>{detailRow.hidden=!detailRow.hidden;btn.setAttribute('aria-expanded',String(!detailRow.hidden));btn.textContent=t(detailRow.hidden?'details':'close')});return [row,detailRow];
  }));
+ labelCells(byId('rows').closest('table'));
 }
 byId('en').addEventListener('click',()=>setLanguage('en'));byId('fr').addEventListener('click',()=>setLanguage('fr'));byId('query').addEventListener('input',renderRows);byId('category').addEventListener('change',renderRows);byId('priority').addEventListener('change',renderRows);
 byId('sort').addEventListener('change',()=>{currentSort=byId('sort').value;renderRows()});
@@ -194,6 +198,8 @@ Object.assign(i18n.fr,{
  impactPercentNote:"Les pourcentages rapportent la contribution additionnelle simulée à l’objectif national complet. Le tableau compare les parts de suivi à hypothèses maximales constantes.",
  targetCoverage:"de l’objectif"});
 
+Object.assign(i18n.en,{scrollHint:"On phones, each source is shown as labeled fields.",downloadTitle:"Code and data",downloadDesc:"Reproduce or extend the study with the source code and structured data.",resourceCsv:"Inventory CSV",resourceJson:"Inventory JSON",speakerJson:"Speaker leads JSON"});
+Object.assign(i18n.fr,{scrollHint:"Sur mobile, les champs de chaque source s’affichent verticalement.",downloadTitle:"Code et données",downloadDesc:"Reproduire ou prolonger l’étude à partir du code et des données structurées.",resourceCsv:"Inventaire CSV",resourceJson:"Inventaire JSON",speakerJson:"Pistes de locuteurs JSON"});
 const im=window.MOBA_IMPACT,bench=window.MOBA_DATA.benchmark,speakerPlan=window.MOBA_DATA.speaker_plan;
 let impactPreset='full',fullProfile=true;
 const formatNum=(v,d=0)=>new Intl.NumberFormat(lang,{minimumFractionDigits:d,maximumFractionDigits:d}).format(v);
@@ -232,7 +238,7 @@ function renderImpact(){
    tr.append(name,elem('td',null,duration(record.raw_runtime_seconds)),cell(x.hours,bench.target_speech_hours,2,' h'),cell(x.pairs,bench.target_translated_pairs,0,''),cell(x.speakers,bench.target_speakers,0,''),basis);return tr;
  });
  const total=elem('tr','total-row');total.append(elem('td',null,t('impactTotal')),elem('td',null,duration(gross)),...targets.map(([key,_,__,unit])=>coverageCell(r,key,unit)),elem('td',null,t('plusPP')));
- byId('impactSources').replaceChildren(total,...rows);
+ byId('impactSources').replaceChildren(total,...rows); labelAllTables();
 }
 function renderSpeakerPlan(result){
  const leads=speakerPlan.leads;

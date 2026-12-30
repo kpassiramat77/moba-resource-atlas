@@ -44,7 +44,7 @@ Object.assign(i18n.en,{
  methodTitle:"Methodology and limitations",methodText:"Inventory of public metadata and catalogues, without downloading media or contacting owners. Gross durations may include silence, music, other languages or duplicates. Distribution statistics use the 26 entries with one primary category each. Potential runtime is the sum of eight observations; remaining durations are unknown.",foot:"Independent research inventory · no official affiliation claimed."});
 let currentSort='priority';
 const cats=['video','radio','text','audio','research'];
-const palette=['#365b8c','#d2a15a','#7b93b2','#bb6772','#8b96a4'];
+const palette=['#39866b','#d2a15a','#6888a4','#ba6876','#a4adb5'];
 const shortNames={1:"ONE HD",2:"Alex Boukale",3:"Dapaong TV",4:"Radio Savanes",6:"Laabali",16:"New Testament",17:"GRN",18:"LUMO"};
 function duration(sec){if(sec==null)return '—';let minutes=Math.round(sec/60);let h=Math.floor(minutes/60),m=minutes%60;if(sec<3600)return lang==='fr'?Math.floor(sec/60)+' min '+String(sec%60).padStart(2,'0')+' s':Math.floor(sec/60)+'m '+String(sec%60).padStart(2,'0')+'s';return lang==='fr'?h+' h '+String(m).padStart(2,'0'):h+'h '+String(m).padStart(2,'0')+'m'}
 const runtime=records.filter(r=>Number.isFinite(r.raw_runtime_seconds));
@@ -80,12 +80,16 @@ function render(){
  renderImpact();
  labelAllTables();
 }
+const initialRowLimit=()=>window.innerWidth<=700?5:10;
+let rowLimit=initialRowLimit();
 function renderRows(){
  let q=normalize(byId('query').value.trim()),cat=byId('category').value,pri=byId('priority').value;
  let filtered=records.filter(d=>(cat==='all'||cat===d.cat)&&(pri==='all'||pri===d.priority)&&(!q||normalize(JSON.stringify(d)+' '+t(d.cat)).includes(q)));
  filtered.sort((a,b)=>currentSort==='runtime'?((b.raw_runtime_seconds??-1)-(a.raw_runtime_seconds??-1))||a.priority.localeCompare(b.priority):currentSort==='name'?a.name.localeCompare(b.name):a.priority.localeCompare(b.priority)||a.id-b.id);
- byId('results').textContent=filtered.length+' / '+records.length+' '+t('results');byId('empty').hidden=filtered.length>0;
- byId('rows').replaceChildren(...filtered.flatMap(d=>{
+ const visible=filtered.slice(0,rowLimit);
+ byId('results').textContent=visible.length+' / '+filtered.length+' '+t('shownOf')+(filtered.length!==records.length?' · '+records.length+' '+t('entries'):'');byId('empty').hidden=filtered.length>0;
+ byId('moreResults').hidden=visible.length===filtered.length;byId('showMore').textContent=t('showMore')+' ('+Math.min(initialRowLimit(),filtered.length-visible.length)+')';byId('showAll').textContent=t('showAll')+' ('+filtered.length+')';
+ byId('rows').replaceChildren(...visible.flatMap(d=>{
   const row=elem('tr','resource-row'),tds=Array.from({length:7},()=>elem('td'));
   tds[0].append(elem('span','pill '+d.priority.toLowerCase(),d.priority));
   tds[1].append(elem('h3','name',d.name),elem('span','platform',l(d.platform)));
@@ -106,9 +110,9 @@ function renderRows(){
  }));
  labelCells(byId('rows').closest('table'));
 }
-byId('en').addEventListener('click',()=>setLanguage('en'));byId('fr').addEventListener('click',()=>setLanguage('fr'));byId('query').addEventListener('input',renderRows);byId('category').addEventListener('change',renderRows);byId('priority').addEventListener('change',renderRows);
-byId('sort').addEventListener('change',()=>{currentSort=byId('sort').value;renderRows()});
-byId('reset').addEventListener('click',()=>{byId('query').value='';byId('category').value='all';byId('priority').value='all';currentSort='priority';byId('sort').value=currentSort;renderRows()});
+byId('en').addEventListener('click',()=>setLanguage('en'));byId('fr').addEventListener('click',()=>setLanguage('fr'));byId('query').addEventListener('input',()=>{rowLimit=initialRowLimit();renderRows()});byId('category').addEventListener('change',()=>{rowLimit=initialRowLimit();renderRows()});byId('priority').addEventListener('change',()=>{rowLimit=initialRowLimit();renderRows()});
+byId('sort').addEventListener('change',()=>{currentSort=byId('sort').value;rowLimit=initialRowLimit();renderRows()});
+byId('reset').addEventListener('click',()=>{byId('query').value='';byId('category').value='all';byId('priority').value='all';currentSort='priority';rowLimit=initialRowLimit();byId('sort').value=currentSort;renderRows()});
 document.querySelectorAll('.tab').forEach(tab=>tab.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(a=>a.classList.toggle('active',a===tab))}));
 byId('share').addEventListener('click',async()=>{let url=location.href;try{if(navigator.share){await navigator.share({title:document.title,url});return}await navigator.clipboard.writeText(url);byId('share').textContent=t('copied');setTimeout(()=>byId('share').textContent=t('share'),1800)}catch(e){if(e.name!=='AbortError')window.prompt(t('share'),url)}});
 Object.assign(i18n.en,{
@@ -200,6 +204,32 @@ Object.assign(i18n.fr,{
 
 Object.assign(i18n.en,{scrollHint:"On phones, each source is shown as labeled fields.",downloadTitle:"Code and data",downloadDesc:"Reproduce or extend the study with the source code and structured data.",resourceCsv:"Inventory CSV",resourceJson:"Inventory JSON",speakerJson:"Speaker leads JSON"});
 Object.assign(i18n.fr,{scrollHint:"Sur mobile, les champs de chaque source s’affichent verticalement.",downloadTitle:"Code et données",downloadDesc:"Reproduire ou prolonger l’étude à partir du code et des données structurées.",resourceCsv:"Inventaire CSV",resourceJson:"Inventaire JSON",speakerJson:"Pistes de locuteurs JSON"});
+Object.assign(i18n.en,{
+ title:"Moba: resources and data collection potential",sub:"A source inventory and simulation against Voix du Togo’s three collection targets.",editorKicker:"INDEPENDENT RESEARCH NOTE · TOGO",reportDate:"December 30, 2026",
+ navOverview:"Overview",navEvidence:"Findings",navInventory:"Sources",navContributions:"Contributions",navRecruitment:"Speakers",
+ modeledLabel:"SIMULATION · NOT VALIDATED",notForecast:"ILLUSTRATIVE SCENARIO",hookTitle:"Potential contribution by target",hookDesc:"Modeled additional data as a share of each national target.",axisTarget:"target",targetLabel:"Target",
+ hookCaveat:"Scenario only, not a forecast or verified contribution. The published 12% is aggregate, not the baseline of each metric. Full follow-up assumes eligibility, permission and no overlap.",
+ followupLabel:"Share of identified potential mobilized",evidenceLabel:"RESEARCH FINDINGS",evidenceTitle:"What the source inventory reveals",evidenceSubtitle:"26 documented entries. These are identified resources and opportunities, not an accepted training corpus.",
+ evidenceAudioTag:"Identified gross media hours",evidenceAudioTitle:"A starting reservoir of recorded media",evidenceAudioText:"Eight sources total 14h 26m of screened media and 36h 30m of religious catalogues. Other archives remain unmeasured.",
+ evidenceTextTag:"Reference verse alignment slots",evidenceTextTitle:"Parallel text offers a translation pathway",evidenceTextText:"The Moba New Testament app displays verse-level French or English alignment. Rights, eligibility and exact accepted sentence-pair counts require verification.",
+ evidenceSpeakerTag:"Named outreach routes",evidenceSpeakerTitle:"A network for recruiting new speakers",evidenceSpeakerText:"21 proposed recruitment routes, including 12 radio stations. The 740 figure is a modeled recruitment quota, not an existing count of speakers.",
+ reviewContributions:"Explore source contributions",nextLabel:"RECOMMENDED VALIDATION",nextTitle:"Turn potential into measured contributions",next1Title:"Confirm the baseline",next1Text:"Obtain current accepted totals for the three indicators and identify overlaps with existing data.",
+ next2Title:"Pilot the priority sources",next2Text:"Review samples from ONE HD, Dapaong TV, Alex Boukale and local radio with permission and native-speaker validation.",
+ next3Title:"Recalibrate the model",next3Text:"Measure usable hours, eligible aligned pairs and accepted unique speakers before extrapolating.",
+ detailOpenHint:"Expand the evidence",showMore:"Show more sources",showAll:"Show all sources",shownOf:"shown",matching:"matching sources"});
+Object.assign(i18n.fr,{
+ title:"Moba : ressources et potentiel de collecte",sub:"Inventaire des sources et simulation au regard des trois objectifs de Voix du Togo.",editorKicker:"NOTE DE RECHERCHE INDÉPENDANTE · TOGO",reportDate:"30 décembre 2026",
+ navOverview:"Synthèse",navEvidence:"Résultats",navInventory:"Sources",navContributions:"Contributions",navRecruitment:"Locuteurs",
+ modeledLabel:"SIMULATION · NON VALIDÉE",notForecast:"SCÉNARIO ILLUSTRATIF",hookTitle:"Contribution potentielle par objectif",hookDesc:"Part de chaque objectif national que ces ressources pourraient couvrir.",axisTarget:"objectif",targetLabel:"Objectif",
+ hookCaveat:"Simulation, non prévision ni contribution validée. Les 12 % publiés sont globaux et ne constituent pas une base par indicateur. Le scénario intégral suppose droits, admissibilité et absence de doublons.",
+ followupLabel:"Part du potentiel mobilisée",evidenceLabel:"RÉSULTATS DE LA RECHERCHE",evidenceTitle:"Ce que les sources révèlent",evidenceSubtitle:"26 fiches documentées. Ces ressources et pistes identifiées ne constituent pas un corpus d’entraînement validé.",
+ evidenceAudioTag:"Durée brute de médias recensée",evidenceAudioTitle:"Un volume de médias déjà disponible",evidenceAudioText:"Huit sources totalisent 14 h 26 de médias filtrés et 36 h 30 de catalogues religieux. D’autres archives restent non quantifiées.",
+ evidenceTextTag:"Positions de versets de référence",evidenceTextTitle:"Un texte parallèle comme piste de traduction",evidenceTextText:"L’application du Nouveau Testament moba permet l’alignement par verset en français ou anglais. Droits, admissibilité et nombre réel de paires acceptées à vérifier.",
+ evidenceSpeakerTag:"Pistes de contact nommées",evidenceSpeakerTitle:"Un réseau pour recruter de nouveaux locuteurs",evidenceSpeakerText:"21 pistes de recrutement proposées, dont 12 radios. Les 740 locuteurs sont un quota simulé, non un effectif de personnes déjà identifiées.",
+ reviewContributions:"Consulter les contributions par source",nextLabel:"VALIDATION RECOMMANDÉE",nextTitle:"Transformer le potentiel en données mesurées",next1Title:"Établir la base réelle",next1Text:"Obtenir les valeurs validées des trois indicateurs et identifier les recoupements avec le corpus existant.",
+ next2Title:"Tester les sources prioritaires",next2Text:"Examiner des échantillons de ONE HD, Télévision Dapaong–Savanes, Alex Boukale et des radios locales avec autorisation et validation linguistique.",
+ next3Title:"Recalibrer la simulation",next3Text:"Mesurer les heures nettes, les paires admissibles et les nouveaux locuteurs uniques avant d’extrapoler.",
+ detailOpenHint:"Consulter le détail",showMore:"Afficher plus de sources",showAll:"Afficher toutes les sources",shownOf:"affichées",matching:"sources correspondantes"});
 const im=window.MOBA_IMPACT,bench=window.MOBA_DATA.benchmark,speakerPlan=window.MOBA_DATA.speaker_plan;
 let impactPreset='full',fullProfile=true;
 const formatNum=(v,d=0)=>new Intl.NumberFormat(lang,{minimumFractionDigits:d,maximumFractionDigits:d}).format(v);
@@ -223,8 +253,22 @@ function renderImpact(){
  byId('scenarioSummary').replaceChildren(...summary);
  const r=im.project(records,impactAssumptions(),bench,speakerPlan);
  byId('followupValue').textContent=formatNum(Number(byId('followupRate').value))+'%';
- function boxes(result){return targets.map(([key,target,label,unit])=>{let box=elem('div','impact-kpi'),track=elem('div','impact-track'),fill=elem('i');fill.style.width=Math.min(100,result.coverage[key])+'%';track.append(fill);box.append(elem('small',null,t(label)),elem('strong',null,'+'+formatNum(result.totals[key],key==='hours'?1:0)+unit),elem('small',null,(lang==='fr'?'Objectif : ':'Goal: ')+formatNum(target)+unit),elem('small','big-pct',formatNum(result.coverage[key],1)+'% '+t('targetCoverage')),track);return box})}
- byId('impactTotals').replaceChildren(...boxes(r));
+ const axisMax=Math.max(200,Math.ceil(Math.max(...Object.values(r.coverage))/100)*100),goalPos=100/axisMax*100;
+ byId('maxAxis').textContent=formatNum(axisMax)+'%';
+ byId('targetAxis').textContent='100% · '+t('axisTarget');
+ byId('targetAxis').parentElement.style.setProperty('--goal-position',goalPos+'%');
+ const plot=targets.map(([key,target,label,unit])=>{
+   const row=elem('div','comparison-row'),line=elem('div','comparison-line'),name=elem('div','comparison-name'),val=elem('div','comparison-values');
+   const quantity=formatNum(r.totals[key],key==='hours'?1:0)+unit,goal=formatNum(target)+unit,pct=formatNum(r.coverage[key],1)+'%';
+   name.append(elem('strong',null,t(label)),elem('small',null,t('targetLabel')+': '+goal));
+   val.append(elem('strong',null,'+'+quantity),elem('small','comparison-pct',pct));
+   line.append(name,val);
+   let track=elem('div','comparison-track'),fill=elem('div','comparison-fill'),marker=elem('i','comparison-marker');
+   track.setAttribute('role','img');track.setAttribute('aria-label',t(label)+': '+t('modeledLabel')+' '+quantity+'; '+pct+' '+t('targetCoverage')+'; '+t('targetLabel')+' '+goal);
+   fill.style.width=Math.min(100,r.coverage[key]/axisMax*100)+'%';marker.style.left=goalPos+'%';track.append(fill,marker);
+   row.append(line,track);return row;
+ });
+ byId('impactTotals').replaceChildren(...plot);
  renderSpeakerPlan(r);
  let rows=[...r.rows].sort((a,b)=>((b.hours??0)-(a.hours??0))||((b.speakers??0)-(a.speakers??0))||a.id-b.id).map(x=>{
    const record=records.find(y=>y.id===x.id),tr=elem('tr'),name=elem('td'),basis=elem('td');
@@ -250,8 +294,16 @@ function renderSpeakerPlan(result){
  row.append(name,elem('td',null,l(lead.evidence)),elem('td',null,lead.planned_speakers_at_full_followup?formatNum(lead.planned_speakers_at_full_followup):'—'),elem('td',null,lead.modeled_speakers==null||!lead.planned_speakers_at_full_followup?'—':formatNum(lead.modeled_speakers,lead.modeled_speakers%1?1:0)),contact);return row}));
  byId('appearanceRows').replaceChildren(...speakerPlan.screening_opportunities.map(x=>{const row=elem('tr'),name=elem('td');name.append(link({url:x.source},null,x.name));row.append(name,elem('td',null,x.candidate_units),elem('td',null,x.assumed_voices_per_unit),elem('td',null,x.candidate_units*x.assumed_voices_per_unit),elem('td',null,l(x.basis)));return row}));
 }
+byId('showMore').addEventListener('click',()=>{rowLimit+=initialRowLimit();renderRows()});
+byId('showAll').addEventListener('click',()=>{rowLimit=records.length;renderRows()});
+byId('zeroFollowup').addEventListener('click',()=>{byId('followupRate').value=0;renderImpact()});
+byId('allFollowup').addEventListener('click',()=>{byId('followupRate').value=100;renderImpact()});
 byId('followupRate').addEventListener('input',renderImpact);
 byId('halfFollowup').addEventListener('click',()=>{byId('followupRate').value=50;renderImpact()});
 byId('impactScenario').addEventListener('change',()=>applyImpactPreset(byId('impactScenario').value));
 for(const id of ['yieldScreened','yieldCatalogue','translationRate','recruitRate'])byId(id).addEventListener('input',()=>{impactPreset='custom';renderImpact()});
 render();
+function openReportSection(hash){let id=hash?.slice(1);if(!id)return;const el=byId(id);if(el?.matches('details.report-disclosure'))el.open=true}
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>openReportSection(a.getAttribute('href'))));
+window.addEventListener('hashchange',()=>openReportSection(location.hash));
+openReportSection(location.hash);

@@ -42,7 +42,7 @@ Object.assign(i18n.en,{
  methodTitle:"Methodology and limitations",methodText:"Inventory of public metadata and catalogues, without downloading media or contacting owners. Gross durations may include silence, music, other languages or duplicates. Distribution statistics use the 26 entries with one primary category each. Potential runtime is the sum of eight observations; remaining durations are unknown.",foot:"Independent research inventory · no official affiliation claimed."});
 let currentSort='priority';
 const cats=['video','radio','text','audio','research'];
-const palette=['#195a42','#d1a932','#426f91','#b84b53','#83958d'];
+const palette=['#365b8c','#d2a15a','#7b93b2','#bb6772','#8b96a4'];
 const shortNames={1:"ONE HD",2:"Alex Boukale",3:"Dapaong TV",4:"Radio Savanes",6:"Laabali",16:"New Testament",17:"GRN",18:"LUMO"};
 function duration(sec){if(sec==null)return '—';let minutes=Math.round(sec/60);let h=Math.floor(minutes/60),m=minutes%60;if(sec<3600)return lang==='fr'?Math.floor(sec/60)+' min '+String(sec%60).padStart(2,'0')+' s':Math.floor(sec/60)+'m '+String(sec%60).padStart(2,'0')+'s';return lang==='fr'?h+' h '+String(m).padStart(2,'0'):h+'h '+String(m).padStart(2,'0')+'m'}
 const runtime=records.filter(r=>Number.isFinite(r.raw_runtime_seconds));
@@ -68,7 +68,7 @@ function render(){
  const ks=[['k1',records.length,'k1n'],['k2',duration(gross),'k2n'],['k3',examples.length,'k3n'],['k4',priorities[0].n,'k4n'],['k5',t('verifiedUnknown'),'k5n']];
  byId('kpis').replaceChildren(...ks.map(([label,metric,sub])=>{let box=elem('div','kpi');box.append(elem('span','k-label',t(label)),elem('strong',null,metric),elem('p',null,t(sub)));return box}));
  makeDonut(byId('categoryPie'),cats.map((k,i)=>({label:t(k),value:counts[k],display:String(counts[k]),color:palette[i]})),records.length,t('entries'));
- makeDonut(byId('priorityPie'),priorities.map((v,i)=>({label:t(v.k),value:v.n,display:String(v.n),color:[palette[0],palette[1],'#a5b2aa'][i]})),records.length,t('entries'));
+ makeDonut(byId('priorityPie'),priorities.map((v,i)=>({label:t(v.k),value:v.n,display:String(v.n),color:[palette[0],palette[1],'#a3adbc'][i]})),records.length,t('entries'));
  makeDonut(byId('runtimePie'),['screened','catalogue'].map((k,i)=>({label:t(k),value:totals[k],display:duration(totals[k]),color:[palette[0],palette[1]][i]})),duration(gross),lang==='fr'?'brut':'gross');
  const rtab=elem('table','runtime-table');
  for(const [k,v] of [['screened',totals.screened],['catalogue',totals.catalogue],['gross',gross]]){const tr=elem('tr',k==='gross'?'total':null);tr.append(elem('td',null,t(k)),elem('td',null,duration(v)));rtab.append(tr)}byId('runtimeTable').replaceChildren(rtab);
@@ -162,8 +162,8 @@ Object.assign(i18n.fr,{
  translationCaveat:"En mode intégral, le Nouveau Testament moba apporte environ 7 957 positions de versets de référence, multipliées par le rendement du catalogue en supposant une paire acceptée par verset admissible. Les autres paires viennent des médias filtrés ; les autres ressources religieuses sont exclues du calcul des paires pour éviter les doublons. Les scénarios inférieurs utilisent seulement les paires dérivées de l’audio. Les taux sont des hypothèses de planification ; les lexiques, manuels et médias non quantifiés s’ajouteraient après validation.",
  speakerCaveat:"Les voix enregistrées ne sont pas automatiquement uniques ou admissibles. Le scénario intégral suppose que 14 fiches médias/radio peuvent recruter des locuteurs distincts, consentants et nouvellement acceptés ; les scénarios inférieurs retiennent cinq pistes. Certaines pistes peuvent se recouper ou ne pas aboutir. Aucun effectif n’est déduit des abonnés, vues ou vidéos."});
 Object.assign(i18n.en,{
- title:"Moba: closing the data gap",sub:"Research-backed opportunities to accelerate Voix du Togo’s data collection.",baselineCompactTitle:"Published Moba progress",baselineCompactNote:"15 Dec 2026 · CEGA. No metric-level baseline published.",
- hookTitle:"New sources could cover all three targets",hookDesc:"Additional potential under the full-follow-up scenario. Change the share mobilized to explore the impact.",
+ title:"Voix du Togo: Moba data collection potential",sub:"Analysis of existing speech and text resources, and recruitment opportunities, against the national collection targets.",baselineCompactTitle:"Share of Moba data target collected",baselineCompactNote:"Reported 15 Dec 2026 by CEGA. Per-metric counts not published.",
+ hookTitle:"Potential contribution to the three targets",hookDesc:"Additional potential under the full-follow-up scenario. Change the share mobilized to explore the impact.",
  followupLabel:"Share of modeled opportunity mobilized",hookCaveat:"Hypothetical, not validated data. The published 12% is aggregate; it cannot be added to individual metrics.",
  exploreResources:"Sources & contacts",exploreSpeakers:"Speaker opportunities",contributionDesc:"Source-level contributions follow the selected share and assumptions.",
  speakerLeadTitle:"Speaker recruitment & recorded-voice opportunities",speakerLeadIntro:"Separate channels and stations from actual people. Public account lists and candidate recordings support outreach; individuals must still opt in, meet eligibility and be deduplicated.",
@@ -178,8 +178,8 @@ Object.assign(i18n.en,{
  impactPercentNote:"Percentages represent the share of the full national target represented by the modeled increment. The comparison isolates follow-up coverage by keeping the full-scenario assumptions fixed.",
  baselineTitle:"12% reported",targetCoverage:"of target"});
 Object.assign(i18n.fr,{
- title:"Moba : combler le déficit de données",sub:"Des ressources documentées pour accélérer la collecte de Voix du Togo.",baselineCompactTitle:"Avancement moba annoncé",baselineCompactNote:"15 déc. 2026 · CEGA. Pas de ventilation par indicateur.",
- hookTitle:"Les nouvelles ressources pourraient couvrir les trois objectifs",hookDesc:"Potentiel additionnel en cas de suivi intégral. Ajustez la part mobilisée pour explorer l’impact.",
+ title:"Voix du Togo : potentiel de collecte en langue moba",sub:"Analyse des ressources audio et textuelles et des pistes de recrutement de locuteurs au regard des objectifs nationaux.",baselineCompactTitle:"Part de l’objectif de collecte moba réalisée",baselineCompactNote:"Bilan CEGA du 15 déc. 2026. Détail par indicateur non publié.",
+ hookTitle:"Contribution potentielle aux trois objectifs",hookDesc:"Potentiel additionnel en cas de suivi intégral. Ajustez la part mobilisée pour explorer l’impact.",
  followupLabel:"Part du potentiel mobilisée",hookCaveat:"Hypothèse, non données validées. Les 12 % sont globaux ; ils ne s’ajoutent pas aux indicateurs individuels.",
  exploreResources:"Sources et contacts",exploreSpeakers:"Pistes de locuteurs",contributionDesc:"Les contributions par source suivent la part et les hypothèses sélectionnées.",
  speakerLeadTitle:"Pistes de recrutement et occurrences de voix",speakerLeadIntro:"Distinguer les chaînes et radios des personnes. Les comptes et enregistrements candidats facilitent le recrutement ; les personnes doivent consentir, être admissibles et dédupliquées.",
